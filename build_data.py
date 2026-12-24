@@ -103,7 +103,6 @@ def extract_slug(url: str) -> str:
 
 
 def fetch_soup(url: str) -> tuple[BeautifulSoup | None, int, int, str]:
-    """(soup, status_code, html_len, title_tag_text) 반환"""
     try:
         resp = requests.get(url, headers=HEADERS, timeout=20)
         status = resp.status_code
@@ -115,7 +114,7 @@ def fetch_soup(url: str) -> tuple[BeautifulSoup | None, int, int, str]:
             tag.decompose()
         return soup, status, html_len, title_tag
     except Exception as exc:
-        print(f"[SKIP] {url}: {exc}")
+        print(f"[SKIP] {url}: {exc}", flush=True)
         return None, 0, 0, ""
 
 
@@ -151,3 +150,31 @@ def collect_modifier_skip_slugs(soup: BeautifulSoup, seed: str) -> set[str]:
             href = (a.get("href") or "").strip()
             if not href or href.startswith("#") or href.startswith("javascript:"):
                 continue
+            full = urljoin(seed, href).split("#")[0].split("?")[0]
+            slug = extract_slug(full)
+            if slug and "/" not in slug:
+                skip_slugs.add(slug.lower())
+
+    return skip_slugs
+
+
+def collect_urls() -> tuple[list[str], set[str]]:
+    urls = []
+    seen = set()
+    dynamic_skip_slugs = set()
+
+    modifiers_soup, _, _, _ = fetch_soup("https://poe2db.tw/kr/Modifiers")
+    if modifiers_soup:
+        dynamic_skip_slugs = collect_modifier_skip_slugs(
+            modifiers_soup, "https://poe2db.tw/kr/Modifiers"
+        )
+        print(
+            f"[SKIP_SLUGS] 동적 수집 {len(dynamic_skip_slugs)}개: {sorted(dynamic_skip_slugs)}",
+            flush=True,
+        )
+
+    for seed in SEED_URLS:
+        soup = (
+            modifiers_soup
+            if "Modifiers" in seed and modifiers_soup
+            else fetch_
