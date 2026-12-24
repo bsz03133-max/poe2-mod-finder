@@ -1,1100 +1,5 @@
 [
   {
-    "mod": "Gems Summary /1213",
-    "name": "Gems",
-    "type": "고유",
-    "slot": "방패",
-    "mods": [
-      "Gems Summary /1213",
-      "Item 스킬 젬 Summary /304",
-      "알 수 없음 Support /121",
-      "알 수 없음 Active /110",
-      "Characters start with 9 Skill gem sockets.",
-      "Skill gems have their own sockets, always have 2 gem sockets by default.",
-      "Lesser Jeweller's Orb : Upgrades 2 → 3 additional gem sockets on a Skill Gem",
-      "Greater Jeweller's Orb : Upgrades 3 → 4 additional gem sockets on a Skill Gem",
-      "Perfect Jeweller's Orb : Upgrades 4 → 5 additional gem sockets on a Skill Gem",
-      "Uncut Skill Gem Level can unlock Gem below the same level Gem Tier. They are 1/3/5/7/9/11/13 Levels."
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Gem"
-  },
-  {
-    "mod": "Item 스킬 젬 Summary /304",
-    "name": "Gems",
-    "type": "고유",
-    "slot": "방패",
-    "mods": [
-      "Gems Summary /1213",
-      "Item 스킬 젬 Summary /304",
-      "알 수 없음 Support /121",
-      "알 수 없음 Active /110",
-      "Characters start with 9 Skill gem sockets.",
-      "Skill gems have their own sockets, always have 2 gem sockets by default.",
-      "Lesser Jeweller's Orb : Upgrades 2 → 3 additional gem sockets on a Skill Gem",
-      "Greater Jeweller's Orb : Upgrades 3 → 4 additional gem sockets on a Skill Gem",
-      "Perfect Jeweller's Orb : Upgrades 4 → 5 additional gem sockets on a Skill Gem",
-      "Uncut Skill Gem Level can unlock Gem below the same level Gem Tier. They are 1/3/5/7/9/11/13 Levels."
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Gem"
-  },
-  {
-    "mod": "알 수 없음 Support /121",
-    "name": "Gems",
-    "type": "고유",
-    "slot": "방패",
-    "mods": [
-      "Gems Summary /1213",
-      "Item 스킬 젬 Summary /304",
-      "알 수 없음 Support /121",
-      "알 수 없음 Active /110",
-      "Characters start with 9 Skill gem sockets.",
-      "Skill gems have their own sockets, always have 2 gem sockets by default.",
-      "Lesser Jeweller's Orb : Upgrades 2 → 3 additional gem sockets on a Skill Gem",
-      "Greater Jeweller's Orb : Upgrades 3 → 4 additional gem sockets on a Skill Gem",
-      "Perfect Jeweller's Orb : Upgrades 4 → 5 additional gem sockets on a Skill Gem",
-      "Uncut Skill Gem Level can unlock Gem below the same level Gem Tier. They are 1/3/5/7/9/11/13 Levels."
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Gem"
-  },
-  {
-    "mod": "알 수 없음 Active /110",
-    "name": "Gems",
-    "type": "고유",
-    "slot": "방패",
-    "mods": [
-      "Gems Summary /1213",
-      "Item 스킬 젬 Summary /304",
-      "알 수 없음 Support /121",
-      "알 수 없음 Active /110",
-      "Characters start with 9 Skill gem sockets.",
-      "Skill gems have their own sockets, always have 2 gem sockets by default.",
-      "Lesser Jeweller's Orb : Upgrades 2 → 3 additional gem sockets on a Skill Gem",
-      "Greater Jeweller's Orb : Upgrades 3 → 4 additional gem sockets on a Skill Gem",
-      "Perfect Jeweller's Orb : Upgrades 4 → 5 additional gem sockets on a Skill Gem",
-      "Uncut Skill Gem Level can unlock Gem below the same level Gem Tier. They are 1/3/5/7/9/11/13 Levels."
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Gem"
-  },
-  {
-    "mod": "Characters start with 9 Skill gem sockets.",
-    "name": "Gems",
-    "type": "고유",
-    "slot": "방패",
-    "mods": [
-      "Gems Summary /1213",
-      "Item 스킬 젬 Summary /304",
-      "알 수 없음 Support /121",
-      "알 수 없음 Active /110",
-      "Characters start with 9 Skill gem sockets.",
-      "Skill gems have their own sockets, always have 2 gem sockets by default.",
-      "Lesser Jeweller's Orb : Upgrades 2 → 3 additional gem sockets on a Skill Gem",
-      "Greater Jeweller's Orb : Upgrades 3 → 4 additional gem sockets on a Skill Gem",
-      "Perfect Jeweller's Orb : Upgrades 4 → 5 additional gem sockets on a Skill Gem",
-      "Uncut Skill Gem Level can unlock Gem below the same level Gem Tier. They are 1/3/5/7/9/11/13 Levels."
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Gem"
-  },
-  {
-    "mod": "Skill gems have their own sockets, always have 2 gem sockets by default.",
-    "name": "Gems",
-    "type": "고유",
-    "slot": "방패",
-    "mods": [
-      "Gems Summary /1213",
-      "Item 스킬 젬 Summary /304",
-      "알 수 없음 Support /121",
-      "알 수 없음 Active /110",
-      "Characters start with 9 Skill gem sockets.",
-      "Skill gems have their own sockets, always have 2 gem sockets by default.",
-      "Lesser Jeweller's Orb : Upgrades 2 → 3 additional gem sockets on a Skill Gem",
-      "Greater Jeweller's Orb : Upgrades 3 → 4 additional gem sockets on a Skill Gem",
-      "Perfect Jeweller's Orb : Upgrades 4 → 5 additional gem sockets on a Skill Gem",
-      "Uncut Skill Gem Level can unlock Gem below the same level Gem Tier. They are 1/3/5/7/9/11/13 Levels."
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Gem"
-  },
-  {
-    "mod": "Lesser Jeweller's Orb : Upgrades 2 → 3 additional gem sockets on a Skill Gem",
-    "name": "Gems",
-    "type": "고유",
-    "slot": "방패",
-    "mods": [
-      "Gems Summary /1213",
-      "Item 스킬 젬 Summary /304",
-      "알 수 없음 Support /121",
-      "알 수 없음 Active /110",
-      "Characters start with 9 Skill gem sockets.",
-      "Skill gems have their own sockets, always have 2 gem sockets by default.",
-      "Lesser Jeweller's Orb : Upgrades 2 → 3 additional gem sockets on a Skill Gem",
-      "Greater Jeweller's Orb : Upgrades 3 → 4 additional gem sockets on a Skill Gem",
-      "Perfect Jeweller's Orb : Upgrades 4 → 5 additional gem sockets on a Skill Gem",
-      "Uncut Skill Gem Level can unlock Gem below the same level Gem Tier. They are 1/3/5/7/9/11/13 Levels."
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Gem"
-  },
-  {
-    "mod": "Greater Jeweller's Orb : Upgrades 3 → 4 additional gem sockets on a Skill Gem",
-    "name": "Gems",
-    "type": "고유",
-    "slot": "방패",
-    "mods": [
-      "Gems Summary /1213",
-      "Item 스킬 젬 Summary /304",
-      "알 수 없음 Support /121",
-      "알 수 없음 Active /110",
-      "Characters start with 9 Skill gem sockets.",
-      "Skill gems have their own sockets, always have 2 gem sockets by default.",
-      "Lesser Jeweller's Orb : Upgrades 2 → 3 additional gem sockets on a Skill Gem",
-      "Greater Jeweller's Orb : Upgrades 3 → 4 additional gem sockets on a Skill Gem",
-      "Perfect Jeweller's Orb : Upgrades 4 → 5 additional gem sockets on a Skill Gem",
-      "Uncut Skill Gem Level can unlock Gem below the same level Gem Tier. They are 1/3/5/7/9/11/13 Levels."
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Gem"
-  },
-  {
-    "mod": "Perfect Jeweller's Orb : Upgrades 4 → 5 additional gem sockets on a Skill Gem",
-    "name": "Gems",
-    "type": "고유",
-    "slot": "방패",
-    "mods": [
-      "Gems Summary /1213",
-      "Item 스킬 젬 Summary /304",
-      "알 수 없음 Support /121",
-      "알 수 없음 Active /110",
-      "Characters start with 9 Skill gem sockets.",
-      "Skill gems have their own sockets, always have 2 gem sockets by default.",
-      "Lesser Jeweller's Orb : Upgrades 2 → 3 additional gem sockets on a Skill Gem",
-      "Greater Jeweller's Orb : Upgrades 3 → 4 additional gem sockets on a Skill Gem",
-      "Perfect Jeweller's Orb : Upgrades 4 → 5 additional gem sockets on a Skill Gem",
-      "Uncut Skill Gem Level can unlock Gem below the same level Gem Tier. They are 1/3/5/7/9/11/13 Levels."
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Gem"
-  },
-  {
-    "mod": "Uncut Skill Gem Level can unlock Gem below the same level Gem Tier. They are 1/3/5/7/9/11/13 Levels.",
-    "name": "Gems",
-    "type": "고유",
-    "slot": "방패",
-    "mods": [
-      "Gems Summary /1213",
-      "Item 스킬 젬 Summary /304",
-      "알 수 없음 Support /121",
-      "알 수 없음 Active /110",
-      "Characters start with 9 Skill gem sockets.",
-      "Skill gems have their own sockets, always have 2 gem sockets by default.",
-      "Lesser Jeweller's Orb : Upgrades 2 → 3 additional gem sockets on a Skill Gem",
-      "Greater Jeweller's Orb : Upgrades 3 → 4 additional gem sockets on a Skill Gem",
-      "Perfect Jeweller's Orb : Upgrades 4 → 5 additional gem sockets on a Skill Gem",
-      "Uncut Skill Gem Level can unlock Gem below the same level Gem Tier. They are 1/3/5/7/9/11/13 Levels."
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Gem"
-  },
-  {
-    "mod": "Spirit Gems Gemcutting /30",
-    "name": "Spirit",
-    "type": "고유",
-    "slot": "아이템",
-    "mods": [
-      "Spirit Gems Gemcutting /30",
-      "Spirit Gems /60",
-      "Tier Level /20",
-      "poe2db.tw"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Spirit_Gems"
-  },
-  {
-    "mod": "Spirit Gems /60",
-    "name": "Spirit",
-    "type": "고유",
-    "slot": "아이템",
-    "mods": [
-      "Spirit Gems Gemcutting /30",
-      "Spirit Gems /60",
-      "Tier Level /20",
-      "poe2db.tw"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Spirit_Gems"
-  },
-  {
-    "mod": "Tier Level /20",
-    "name": "Spirit",
-    "type": "고유",
-    "slot": "아이템",
-    "mods": [
-      "Spirit Gems Gemcutting /30",
-      "Spirit Gems /60",
-      "Tier Level /20",
-      "poe2db.tw"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Spirit_Gems"
-  },
-  {
-    "mod": "poe2db.tw",
-    "name": "Spirit",
-    "type": "고유",
-    "slot": "아이템",
-    "mods": [
-      "Spirit Gems Gemcutting /30",
-      "Spirit Gems /60",
-      "Tier Level /20",
-      "poe2db.tw"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Spirit_Gems"
-  },
-  {
-    "mod": "lineage GemTags /90",
-    "name": "Lineage",
-    "type": "고유",
-    "slot": "아이템",
-    "mods": [
-      "lineage GemTags /90",
-      "LineageSupports Ref /105",
-      "poe2db.tw"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Lineage_Supports"
-  },
-  {
-    "mod": "LineageSupports Ref /105",
-    "name": "Lineage",
-    "type": "고유",
-    "slot": "아이템",
-    "mods": [
-      "lineage GemTags /90",
-      "LineageSupports Ref /105",
-      "poe2db.tw"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Lineage_Supports"
-  },
-  {
-    "mod": "poe2db.tw",
-    "name": "Lineage",
-    "type": "고유",
-    "slot": "아이템",
-    "mods": [
-      "lineage GemTags /90",
-      "LineageSupports Ref /105",
-      "poe2db.tw"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Lineage_Supports"
-  },
-  {
-    "mod": "Abyssalify Ref /30",
-    "name": "Desecrated",
-    "type": "고유",
-    "slot": "방패",
-    "mods": [
-      "Abyssalify Ref /30",
-      "Jewels Desecrated Mods /32",
-      "Desecrated Mods /251",
-      "Desecrated Waystone Mods /19",
-      "훼손된 속성 강도 (60 - 80) % 증가",
-      "이 아이템이 소지품에서 활성화되어 있을 때 무기 또는 장신구에 훼손 을 시도하면 무작위 아마나무 속성을 확정적으로 얻을 수 있습니다.",
-      "이 아이템이 소지품에서 활성화되어 있을 때 훼손 을 시도하면 아이템의 모든 속성을 교체하여 최대 6개의 드러나지 않은 속성을 가진 아이템을 만들고 아이템을 타락 시킵니다.",
-      "훼손된 속성 1개 추가",
-      "10 % 확률로 훼손된 속성 2개 추가",
-      "지도 내 심연 에서 훼손된 화폐가 등장할 확률 (20 - 30) % 증가"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Desecrated_Modifiers"
-  },
-  {
-    "mod": "Jewels Desecrated Mods /32",
-    "name": "Desecrated",
-    "type": "고유",
-    "slot": "방패",
-    "mods": [
-      "Abyssalify Ref /30",
-      "Jewels Desecrated Mods /32",
-      "Desecrated Mods /251",
-      "Desecrated Waystone Mods /19",
-      "훼손된 속성 강도 (60 - 80) % 증가",
-      "이 아이템이 소지품에서 활성화되어 있을 때 무기 또는 장신구에 훼손 을 시도하면 무작위 아마나무 속성을 확정적으로 얻을 수 있습니다.",
-      "이 아이템이 소지품에서 활성화되어 있을 때 훼손 을 시도하면 아이템의 모든 속성을 교체하여 최대 6개의 드러나지 않은 속성을 가진 아이템을 만들고 아이템을 타락 시킵니다.",
-      "훼손된 속성 1개 추가",
-      "10 % 확률로 훼손된 속성 2개 추가",
-      "지도 내 심연 에서 훼손된 화폐가 등장할 확률 (20 - 30) % 증가"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Desecrated_Modifiers"
-  },
-  {
-    "mod": "Desecrated Mods /251",
-    "name": "Desecrated",
-    "type": "고유",
-    "slot": "방패",
-    "mods": [
-      "Abyssalify Ref /30",
-      "Jewels Desecrated Mods /32",
-      "Desecrated Mods /251",
-      "Desecrated Waystone Mods /19",
-      "훼손된 속성 강도 (60 - 80) % 증가",
-      "이 아이템이 소지품에서 활성화되어 있을 때 무기 또는 장신구에 훼손 을 시도하면 무작위 아마나무 속성을 확정적으로 얻을 수 있습니다.",
-      "이 아이템이 소지품에서 활성화되어 있을 때 훼손 을 시도하면 아이템의 모든 속성을 교체하여 최대 6개의 드러나지 않은 속성을 가진 아이템을 만들고 아이템을 타락 시킵니다.",
-      "훼손된 속성 1개 추가",
-      "10 % 확률로 훼손된 속성 2개 추가",
-      "지도 내 심연 에서 훼손된 화폐가 등장할 확률 (20 - 30) % 증가"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Desecrated_Modifiers"
-  },
-  {
-    "mod": "Desecrated Waystone Mods /19",
-    "name": "Desecrated",
-    "type": "고유",
-    "slot": "방패",
-    "mods": [
-      "Abyssalify Ref /30",
-      "Jewels Desecrated Mods /32",
-      "Desecrated Mods /251",
-      "Desecrated Waystone Mods /19",
-      "훼손된 속성 강도 (60 - 80) % 증가",
-      "이 아이템이 소지품에서 활성화되어 있을 때 무기 또는 장신구에 훼손 을 시도하면 무작위 아마나무 속성을 확정적으로 얻을 수 있습니다.",
-      "이 아이템이 소지품에서 활성화되어 있을 때 훼손 을 시도하면 아이템의 모든 속성을 교체하여 최대 6개의 드러나지 않은 속성을 가진 아이템을 만들고 아이템을 타락 시킵니다.",
-      "훼손된 속성 1개 추가",
-      "10 % 확률로 훼손된 속성 2개 추가",
-      "지도 내 심연 에서 훼손된 화폐가 등장할 확률 (20 - 30) % 증가"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Desecrated_Modifiers"
-  },
-  {
-    "mod": "훼손된 속성 강도 (60 - 80) % 증가",
-    "name": "Desecrated",
-    "type": "고유",
-    "slot": "방패",
-    "mods": [
-      "Abyssalify Ref /30",
-      "Jewels Desecrated Mods /32",
-      "Desecrated Mods /251",
-      "Desecrated Waystone Mods /19",
-      "훼손된 속성 강도 (60 - 80) % 증가",
-      "이 아이템이 소지품에서 활성화되어 있을 때 무기 또는 장신구에 훼손 을 시도하면 무작위 아마나무 속성을 확정적으로 얻을 수 있습니다.",
-      "이 아이템이 소지품에서 활성화되어 있을 때 훼손 을 시도하면 아이템의 모든 속성을 교체하여 최대 6개의 드러나지 않은 속성을 가진 아이템을 만들고 아이템을 타락 시킵니다.",
-      "훼손된 속성 1개 추가",
-      "10 % 확률로 훼손된 속성 2개 추가",
-      "지도 내 심연 에서 훼손된 화폐가 등장할 확률 (20 - 30) % 증가"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Desecrated_Modifiers"
-  },
-  {
-    "mod": "이 아이템이 소지품에서 활성화되어 있을 때 무기 또는 장신구에 훼손 을 시도하면 무작위 아마나무 속성을 확정적으로 얻을 수 있습니다.",
-    "name": "Desecrated",
-    "type": "고유",
-    "slot": "방패",
-    "mods": [
-      "Abyssalify Ref /30",
-      "Jewels Desecrated Mods /32",
-      "Desecrated Mods /251",
-      "Desecrated Waystone Mods /19",
-      "훼손된 속성 강도 (60 - 80) % 증가",
-      "이 아이템이 소지품에서 활성화되어 있을 때 무기 또는 장신구에 훼손 을 시도하면 무작위 아마나무 속성을 확정적으로 얻을 수 있습니다.",
-      "이 아이템이 소지품에서 활성화되어 있을 때 훼손 을 시도하면 아이템의 모든 속성을 교체하여 최대 6개의 드러나지 않은 속성을 가진 아이템을 만들고 아이템을 타락 시킵니다.",
-      "훼손된 속성 1개 추가",
-      "10 % 확률로 훼손된 속성 2개 추가",
-      "지도 내 심연 에서 훼손된 화폐가 등장할 확률 (20 - 30) % 증가"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Desecrated_Modifiers"
-  },
-  {
-    "mod": "이 아이템이 소지품에서 활성화되어 있을 때 훼손 을 시도하면 아이템의 모든 속성을 교체하여 최대 6개의 드러나지 않은 속성을 가진 아이템을 만들고 아이템을 타락 시킵니다.",
-    "name": "Desecrated",
-    "type": "고유",
-    "slot": "방패",
-    "mods": [
-      "Abyssalify Ref /30",
-      "Jewels Desecrated Mods /32",
-      "Desecrated Mods /251",
-      "Desecrated Waystone Mods /19",
-      "훼손된 속성 강도 (60 - 80) % 증가",
-      "이 아이템이 소지품에서 활성화되어 있을 때 무기 또는 장신구에 훼손 을 시도하면 무작위 아마나무 속성을 확정적으로 얻을 수 있습니다.",
-      "이 아이템이 소지품에서 활성화되어 있을 때 훼손 을 시도하면 아이템의 모든 속성을 교체하여 최대 6개의 드러나지 않은 속성을 가진 아이템을 만들고 아이템을 타락 시킵니다.",
-      "훼손된 속성 1개 추가",
-      "10 % 확률로 훼손된 속성 2개 추가",
-      "지도 내 심연 에서 훼손된 화폐가 등장할 확률 (20 - 30) % 증가"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Desecrated_Modifiers"
-  },
-  {
-    "mod": "훼손된 속성 1개 추가",
-    "name": "Desecrated",
-    "type": "고유",
-    "slot": "방패",
-    "mods": [
-      "Abyssalify Ref /30",
-      "Jewels Desecrated Mods /32",
-      "Desecrated Mods /251",
-      "Desecrated Waystone Mods /19",
-      "훼손된 속성 강도 (60 - 80) % 증가",
-      "이 아이템이 소지품에서 활성화되어 있을 때 무기 또는 장신구에 훼손 을 시도하면 무작위 아마나무 속성을 확정적으로 얻을 수 있습니다.",
-      "이 아이템이 소지품에서 활성화되어 있을 때 훼손 을 시도하면 아이템의 모든 속성을 교체하여 최대 6개의 드러나지 않은 속성을 가진 아이템을 만들고 아이템을 타락 시킵니다.",
-      "훼손된 속성 1개 추가",
-      "10 % 확률로 훼손된 속성 2개 추가",
-      "지도 내 심연 에서 훼손된 화폐가 등장할 확률 (20 - 30) % 증가"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Desecrated_Modifiers"
-  },
-  {
-    "mod": "10 % 확률로 훼손된 속성 2개 추가",
-    "name": "Desecrated",
-    "type": "고유",
-    "slot": "방패",
-    "mods": [
-      "Abyssalify Ref /30",
-      "Jewels Desecrated Mods /32",
-      "Desecrated Mods /251",
-      "Desecrated Waystone Mods /19",
-      "훼손된 속성 강도 (60 - 80) % 증가",
-      "이 아이템이 소지품에서 활성화되어 있을 때 무기 또는 장신구에 훼손 을 시도하면 무작위 아마나무 속성을 확정적으로 얻을 수 있습니다.",
-      "이 아이템이 소지품에서 활성화되어 있을 때 훼손 을 시도하면 아이템의 모든 속성을 교체하여 최대 6개의 드러나지 않은 속성을 가진 아이템을 만들고 아이템을 타락 시킵니다.",
-      "훼손된 속성 1개 추가",
-      "10 % 확률로 훼손된 속성 2개 추가",
-      "지도 내 심연 에서 훼손된 화폐가 등장할 확률 (20 - 30) % 증가"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Desecrated_Modifiers"
-  },
-  {
-    "mod": "지도 내 심연 에서 훼손된 화폐가 등장할 확률 (20 - 30) % 증가",
-    "name": "Desecrated",
-    "type": "고유",
-    "slot": "방패",
-    "mods": [
-      "Abyssalify Ref /30",
-      "Jewels Desecrated Mods /32",
-      "Desecrated Mods /251",
-      "Desecrated Waystone Mods /19",
-      "훼손된 속성 강도 (60 - 80) % 증가",
-      "이 아이템이 소지품에서 활성화되어 있을 때 무기 또는 장신구에 훼손 을 시도하면 무작위 아마나무 속성을 확정적으로 얻을 수 있습니다.",
-      "이 아이템이 소지품에서 활성화되어 있을 때 훼손 을 시도하면 아이템의 모든 속성을 교체하여 최대 6개의 드러나지 않은 속성을 가진 아이템을 만들고 아이템을 타락 시킵니다.",
-      "훼손된 속성 1개 추가",
-      "10 % 확률로 훼손된 속성 2개 추가",
-      "지도 내 심연 에서 훼손된 화폐가 등장할 확률 (20 - 30) % 증가"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Desecrated_Modifiers"
-  },
-  {
-    "mod": "Liquid 아이템 /27",
-    "name": "Liquid",
-    "type": "고유",
-    "slot": "방패",
-    "mods": [
-      "Liquid 아이템 /27",
-      "DistilledEmotion Ref /4",
-      "액체 감정 Passives /962",
-      "액체 감정 Only Passives /18",
-      "루비 접두어: 방어도 (12 - 18) % 증가",
-      "사파이어 접두어: 에너지 보호막 최대치 (12 - 18) % 증가",
-      "에메랄드 접두어: 회피 (12 - 18) % 증가",
-      "루비 접두어: 화염 피해 (8 - 12) % 증가",
-      "사파이어 접두어: 냉기 피해 (8 - 12) % 증가",
-      "에메랄드 접두어: 번개 피해 (8 - 12) % 증가"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "mod": "DistilledEmotion Ref /4",
-    "name": "Liquid",
-    "type": "고유",
-    "slot": "방패",
-    "mods": [
-      "Liquid 아이템 /27",
-      "DistilledEmotion Ref /4",
-      "액체 감정 Passives /962",
-      "액체 감정 Only Passives /18",
-      "루비 접두어: 방어도 (12 - 18) % 증가",
-      "사파이어 접두어: 에너지 보호막 최대치 (12 - 18) % 증가",
-      "에메랄드 접두어: 회피 (12 - 18) % 증가",
-      "루비 접두어: 화염 피해 (8 - 12) % 증가",
-      "사파이어 접두어: 냉기 피해 (8 - 12) % 증가",
-      "에메랄드 접두어: 번개 피해 (8 - 12) % 증가"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "mod": "액체 감정 Passives /962",
-    "name": "Liquid",
-    "type": "고유",
-    "slot": "방패",
-    "mods": [
-      "Liquid 아이템 /27",
-      "DistilledEmotion Ref /4",
-      "액체 감정 Passives /962",
-      "액체 감정 Only Passives /18",
-      "루비 접두어: 방어도 (12 - 18) % 증가",
-      "사파이어 접두어: 에너지 보호막 최대치 (12 - 18) % 증가",
-      "에메랄드 접두어: 회피 (12 - 18) % 증가",
-      "루비 접두어: 화염 피해 (8 - 12) % 증가",
-      "사파이어 접두어: 냉기 피해 (8 - 12) % 증가",
-      "에메랄드 접두어: 번개 피해 (8 - 12) % 증가"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "mod": "액체 감정 Only Passives /18",
-    "name": "Liquid",
-    "type": "고유",
-    "slot": "방패",
-    "mods": [
-      "Liquid 아이템 /27",
-      "DistilledEmotion Ref /4",
-      "액체 감정 Passives /962",
-      "액체 감정 Only Passives /18",
-      "루비 접두어: 방어도 (12 - 18) % 증가",
-      "사파이어 접두어: 에너지 보호막 최대치 (12 - 18) % 증가",
-      "에메랄드 접두어: 회피 (12 - 18) % 증가",
-      "루비 접두어: 화염 피해 (8 - 12) % 증가",
-      "사파이어 접두어: 냉기 피해 (8 - 12) % 증가",
-      "에메랄드 접두어: 번개 피해 (8 - 12) % 증가"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "mod": "루비 접두어: 방어도 (12 - 18) % 증가",
-    "name": "Liquid",
-    "type": "고유",
-    "slot": "방패",
-    "mods": [
-      "Liquid 아이템 /27",
-      "DistilledEmotion Ref /4",
-      "액체 감정 Passives /962",
-      "액체 감정 Only Passives /18",
-      "루비 접두어: 방어도 (12 - 18) % 증가",
-      "사파이어 접두어: 에너지 보호막 최대치 (12 - 18) % 증가",
-      "에메랄드 접두어: 회피 (12 - 18) % 증가",
-      "루비 접두어: 화염 피해 (8 - 12) % 증가",
-      "사파이어 접두어: 냉기 피해 (8 - 12) % 증가",
-      "에메랄드 접두어: 번개 피해 (8 - 12) % 증가"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "mod": "사파이어 접두어: 에너지 보호막 최대치 (12 - 18) % 증가",
-    "name": "Liquid",
-    "type": "고유",
-    "slot": "방패",
-    "mods": [
-      "Liquid 아이템 /27",
-      "DistilledEmotion Ref /4",
-      "액체 감정 Passives /962",
-      "액체 감정 Only Passives /18",
-      "루비 접두어: 방어도 (12 - 18) % 증가",
-      "사파이어 접두어: 에너지 보호막 최대치 (12 - 18) % 증가",
-      "에메랄드 접두어: 회피 (12 - 18) % 증가",
-      "루비 접두어: 화염 피해 (8 - 12) % 증가",
-      "사파이어 접두어: 냉기 피해 (8 - 12) % 증가",
-      "에메랄드 접두어: 번개 피해 (8 - 12) % 증가"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "mod": "에메랄드 접두어: 회피 (12 - 18) % 증가",
-    "name": "Liquid",
-    "type": "고유",
-    "slot": "방패",
-    "mods": [
-      "Liquid 아이템 /27",
-      "DistilledEmotion Ref /4",
-      "액체 감정 Passives /962",
-      "액체 감정 Only Passives /18",
-      "루비 접두어: 방어도 (12 - 18) % 증가",
-      "사파이어 접두어: 에너지 보호막 최대치 (12 - 18) % 증가",
-      "에메랄드 접두어: 회피 (12 - 18) % 증가",
-      "루비 접두어: 화염 피해 (8 - 12) % 증가",
-      "사파이어 접두어: 냉기 피해 (8 - 12) % 증가",
-      "에메랄드 접두어: 번개 피해 (8 - 12) % 증가"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "mod": "루비 접두어: 화염 피해 (8 - 12) % 증가",
-    "name": "Liquid",
-    "type": "고유",
-    "slot": "방패",
-    "mods": [
-      "Liquid 아이템 /27",
-      "DistilledEmotion Ref /4",
-      "액체 감정 Passives /962",
-      "액체 감정 Only Passives /18",
-      "루비 접두어: 방어도 (12 - 18) % 증가",
-      "사파이어 접두어: 에너지 보호막 최대치 (12 - 18) % 증가",
-      "에메랄드 접두어: 회피 (12 - 18) % 증가",
-      "루비 접두어: 화염 피해 (8 - 12) % 증가",
-      "사파이어 접두어: 냉기 피해 (8 - 12) % 증가",
-      "에메랄드 접두어: 번개 피해 (8 - 12) % 증가"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "mod": "사파이어 접두어: 냉기 피해 (8 - 12) % 증가",
-    "name": "Liquid",
-    "type": "고유",
-    "slot": "방패",
-    "mods": [
-      "Liquid 아이템 /27",
-      "DistilledEmotion Ref /4",
-      "액체 감정 Passives /962",
-      "액체 감정 Only Passives /18",
-      "루비 접두어: 방어도 (12 - 18) % 증가",
-      "사파이어 접두어: 에너지 보호막 최대치 (12 - 18) % 증가",
-      "에메랄드 접두어: 회피 (12 - 18) % 증가",
-      "루비 접두어: 화염 피해 (8 - 12) % 증가",
-      "사파이어 접두어: 냉기 피해 (8 - 12) % 증가",
-      "에메랄드 접두어: 번개 피해 (8 - 12) % 증가"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "mod": "에메랄드 접두어: 번개 피해 (8 - 12) % 증가",
-    "name": "Liquid",
-    "type": "고유",
-    "slot": "방패",
-    "mods": [
-      "Liquid 아이템 /27",
-      "DistilledEmotion Ref /4",
-      "액체 감정 Passives /962",
-      "액체 감정 Only Passives /18",
-      "루비 접두어: 방어도 (12 - 18) % 증가",
-      "사파이어 접두어: 에너지 보호막 최대치 (12 - 18) % 증가",
-      "에메랄드 접두어: 회피 (12 - 18) % 증가",
-      "루비 접두어: 화염 피해 (8 - 12) % 증가",
-      "사파이어 접두어: 냉기 피해 (8 - 12) % 증가",
-      "에메랄드 접두어: 번개 피해 (8 - 12) % 증가"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "mod": "Quest Choice Passive /34",
-    "name": "Quest",
-    "type": "고유",
-    "slot": "아이템",
-    "mods": [
-      "Quest Choice Passive /34",
-      "퀘스트 아이템 /215",
-      "Quest Rewards /50",
-      "퀘스트 /143",
-      "Subzone /69",
-      "호신부 슬롯 +1 개 호신부 충전량 30 % 증가",
-      "호신부 효과 지속시간 30 % 증가 호신부 슬롯 +1 개",
-      "기절 한계치 25 % 증가",
-      "원소 상태 이상 한계치 30 % 증가",
-      "마나 재생 속도 25 % 증가"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Quest"
-  },
-  {
-    "mod": "퀘스트 아이템 /215",
-    "name": "Quest",
-    "type": "고유",
-    "slot": "아이템",
-    "mods": [
-      "Quest Choice Passive /34",
-      "퀘스트 아이템 /215",
-      "Quest Rewards /50",
-      "퀘스트 /143",
-      "Subzone /69",
-      "호신부 슬롯 +1 개 호신부 충전량 30 % 증가",
-      "호신부 효과 지속시간 30 % 증가 호신부 슬롯 +1 개",
-      "기절 한계치 25 % 증가",
-      "원소 상태 이상 한계치 30 % 증가",
-      "마나 재생 속도 25 % 증가"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Quest"
-  },
-  {
-    "mod": "Quest Rewards /50",
-    "name": "Quest",
-    "type": "고유",
-    "slot": "아이템",
-    "mods": [
-      "Quest Choice Passive /34",
-      "퀘스트 아이템 /215",
-      "Quest Rewards /50",
-      "퀘스트 /143",
-      "Subzone /69",
-      "호신부 슬롯 +1 개 호신부 충전량 30 % 증가",
-      "호신부 효과 지속시간 30 % 증가 호신부 슬롯 +1 개",
-      "기절 한계치 25 % 증가",
-      "원소 상태 이상 한계치 30 % 증가",
-      "마나 재생 속도 25 % 증가"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Quest"
-  },
-  {
-    "mod": "퀘스트 /143",
-    "name": "Quest",
-    "type": "고유",
-    "slot": "아이템",
-    "mods": [
-      "Quest Choice Passive /34",
-      "퀘스트 아이템 /215",
-      "Quest Rewards /50",
-      "퀘스트 /143",
-      "Subzone /69",
-      "호신부 슬롯 +1 개 호신부 충전량 30 % 증가",
-      "호신부 효과 지속시간 30 % 증가 호신부 슬롯 +1 개",
-      "기절 한계치 25 % 증가",
-      "원소 상태 이상 한계치 30 % 증가",
-      "마나 재생 속도 25 % 증가"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Quest"
-  },
-  {
-    "mod": "Subzone /69",
-    "name": "Quest",
-    "type": "고유",
-    "slot": "아이템",
-    "mods": [
-      "Quest Choice Passive /34",
-      "퀘스트 아이템 /215",
-      "Quest Rewards /50",
-      "퀘스트 /143",
-      "Subzone /69",
-      "호신부 슬롯 +1 개 호신부 충전량 30 % 증가",
-      "호신부 효과 지속시간 30 % 증가 호신부 슬롯 +1 개",
-      "기절 한계치 25 % 증가",
-      "원소 상태 이상 한계치 30 % 증가",
-      "마나 재생 속도 25 % 증가"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Quest"
-  },
-  {
-    "mod": "호신부 슬롯 +1 개 호신부 충전량 30 % 증가",
-    "name": "Quest",
-    "type": "고유",
-    "slot": "아이템",
-    "mods": [
-      "Quest Choice Passive /34",
-      "퀘스트 아이템 /215",
-      "Quest Rewards /50",
-      "퀘스트 /143",
-      "Subzone /69",
-      "호신부 슬롯 +1 개 호신부 충전량 30 % 증가",
-      "호신부 효과 지속시간 30 % 증가 호신부 슬롯 +1 개",
-      "기절 한계치 25 % 증가",
-      "원소 상태 이상 한계치 30 % 증가",
-      "마나 재생 속도 25 % 증가"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Quest"
-  },
-  {
-    "mod": "호신부 효과 지속시간 30 % 증가 호신부 슬롯 +1 개",
-    "name": "Quest",
-    "type": "고유",
-    "slot": "아이템",
-    "mods": [
-      "Quest Choice Passive /34",
-      "퀘스트 아이템 /215",
-      "Quest Rewards /50",
-      "퀘스트 /143",
-      "Subzone /69",
-      "호신부 슬롯 +1 개 호신부 충전량 30 % 증가",
-      "호신부 효과 지속시간 30 % 증가 호신부 슬롯 +1 개",
-      "기절 한계치 25 % 증가",
-      "원소 상태 이상 한계치 30 % 증가",
-      "마나 재생 속도 25 % 증가"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Quest"
-  },
-  {
-    "mod": "기절 한계치 25 % 증가",
-    "name": "Quest",
-    "type": "고유",
-    "slot": "아이템",
-    "mods": [
-      "Quest Choice Passive /34",
-      "퀘스트 아이템 /215",
-      "Quest Rewards /50",
-      "퀘스트 /143",
-      "Subzone /69",
-      "호신부 슬롯 +1 개 호신부 충전량 30 % 증가",
-      "호신부 효과 지속시간 30 % 증가 호신부 슬롯 +1 개",
-      "기절 한계치 25 % 증가",
-      "원소 상태 이상 한계치 30 % 증가",
-      "마나 재생 속도 25 % 증가"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Quest"
-  },
-  {
-    "mod": "원소 상태 이상 한계치 30 % 증가",
-    "name": "Quest",
-    "type": "고유",
-    "slot": "아이템",
-    "mods": [
-      "Quest Choice Passive /34",
-      "퀘스트 아이템 /215",
-      "Quest Rewards /50",
-      "퀘스트 /143",
-      "Subzone /69",
-      "호신부 슬롯 +1 개 호신부 충전량 30 % 증가",
-      "호신부 효과 지속시간 30 % 증가 호신부 슬롯 +1 개",
-      "기절 한계치 25 % 증가",
-      "원소 상태 이상 한계치 30 % 증가",
-      "마나 재생 속도 25 % 증가"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Quest"
-  },
-  {
-    "mod": "마나 재생 속도 25 % 증가",
-    "name": "Quest",
-    "type": "고유",
-    "slot": "아이템",
-    "mods": [
-      "Quest Choice Passive /34",
-      "퀘스트 아이템 /215",
-      "Quest Rewards /50",
-      "퀘스트 /143",
-      "Subzone /69",
-      "호신부 슬롯 +1 개 호신부 충전량 30 % 증가",
-      "호신부 효과 지속시간 30 % 증가 호신부 슬롯 +1 개",
-      "기절 한계치 25 % 증가",
-      "원소 상태 이상 한계치 30 % 증가",
-      "마나 재생 속도 25 % 증가"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Quest"
-  },
-  {
-    "mod": "전직 Classes /12",
-    "name": "Ascendancy",
-    "type": "고유",
-    "slot": "방패",
-    "mods": [
-      "전직 Classes /12",
-      "전직 패시브 /260",
-      "투사체 가 처음 3.5미터 이동할 때 대상에게 주는 명중 피해 0% 증폭, 이후 이동 거리에 따라 증가하여 7미터 이후 20 % 도달",
-      "투사체 가 처음 3.5미터 이동할 때 대상에게 주는 명중 피해 20 % 증폭, 이후 이동 거리에 따라 감소하여 7미터 이후 0% 도달",
-      "스킬 부여: 사구의 모래 weaponmaster trigger sand disk on heavy stunning enemy [1]",
-      "격노 하나당 명중 으로 인한 생명력 상실량의 0.5 %씩, 최대 50%를 예방하고, 이후 동일한 수치의 생명력을 4초에 걸쳐 상실 격노 효과 30 % 감폭",
-      "생명력 흡수 가 최대 생명력을 초과하여 넘칠 수 있음 최대 생명력 상태일 때 생명력 흡수량 80 % 감폭",
-      "최근 4초 이내 튕겨내지 않은 경우 명중 을 튕겨냄 최근 4초 이내 튕겨내지 않은 경우 튕겨낼 시 격분 충전 부여",
-      "영광 이 필요한 스킬이 2초마다 영광 3 획득 희귀 또는 고유 적 하나가 접근 해 있는 동안 피해 15 % 증폭 포위 된 상태에서 받는 피해 15 % 감폭",
-      "영광 이 필요한 스킬이 2초마다 영광 3 획득 포위 된 상태에서 피해 15 % 증폭 희귀 또는 고유 적 하나가 접근 해 있는 동안 받는 피해 15 % 감폭"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Ascendancy_class"
-  },
-  {
-    "mod": "전직 패시브 /260",
-    "name": "Ascendancy",
-    "type": "고유",
-    "slot": "방패",
-    "mods": [
-      "전직 Classes /12",
-      "전직 패시브 /260",
-      "투사체 가 처음 3.5미터 이동할 때 대상에게 주는 명중 피해 0% 증폭, 이후 이동 거리에 따라 증가하여 7미터 이후 20 % 도달",
-      "투사체 가 처음 3.5미터 이동할 때 대상에게 주는 명중 피해 20 % 증폭, 이후 이동 거리에 따라 감소하여 7미터 이후 0% 도달",
-      "스킬 부여: 사구의 모래 weaponmaster trigger sand disk on heavy stunning enemy [1]",
-      "격노 하나당 명중 으로 인한 생명력 상실량의 0.5 %씩, 최대 50%를 예방하고, 이후 동일한 수치의 생명력을 4초에 걸쳐 상실 격노 효과 30 % 감폭",
-      "생명력 흡수 가 최대 생명력을 초과하여 넘칠 수 있음 최대 생명력 상태일 때 생명력 흡수량 80 % 감폭",
-      "최근 4초 이내 튕겨내지 않은 경우 명중 을 튕겨냄 최근 4초 이내 튕겨내지 않은 경우 튕겨낼 시 격분 충전 부여",
-      "영광 이 필요한 스킬이 2초마다 영광 3 획득 희귀 또는 고유 적 하나가 접근 해 있는 동안 피해 15 % 증폭 포위 된 상태에서 받는 피해 15 % 감폭",
-      "영광 이 필요한 스킬이 2초마다 영광 3 획득 포위 된 상태에서 피해 15 % 증폭 희귀 또는 고유 적 하나가 접근 해 있는 동안 받는 피해 15 % 감폭"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Ascendancy_class"
-  },
-  {
-    "mod": "투사체 가 처음 3.5미터 이동할 때 대상에게 주는 명중 피해 0% 증폭, 이후 이동 거리에 따라 증가하여 7미터 이후 20 % 도달",
-    "name": "Ascendancy",
-    "type": "고유",
-    "slot": "방패",
-    "mods": [
-      "전직 Classes /12",
-      "전직 패시브 /260",
-      "투사체 가 처음 3.5미터 이동할 때 대상에게 주는 명중 피해 0% 증폭, 이후 이동 거리에 따라 증가하여 7미터 이후 20 % 도달",
-      "투사체 가 처음 3.5미터 이동할 때 대상에게 주는 명중 피해 20 % 증폭, 이후 이동 거리에 따라 감소하여 7미터 이후 0% 도달",
-      "스킬 부여: 사구의 모래 weaponmaster trigger sand disk on heavy stunning enemy [1]",
-      "격노 하나당 명중 으로 인한 생명력 상실량의 0.5 %씩, 최대 50%를 예방하고, 이후 동일한 수치의 생명력을 4초에 걸쳐 상실 격노 효과 30 % 감폭",
-      "생명력 흡수 가 최대 생명력을 초과하여 넘칠 수 있음 최대 생명력 상태일 때 생명력 흡수량 80 % 감폭",
-      "최근 4초 이내 튕겨내지 않은 경우 명중 을 튕겨냄 최근 4초 이내 튕겨내지 않은 경우 튕겨낼 시 격분 충전 부여",
-      "영광 이 필요한 스킬이 2초마다 영광 3 획득 희귀 또는 고유 적 하나가 접근 해 있는 동안 피해 15 % 증폭 포위 된 상태에서 받는 피해 15 % 감폭",
-      "영광 이 필요한 스킬이 2초마다 영광 3 획득 포위 된 상태에서 피해 15 % 증폭 희귀 또는 고유 적 하나가 접근 해 있는 동안 받는 피해 15 % 감폭"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Ascendancy_class"
-  },
-  {
-    "mod": "투사체 가 처음 3.5미터 이동할 때 대상에게 주는 명중 피해 20 % 증폭, 이후 이동 거리에 따라 감소하여 7미터 이후 0% 도달",
-    "name": "Ascendancy",
-    "type": "고유",
-    "slot": "방패",
-    "mods": [
-      "전직 Classes /12",
-      "전직 패시브 /260",
-      "투사체 가 처음 3.5미터 이동할 때 대상에게 주는 명중 피해 0% 증폭, 이후 이동 거리에 따라 증가하여 7미터 이후 20 % 도달",
-      "투사체 가 처음 3.5미터 이동할 때 대상에게 주는 명중 피해 20 % 증폭, 이후 이동 거리에 따라 감소하여 7미터 이후 0% 도달",
-      "스킬 부여: 사구의 모래 weaponmaster trigger sand disk on heavy stunning enemy [1]",
-      "격노 하나당 명중 으로 인한 생명력 상실량의 0.5 %씩, 최대 50%를 예방하고, 이후 동일한 수치의 생명력을 4초에 걸쳐 상실 격노 효과 30 % 감폭",
-      "생명력 흡수 가 최대 생명력을 초과하여 넘칠 수 있음 최대 생명력 상태일 때 생명력 흡수량 80 % 감폭",
-      "최근 4초 이내 튕겨내지 않은 경우 명중 을 튕겨냄 최근 4초 이내 튕겨내지 않은 경우 튕겨낼 시 격분 충전 부여",
-      "영광 이 필요한 스킬이 2초마다 영광 3 획득 희귀 또는 고유 적 하나가 접근 해 있는 동안 피해 15 % 증폭 포위 된 상태에서 받는 피해 15 % 감폭",
-      "영광 이 필요한 스킬이 2초마다 영광 3 획득 포위 된 상태에서 피해 15 % 증폭 희귀 또는 고유 적 하나가 접근 해 있는 동안 받는 피해 15 % 감폭"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Ascendancy_class"
-  },
-  {
-    "mod": "스킬 부여: 사구의 모래 weaponmaster trigger sand disk on heavy stunning enemy [1]",
-    "name": "Ascendancy",
-    "type": "고유",
-    "slot": "방패",
-    "mods": [
-      "전직 Classes /12",
-      "전직 패시브 /260",
-      "투사체 가 처음 3.5미터 이동할 때 대상에게 주는 명중 피해 0% 증폭, 이후 이동 거리에 따라 증가하여 7미터 이후 20 % 도달",
-      "투사체 가 처음 3.5미터 이동할 때 대상에게 주는 명중 피해 20 % 증폭, 이후 이동 거리에 따라 감소하여 7미터 이후 0% 도달",
-      "스킬 부여: 사구의 모래 weaponmaster trigger sand disk on heavy stunning enemy [1]",
-      "격노 하나당 명중 으로 인한 생명력 상실량의 0.5 %씩, 최대 50%를 예방하고, 이후 동일한 수치의 생명력을 4초에 걸쳐 상실 격노 효과 30 % 감폭",
-      "생명력 흡수 가 최대 생명력을 초과하여 넘칠 수 있음 최대 생명력 상태일 때 생명력 흡수량 80 % 감폭",
-      "최근 4초 이내 튕겨내지 않은 경우 명중 을 튕겨냄 최근 4초 이내 튕겨내지 않은 경우 튕겨낼 시 격분 충전 부여",
-      "영광 이 필요한 스킬이 2초마다 영광 3 획득 희귀 또는 고유 적 하나가 접근 해 있는 동안 피해 15 % 증폭 포위 된 상태에서 받는 피해 15 % 감폭",
-      "영광 이 필요한 스킬이 2초마다 영광 3 획득 포위 된 상태에서 피해 15 % 증폭 희귀 또는 고유 적 하나가 접근 해 있는 동안 받는 피해 15 % 감폭"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Ascendancy_class"
-  },
-  {
-    "mod": "격노 하나당 명중 으로 인한 생명력 상실량의 0.5 %씩, 최대 50%를 예방하고, 이후 동일한 수치의 생명력을 4초에 걸쳐 상실 격노 효과 30 % 감폭",
-    "name": "Ascendancy",
-    "type": "고유",
-    "slot": "방패",
-    "mods": [
-      "전직 Classes /12",
-      "전직 패시브 /260",
-      "투사체 가 처음 3.5미터 이동할 때 대상에게 주는 명중 피해 0% 증폭, 이후 이동 거리에 따라 증가하여 7미터 이후 20 % 도달",
-      "투사체 가 처음 3.5미터 이동할 때 대상에게 주는 명중 피해 20 % 증폭, 이후 이동 거리에 따라 감소하여 7미터 이후 0% 도달",
-      "스킬 부여: 사구의 모래 weaponmaster trigger sand disk on heavy stunning enemy [1]",
-      "격노 하나당 명중 으로 인한 생명력 상실량의 0.5 %씩, 최대 50%를 예방하고, 이후 동일한 수치의 생명력을 4초에 걸쳐 상실 격노 효과 30 % 감폭",
-      "생명력 흡수 가 최대 생명력을 초과하여 넘칠 수 있음 최대 생명력 상태일 때 생명력 흡수량 80 % 감폭",
-      "최근 4초 이내 튕겨내지 않은 경우 명중 을 튕겨냄 최근 4초 이내 튕겨내지 않은 경우 튕겨낼 시 격분 충전 부여",
-      "영광 이 필요한 스킬이 2초마다 영광 3 획득 희귀 또는 고유 적 하나가 접근 해 있는 동안 피해 15 % 증폭 포위 된 상태에서 받는 피해 15 % 감폭",
-      "영광 이 필요한 스킬이 2초마다 영광 3 획득 포위 된 상태에서 피해 15 % 증폭 희귀 또는 고유 적 하나가 접근 해 있는 동안 받는 피해 15 % 감폭"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Ascendancy_class"
-  },
-  {
-    "mod": "생명력 흡수 가 최대 생명력을 초과하여 넘칠 수 있음 최대 생명력 상태일 때 생명력 흡수량 80 % 감폭",
-    "name": "Ascendancy",
-    "type": "고유",
-    "slot": "방패",
-    "mods": [
-      "전직 Classes /12",
-      "전직 패시브 /260",
-      "투사체 가 처음 3.5미터 이동할 때 대상에게 주는 명중 피해 0% 증폭, 이후 이동 거리에 따라 증가하여 7미터 이후 20 % 도달",
-      "투사체 가 처음 3.5미터 이동할 때 대상에게 주는 명중 피해 20 % 증폭, 이후 이동 거리에 따라 감소하여 7미터 이후 0% 도달",
-      "스킬 부여: 사구의 모래 weaponmaster trigger sand disk on heavy stunning enemy [1]",
-      "격노 하나당 명중 으로 인한 생명력 상실량의 0.5 %씩, 최대 50%를 예방하고, 이후 동일한 수치의 생명력을 4초에 걸쳐 상실 격노 효과 30 % 감폭",
-      "생명력 흡수 가 최대 생명력을 초과하여 넘칠 수 있음 최대 생명력 상태일 때 생명력 흡수량 80 % 감폭",
-      "최근 4초 이내 튕겨내지 않은 경우 명중 을 튕겨냄 최근 4초 이내 튕겨내지 않은 경우 튕겨낼 시 격분 충전 부여",
-      "영광 이 필요한 스킬이 2초마다 영광 3 획득 희귀 또는 고유 적 하나가 접근 해 있는 동안 피해 15 % 증폭 포위 된 상태에서 받는 피해 15 % 감폭",
-      "영광 이 필요한 스킬이 2초마다 영광 3 획득 포위 된 상태에서 피해 15 % 증폭 희귀 또는 고유 적 하나가 접근 해 있는 동안 받는 피해 15 % 감폭"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Ascendancy_class"
-  },
-  {
-    "mod": "최근 4초 이내 튕겨내지 않은 경우 명중 을 튕겨냄 최근 4초 이내 튕겨내지 않은 경우 튕겨낼 시 격분 충전 부여",
-    "name": "Ascendancy",
-    "type": "고유",
-    "slot": "방패",
-    "mods": [
-      "전직 Classes /12",
-      "전직 패시브 /260",
-      "투사체 가 처음 3.5미터 이동할 때 대상에게 주는 명중 피해 0% 증폭, 이후 이동 거리에 따라 증가하여 7미터 이후 20 % 도달",
-      "투사체 가 처음 3.5미터 이동할 때 대상에게 주는 명중 피해 20 % 증폭, 이후 이동 거리에 따라 감소하여 7미터 이후 0% 도달",
-      "스킬 부여: 사구의 모래 weaponmaster trigger sand disk on heavy stunning enemy [1]",
-      "격노 하나당 명중 으로 인한 생명력 상실량의 0.5 %씩, 최대 50%를 예방하고, 이후 동일한 수치의 생명력을 4초에 걸쳐 상실 격노 효과 30 % 감폭",
-      "생명력 흡수 가 최대 생명력을 초과하여 넘칠 수 있음 최대 생명력 상태일 때 생명력 흡수량 80 % 감폭",
-      "최근 4초 이내 튕겨내지 않은 경우 명중 을 튕겨냄 최근 4초 이내 튕겨내지 않은 경우 튕겨낼 시 격분 충전 부여",
-      "영광 이 필요한 스킬이 2초마다 영광 3 획득 희귀 또는 고유 적 하나가 접근 해 있는 동안 피해 15 % 증폭 포위 된 상태에서 받는 피해 15 % 감폭",
-      "영광 이 필요한 스킬이 2초마다 영광 3 획득 포위 된 상태에서 피해 15 % 증폭 희귀 또는 고유 적 하나가 접근 해 있는 동안 받는 피해 15 % 감폭"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Ascendancy_class"
-  },
-  {
-    "mod": "영광 이 필요한 스킬이 2초마다 영광 3 획득 희귀 또는 고유 적 하나가 접근 해 있는 동안 피해 15 % 증폭 포위 된 상태에서 받는 피해 15 % 감폭",
-    "name": "Ascendancy",
-    "type": "고유",
-    "slot": "방패",
-    "mods": [
-      "전직 Classes /12",
-      "전직 패시브 /260",
-      "투사체 가 처음 3.5미터 이동할 때 대상에게 주는 명중 피해 0% 증폭, 이후 이동 거리에 따라 증가하여 7미터 이후 20 % 도달",
-      "투사체 가 처음 3.5미터 이동할 때 대상에게 주는 명중 피해 20 % 증폭, 이후 이동 거리에 따라 감소하여 7미터 이후 0% 도달",
-      "스킬 부여: 사구의 모래 weaponmaster trigger sand disk on heavy stunning enemy [1]",
-      "격노 하나당 명중 으로 인한 생명력 상실량의 0.5 %씩, 최대 50%를 예방하고, 이후 동일한 수치의 생명력을 4초에 걸쳐 상실 격노 효과 30 % 감폭",
-      "생명력 흡수 가 최대 생명력을 초과하여 넘칠 수 있음 최대 생명력 상태일 때 생명력 흡수량 80 % 감폭",
-      "최근 4초 이내 튕겨내지 않은 경우 명중 을 튕겨냄 최근 4초 이내 튕겨내지 않은 경우 튕겨낼 시 격분 충전 부여",
-      "영광 이 필요한 스킬이 2초마다 영광 3 획득 희귀 또는 고유 적 하나가 접근 해 있는 동안 피해 15 % 증폭 포위 된 상태에서 받는 피해 15 % 감폭",
-      "영광 이 필요한 스킬이 2초마다 영광 3 획득 포위 된 상태에서 피해 15 % 증폭 희귀 또는 고유 적 하나가 접근 해 있는 동안 받는 피해 15 % 감폭"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Ascendancy_class"
-  },
-  {
-    "mod": "영광 이 필요한 스킬이 2초마다 영광 3 획득 포위 된 상태에서 피해 15 % 증폭 희귀 또는 고유 적 하나가 접근 해 있는 동안 받는 피해 15 % 감폭",
-    "name": "Ascendancy",
-    "type": "고유",
-    "slot": "방패",
-    "mods": [
-      "전직 Classes /12",
-      "전직 패시브 /260",
-      "투사체 가 처음 3.5미터 이동할 때 대상에게 주는 명중 피해 0% 증폭, 이후 이동 거리에 따라 증가하여 7미터 이후 20 % 도달",
-      "투사체 가 처음 3.5미터 이동할 때 대상에게 주는 명중 피해 20 % 증폭, 이후 이동 거리에 따라 감소하여 7미터 이후 0% 도달",
-      "스킬 부여: 사구의 모래 weaponmaster trigger sand disk on heavy stunning enemy [1]",
-      "격노 하나당 명중 으로 인한 생명력 상실량의 0.5 %씩, 최대 50%를 예방하고, 이후 동일한 수치의 생명력을 4초에 걸쳐 상실 격노 효과 30 % 감폭",
-      "생명력 흡수 가 최대 생명력을 초과하여 넘칠 수 있음 최대 생명력 상태일 때 생명력 흡수량 80 % 감폭",
-      "최근 4초 이내 튕겨내지 않은 경우 명중 을 튕겨냄 최근 4초 이내 튕겨내지 않은 경우 튕겨낼 시 격분 충전 부여",
-      "영광 이 필요한 스킬이 2초마다 영광 3 획득 희귀 또는 고유 적 하나가 접근 해 있는 동안 피해 15 % 증폭 포위 된 상태에서 받는 피해 15 % 감폭",
-      "영광 이 필요한 스킬이 2초마다 영광 3 획득 포위 된 상태에서 피해 15 % 증폭 희귀 또는 고유 적 하나가 접근 해 있는 동안 받는 피해 15 % 감폭"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Ascendancy_class"
-  },
-  {
     "mod": "Act 1 : Ogham (Ezomyte Tribe)",
     "name": "Act",
     "type": "고유",
@@ -1105,8 +10,7 @@
       "Act 3 : Aggorat Level 31 (Vaal Tribe)",
       "Act 4 : Ngamakanui Level 45 (Karui Tribe)",
       "Act 5 : Oriath",
-      "Act 6 : (Azmeri Tribe?)",
-      "poe2db.tw"
+      "Act 6 : (Azmeri Tribe?)"
     ],
     "tiers": [],
     "source": "https://poe2db.tw/kr/Act"
@@ -1122,8 +26,7 @@
       "Act 3 : Aggorat Level 31 (Vaal Tribe)",
       "Act 4 : Ngamakanui Level 45 (Karui Tribe)",
       "Act 5 : Oriath",
-      "Act 6 : (Azmeri Tribe?)",
-      "poe2db.tw"
+      "Act 6 : (Azmeri Tribe?)"
     ],
     "tiers": [],
     "source": "https://poe2db.tw/kr/Act"
@@ -1139,8 +42,7 @@
       "Act 3 : Aggorat Level 31 (Vaal Tribe)",
       "Act 4 : Ngamakanui Level 45 (Karui Tribe)",
       "Act 5 : Oriath",
-      "Act 6 : (Azmeri Tribe?)",
-      "poe2db.tw"
+      "Act 6 : (Azmeri Tribe?)"
     ],
     "tiers": [],
     "source": "https://poe2db.tw/kr/Act"
@@ -1156,8 +58,7 @@
       "Act 3 : Aggorat Level 31 (Vaal Tribe)",
       "Act 4 : Ngamakanui Level 45 (Karui Tribe)",
       "Act 5 : Oriath",
-      "Act 6 : (Azmeri Tribe?)",
-      "poe2db.tw"
+      "Act 6 : (Azmeri Tribe?)"
     ],
     "tiers": [],
     "source": "https://poe2db.tw/kr/Act"
@@ -1173,8 +74,7 @@
       "Act 3 : Aggorat Level 31 (Vaal Tribe)",
       "Act 4 : Ngamakanui Level 45 (Karui Tribe)",
       "Act 5 : Oriath",
-      "Act 6 : (Azmeri Tribe?)",
-      "poe2db.tw"
+      "Act 6 : (Azmeri Tribe?)"
     ],
     "tiers": [],
     "source": "https://poe2db.tw/kr/Act"
@@ -1190,276 +90,210 @@
       "Act 3 : Aggorat Level 31 (Vaal Tribe)",
       "Act 4 : Ngamakanui Level 45 (Karui Tribe)",
       "Act 5 : Oriath",
-      "Act 6 : (Azmeri Tribe?)",
-      "poe2db.tw"
+      "Act 6 : (Azmeri Tribe?)"
     ],
     "tiers": [],
     "source": "https://poe2db.tw/kr/Act"
   },
   {
-    "mod": "poe2db.tw",
-    "name": "Act",
-    "type": "고유",
-    "slot": "아이템",
-    "mods": [
-      "Act 1 : Ogham (Ezomyte Tribe)",
-      "Act 2 : Vastiri Level 17 (Maraketh Tribe)",
-      "Act 3 : Aggorat Level 31 (Vaal Tribe)",
-      "Act 4 : Ngamakanui Level 45 (Karui Tribe)",
-      "Act 5 : Oriath",
-      "Act 6 : (Azmeri Tribe?)",
-      "poe2db.tw"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/Act"
-  },
-  {
-    "mod": "경로석 아이템 /16",
+    "mod": "루비 접미어: 스킬의 마나 소모의 (4 - 6) %가 생명력 소모로 전환",
     "name": "Waystone",
     "type": "고유",
     "slot": "아이템",
     "mods": [
-      "경로석 아이템 /16",
-      "EndGame Maps /238",
-      "Map Legends /40",
-      "Waystone Ref /116",
-      "Map Device Recipes /14",
-      "Desecrated Waystone Mods /19",
-      "경로석 Mods /107",
-      "Level Resist Penalty /7",
-      "지도 콘텐츠 /142",
-      "Kirac Levels /16"
+      "루비 접미어: 스킬의 마나 소모의 (4 - 6) %가 생명력 소모로 전환",
+      "사파이어 접두어: 주문 피해 (8 - 12) % 증가",
+      "에메랄드 접미어: 재사용 대기시간 회복 속도 (3 - 5) % 증가",
+      "희귀 몬스터가 속성 부여 1 개 추가 보유 지역에서 발견하는 경로석 10 % 증가 희귀 몬스터 25 % 증가",
+      "몬스터가 피해의 (5 - 9) %를 추가 화염 피해로 줌 몬스터의 효율 16 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
+      "몬스터가 피해의 (5 - 9) %를 추가 냉기 피해로 줌 이 지역에서 발견하는 아이템의 희귀도 14 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
+      "몬스터가 피해의 (5 - 9) %를 추가 번개 피해로 줌 무리 규모 8 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
+      "몬스터 피해 (5 - 9) % 증가 마법 및 희귀 몬스터 25 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 25 % 증폭 지역에서 발견하는 경로석 20 % 증폭",
+      "몬스터의 치명타 명중 확률 (80 - 120) % 증가 몬스터의 치명타 피해 보너스 +(11 - 15) % 무리 규모 9 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
+      "몬스터의 생명력 (10 - 14) % 증폭 마법 및 희귀 몬스터 23 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 23 % 증폭 지역에서 발견하는 경로석 15 % 증폭"
     ],
     "tiers": [],
     "source": "https://poe2db.tw/kr/Waystones"
   },
   {
-    "mod": "EndGame Maps /238",
+    "mod": "사파이어 접두어: 주문 피해 (8 - 12) % 증가",
     "name": "Waystone",
     "type": "고유",
     "slot": "아이템",
     "mods": [
-      "경로석 아이템 /16",
-      "EndGame Maps /238",
-      "Map Legends /40",
-      "Waystone Ref /116",
-      "Map Device Recipes /14",
-      "Desecrated Waystone Mods /19",
-      "경로석 Mods /107",
-      "Level Resist Penalty /7",
-      "지도 콘텐츠 /142",
-      "Kirac Levels /16"
+      "루비 접미어: 스킬의 마나 소모의 (4 - 6) %가 생명력 소모로 전환",
+      "사파이어 접두어: 주문 피해 (8 - 12) % 증가",
+      "에메랄드 접미어: 재사용 대기시간 회복 속도 (3 - 5) % 증가",
+      "희귀 몬스터가 속성 부여 1 개 추가 보유 지역에서 발견하는 경로석 10 % 증가 희귀 몬스터 25 % 증가",
+      "몬스터가 피해의 (5 - 9) %를 추가 화염 피해로 줌 몬스터의 효율 16 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
+      "몬스터가 피해의 (5 - 9) %를 추가 냉기 피해로 줌 이 지역에서 발견하는 아이템의 희귀도 14 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
+      "몬스터가 피해의 (5 - 9) %를 추가 번개 피해로 줌 무리 규모 8 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
+      "몬스터 피해 (5 - 9) % 증가 마법 및 희귀 몬스터 25 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 25 % 증폭 지역에서 발견하는 경로석 20 % 증폭",
+      "몬스터의 치명타 명중 확률 (80 - 120) % 증가 몬스터의 치명타 피해 보너스 +(11 - 15) % 무리 규모 9 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
+      "몬스터의 생명력 (10 - 14) % 증폭 마법 및 희귀 몬스터 23 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 23 % 증폭 지역에서 발견하는 경로석 15 % 증폭"
     ],
     "tiers": [],
     "source": "https://poe2db.tw/kr/Waystones"
   },
   {
-    "mod": "Map Legends /40",
+    "mod": "에메랄드 접미어: 재사용 대기시간 회복 속도 (3 - 5) % 증가",
     "name": "Waystone",
     "type": "고유",
     "slot": "아이템",
     "mods": [
-      "경로석 아이템 /16",
-      "EndGame Maps /238",
-      "Map Legends /40",
-      "Waystone Ref /116",
-      "Map Device Recipes /14",
-      "Desecrated Waystone Mods /19",
-      "경로석 Mods /107",
-      "Level Resist Penalty /7",
-      "지도 콘텐츠 /142",
-      "Kirac Levels /16"
+      "루비 접미어: 스킬의 마나 소모의 (4 - 6) %가 생명력 소모로 전환",
+      "사파이어 접두어: 주문 피해 (8 - 12) % 증가",
+      "에메랄드 접미어: 재사용 대기시간 회복 속도 (3 - 5) % 증가",
+      "희귀 몬스터가 속성 부여 1 개 추가 보유 지역에서 발견하는 경로석 10 % 증가 희귀 몬스터 25 % 증가",
+      "몬스터가 피해의 (5 - 9) %를 추가 화염 피해로 줌 몬스터의 효율 16 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
+      "몬스터가 피해의 (5 - 9) %를 추가 냉기 피해로 줌 이 지역에서 발견하는 아이템의 희귀도 14 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
+      "몬스터가 피해의 (5 - 9) %를 추가 번개 피해로 줌 무리 규모 8 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
+      "몬스터 피해 (5 - 9) % 증가 마법 및 희귀 몬스터 25 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 25 % 증폭 지역에서 발견하는 경로석 20 % 증폭",
+      "몬스터의 치명타 명중 확률 (80 - 120) % 증가 몬스터의 치명타 피해 보너스 +(11 - 15) % 무리 규모 9 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
+      "몬스터의 생명력 (10 - 14) % 증폭 마법 및 희귀 몬스터 23 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 23 % 증폭 지역에서 발견하는 경로석 15 % 증폭"
     ],
     "tiers": [],
     "source": "https://poe2db.tw/kr/Waystones"
   },
   {
-    "mod": "Waystone Ref /116",
+    "mod": "희귀 몬스터가 속성 부여 1 개 추가 보유 지역에서 발견하는 경로석 10 % 증가 희귀 몬스터 25 % 증가",
     "name": "Waystone",
     "type": "고유",
     "slot": "아이템",
     "mods": [
-      "경로석 아이템 /16",
-      "EndGame Maps /238",
-      "Map Legends /40",
-      "Waystone Ref /116",
-      "Map Device Recipes /14",
-      "Desecrated Waystone Mods /19",
-      "경로석 Mods /107",
-      "Level Resist Penalty /7",
-      "지도 콘텐츠 /142",
-      "Kirac Levels /16"
+      "루비 접미어: 스킬의 마나 소모의 (4 - 6) %가 생명력 소모로 전환",
+      "사파이어 접두어: 주문 피해 (8 - 12) % 증가",
+      "에메랄드 접미어: 재사용 대기시간 회복 속도 (3 - 5) % 증가",
+      "희귀 몬스터가 속성 부여 1 개 추가 보유 지역에서 발견하는 경로석 10 % 증가 희귀 몬스터 25 % 증가",
+      "몬스터가 피해의 (5 - 9) %를 추가 화염 피해로 줌 몬스터의 효율 16 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
+      "몬스터가 피해의 (5 - 9) %를 추가 냉기 피해로 줌 이 지역에서 발견하는 아이템의 희귀도 14 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
+      "몬스터가 피해의 (5 - 9) %를 추가 번개 피해로 줌 무리 규모 8 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
+      "몬스터 피해 (5 - 9) % 증가 마법 및 희귀 몬스터 25 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 25 % 증폭 지역에서 발견하는 경로석 20 % 증폭",
+      "몬스터의 치명타 명중 확률 (80 - 120) % 증가 몬스터의 치명타 피해 보너스 +(11 - 15) % 무리 규모 9 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
+      "몬스터의 생명력 (10 - 14) % 증폭 마법 및 희귀 몬스터 23 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 23 % 증폭 지역에서 발견하는 경로석 15 % 증폭"
     ],
     "tiers": [],
     "source": "https://poe2db.tw/kr/Waystones"
   },
   {
-    "mod": "Map Device Recipes /14",
+    "mod": "몬스터가 피해의 (5 - 9) %를 추가 화염 피해로 줌 몬스터의 효율 16 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
     "name": "Waystone",
     "type": "고유",
     "slot": "아이템",
     "mods": [
-      "경로석 아이템 /16",
-      "EndGame Maps /238",
-      "Map Legends /40",
-      "Waystone Ref /116",
-      "Map Device Recipes /14",
-      "Desecrated Waystone Mods /19",
-      "경로석 Mods /107",
-      "Level Resist Penalty /7",
-      "지도 콘텐츠 /142",
-      "Kirac Levels /16"
+      "루비 접미어: 스킬의 마나 소모의 (4 - 6) %가 생명력 소모로 전환",
+      "사파이어 접두어: 주문 피해 (8 - 12) % 증가",
+      "에메랄드 접미어: 재사용 대기시간 회복 속도 (3 - 5) % 증가",
+      "희귀 몬스터가 속성 부여 1 개 추가 보유 지역에서 발견하는 경로석 10 % 증가 희귀 몬스터 25 % 증가",
+      "몬스터가 피해의 (5 - 9) %를 추가 화염 피해로 줌 몬스터의 효율 16 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
+      "몬스터가 피해의 (5 - 9) %를 추가 냉기 피해로 줌 이 지역에서 발견하는 아이템의 희귀도 14 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
+      "몬스터가 피해의 (5 - 9) %를 추가 번개 피해로 줌 무리 규모 8 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
+      "몬스터 피해 (5 - 9) % 증가 마법 및 희귀 몬스터 25 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 25 % 증폭 지역에서 발견하는 경로석 20 % 증폭",
+      "몬스터의 치명타 명중 확률 (80 - 120) % 증가 몬스터의 치명타 피해 보너스 +(11 - 15) % 무리 규모 9 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
+      "몬스터의 생명력 (10 - 14) % 증폭 마법 및 희귀 몬스터 23 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 23 % 증폭 지역에서 발견하는 경로석 15 % 증폭"
     ],
     "tiers": [],
     "source": "https://poe2db.tw/kr/Waystones"
   },
   {
-    "mod": "Desecrated Waystone Mods /19",
+    "mod": "몬스터가 피해의 (5 - 9) %를 추가 냉기 피해로 줌 이 지역에서 발견하는 아이템의 희귀도 14 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
     "name": "Waystone",
     "type": "고유",
     "slot": "아이템",
     "mods": [
-      "경로석 아이템 /16",
-      "EndGame Maps /238",
-      "Map Legends /40",
-      "Waystone Ref /116",
-      "Map Device Recipes /14",
-      "Desecrated Waystone Mods /19",
-      "경로석 Mods /107",
-      "Level Resist Penalty /7",
-      "지도 콘텐츠 /142",
-      "Kirac Levels /16"
+      "루비 접미어: 스킬의 마나 소모의 (4 - 6) %가 생명력 소모로 전환",
+      "사파이어 접두어: 주문 피해 (8 - 12) % 증가",
+      "에메랄드 접미어: 재사용 대기시간 회복 속도 (3 - 5) % 증가",
+      "희귀 몬스터가 속성 부여 1 개 추가 보유 지역에서 발견하는 경로석 10 % 증가 희귀 몬스터 25 % 증가",
+      "몬스터가 피해의 (5 - 9) %를 추가 화염 피해로 줌 몬스터의 효율 16 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
+      "몬스터가 피해의 (5 - 9) %를 추가 냉기 피해로 줌 이 지역에서 발견하는 아이템의 희귀도 14 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
+      "몬스터가 피해의 (5 - 9) %를 추가 번개 피해로 줌 무리 규모 8 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
+      "몬스터 피해 (5 - 9) % 증가 마법 및 희귀 몬스터 25 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 25 % 증폭 지역에서 발견하는 경로석 20 % 증폭",
+      "몬스터의 치명타 명중 확률 (80 - 120) % 증가 몬스터의 치명타 피해 보너스 +(11 - 15) % 무리 규모 9 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
+      "몬스터의 생명력 (10 - 14) % 증폭 마법 및 희귀 몬스터 23 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 23 % 증폭 지역에서 발견하는 경로석 15 % 증폭"
     ],
     "tiers": [],
     "source": "https://poe2db.tw/kr/Waystones"
   },
   {
-    "mod": "경로석 Mods /107",
+    "mod": "몬스터가 피해의 (5 - 9) %를 추가 번개 피해로 줌 무리 규모 8 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
     "name": "Waystone",
     "type": "고유",
     "slot": "아이템",
     "mods": [
-      "경로석 아이템 /16",
-      "EndGame Maps /238",
-      "Map Legends /40",
-      "Waystone Ref /116",
-      "Map Device Recipes /14",
-      "Desecrated Waystone Mods /19",
-      "경로석 Mods /107",
-      "Level Resist Penalty /7",
-      "지도 콘텐츠 /142",
-      "Kirac Levels /16"
+      "루비 접미어: 스킬의 마나 소모의 (4 - 6) %가 생명력 소모로 전환",
+      "사파이어 접두어: 주문 피해 (8 - 12) % 증가",
+      "에메랄드 접미어: 재사용 대기시간 회복 속도 (3 - 5) % 증가",
+      "희귀 몬스터가 속성 부여 1 개 추가 보유 지역에서 발견하는 경로석 10 % 증가 희귀 몬스터 25 % 증가",
+      "몬스터가 피해의 (5 - 9) %를 추가 화염 피해로 줌 몬스터의 효율 16 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
+      "몬스터가 피해의 (5 - 9) %를 추가 냉기 피해로 줌 이 지역에서 발견하는 아이템의 희귀도 14 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
+      "몬스터가 피해의 (5 - 9) %를 추가 번개 피해로 줌 무리 규모 8 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
+      "몬스터 피해 (5 - 9) % 증가 마법 및 희귀 몬스터 25 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 25 % 증폭 지역에서 발견하는 경로석 20 % 증폭",
+      "몬스터의 치명타 명중 확률 (80 - 120) % 증가 몬스터의 치명타 피해 보너스 +(11 - 15) % 무리 규모 9 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
+      "몬스터의 생명력 (10 - 14) % 증폭 마법 및 희귀 몬스터 23 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 23 % 증폭 지역에서 발견하는 경로석 15 % 증폭"
     ],
     "tiers": [],
     "source": "https://poe2db.tw/kr/Waystones"
   },
   {
-    "mod": "Level Resist Penalty /7",
+    "mod": "몬스터 피해 (5 - 9) % 증가 마법 및 희귀 몬스터 25 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 25 % 증폭 지역에서 발견하는 경로석 20 % 증폭",
     "name": "Waystone",
     "type": "고유",
     "slot": "아이템",
     "mods": [
-      "경로석 아이템 /16",
-      "EndGame Maps /238",
-      "Map Legends /40",
-      "Waystone Ref /116",
-      "Map Device Recipes /14",
-      "Desecrated Waystone Mods /19",
-      "경로석 Mods /107",
-      "Level Resist Penalty /7",
-      "지도 콘텐츠 /142",
-      "Kirac Levels /16"
+      "루비 접미어: 스킬의 마나 소모의 (4 - 6) %가 생명력 소모로 전환",
+      "사파이어 접두어: 주문 피해 (8 - 12) % 증가",
+      "에메랄드 접미어: 재사용 대기시간 회복 속도 (3 - 5) % 증가",
+      "희귀 몬스터가 속성 부여 1 개 추가 보유 지역에서 발견하는 경로석 10 % 증가 희귀 몬스터 25 % 증가",
+      "몬스터가 피해의 (5 - 9) %를 추가 화염 피해로 줌 몬스터의 효율 16 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
+      "몬스터가 피해의 (5 - 9) %를 추가 냉기 피해로 줌 이 지역에서 발견하는 아이템의 희귀도 14 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
+      "몬스터가 피해의 (5 - 9) %를 추가 번개 피해로 줌 무리 규모 8 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
+      "몬스터 피해 (5 - 9) % 증가 마법 및 희귀 몬스터 25 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 25 % 증폭 지역에서 발견하는 경로석 20 % 증폭",
+      "몬스터의 치명타 명중 확률 (80 - 120) % 증가 몬스터의 치명타 피해 보너스 +(11 - 15) % 무리 규모 9 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
+      "몬스터의 생명력 (10 - 14) % 증폭 마법 및 희귀 몬스터 23 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 23 % 증폭 지역에서 발견하는 경로석 15 % 증폭"
     ],
     "tiers": [],
     "source": "https://poe2db.tw/kr/Waystones"
   },
   {
-    "mod": "지도 콘텐츠 /142",
+    "mod": "몬스터의 치명타 명중 확률 (80 - 120) % 증가 몬스터의 치명타 피해 보너스 +(11 - 15) % 무리 규모 9 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
     "name": "Waystone",
     "type": "고유",
     "slot": "아이템",
     "mods": [
-      "경로석 아이템 /16",
-      "EndGame Maps /238",
-      "Map Legends /40",
-      "Waystone Ref /116",
-      "Map Device Recipes /14",
-      "Desecrated Waystone Mods /19",
-      "경로석 Mods /107",
-      "Level Resist Penalty /7",
-      "지도 콘텐츠 /142",
-      "Kirac Levels /16"
+      "루비 접미어: 스킬의 마나 소모의 (4 - 6) %가 생명력 소모로 전환",
+      "사파이어 접두어: 주문 피해 (8 - 12) % 증가",
+      "에메랄드 접미어: 재사용 대기시간 회복 속도 (3 - 5) % 증가",
+      "희귀 몬스터가 속성 부여 1 개 추가 보유 지역에서 발견하는 경로석 10 % 증가 희귀 몬스터 25 % 증가",
+      "몬스터가 피해의 (5 - 9) %를 추가 화염 피해로 줌 몬스터의 효율 16 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
+      "몬스터가 피해의 (5 - 9) %를 추가 냉기 피해로 줌 이 지역에서 발견하는 아이템의 희귀도 14 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
+      "몬스터가 피해의 (5 - 9) %를 추가 번개 피해로 줌 무리 규모 8 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
+      "몬스터 피해 (5 - 9) % 증가 마법 및 희귀 몬스터 25 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 25 % 증폭 지역에서 발견하는 경로석 20 % 증폭",
+      "몬스터의 치명타 명중 확률 (80 - 120) % 증가 몬스터의 치명타 피해 보너스 +(11 - 15) % 무리 규모 9 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
+      "몬스터의 생명력 (10 - 14) % 증폭 마법 및 희귀 몬스터 23 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 23 % 증폭 지역에서 발견하는 경로석 15 % 증폭"
     ],
     "tiers": [],
     "source": "https://poe2db.tw/kr/Waystones"
   },
   {
-    "mod": "Kirac Levels /16",
+    "mod": "몬스터의 생명력 (10 - 14) % 증폭 마법 및 희귀 몬스터 23 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 23 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
     "name": "Waystone",
     "type": "고유",
     "slot": "아이템",
     "mods": [
-      "경로석 아이템 /16",
-      "EndGame Maps /238",
-      "Map Legends /40",
-      "Waystone Ref /116",
-      "Map Device Recipes /14",
-      "Desecrated Waystone Mods /19",
-      "경로석 Mods /107",
-      "Level Resist Penalty /7",
-      "지도 콘텐츠 /142",
-      "Kirac Levels /16"
+      "루비 접미어: 스킬의 마나 소모의 (4 - 6) %가 생명력 소모로 전환",
+      "사파이어 접두어: 주문 피해 (8 - 12) % 증가",
+      "에메랄드 접미어: 재사용 대기시간 회복 속도 (3 - 5) % 증가",
+      "희귀 몬스터가 속성 부여 1 개 추가 보유 지역에서 발견하는 경로석 10 % 증가 희귀 몬스터 25 % 증가",
+      "몬스터가 피해의 (5 - 9) %를 추가 화염 피해로 줌 몬스터의 효율 16 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
+      "몬스터가 피해의 (5 - 9) %를 추가 냉기 피해로 줌 이 지역에서 발견하는 아이템의 희귀도 14 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
+      "몬스터가 피해의 (5 - 9) %를 추가 번개 피해로 줌 무리 규모 8 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
+      "몬스터 피해 (5 - 9) % 증가 마법 및 희귀 몬스터 25 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 25 % 증폭 지역에서 발견하는 경로석 20 % 증폭",
+      "몬스터의 치명타 명중 확률 (80 - 120) % 증가 몬스터의 치명타 피해 보너스 +(11 - 15) % 무리 규모 9 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
+      "몬스터의 생명력 (10 - 14) % 증폭 마법 및 희귀 몬스터 23 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 23 % 증폭 지역에서 발견하는 경로석 15 % 증폭"
     ],
     "tiers": [],
     "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "mod": "10장 Area /0",
-    "name": "Endgame",
-    "type": "고유",
-    "slot": "아이템",
-    "mods": [
-      "10장 Area /0",
-      "10장 퀘스트 /33",
-      "Text Audio /16",
-      "Added 30 new Endgame Map Areas.",
-      "Added 40+ Ancient Modifiers that have a chance to appear on any map outside the fortress",
-      "poe2db.tw"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/EndGame"
-  },
-  {
-    "mod": "10장 퀘스트 /33",
-    "name": "Endgame",
-    "type": "고유",
-    "slot": "아이템",
-    "mods": [
-      "10장 Area /0",
-      "10장 퀘스트 /33",
-      "Text Audio /16",
-      "Added 30 new Endgame Map Areas.",
-      "Added 40+ Ancient Modifiers that have a chance to appear on any map outside the fortress",
-      "poe2db.tw"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/EndGame"
-  },
-  {
-    "mod": "Text Audio /16",
-    "name": "Endgame",
-    "type": "고유",
-    "slot": "아이템",
-    "mods": [
-      "10장 Area /0",
-      "10장 퀘스트 /33",
-      "Text Audio /16",
-      "Added 30 new Endgame Map Areas.",
-      "Added 40+ Ancient Modifiers that have a chance to appear on any map outside the fortress",
-      "poe2db.tw"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/EndGame"
   },
   {
     "mod": "Added 30 new Endgame Map Areas.",
@@ -1467,12 +301,8 @@
     "type": "고유",
     "slot": "아이템",
     "mods": [
-      "10장 Area /0",
-      "10장 퀘스트 /33",
-      "Text Audio /16",
       "Added 30 new Endgame Map Areas.",
-      "Added 40+ Ancient Modifiers that have a chance to appear on any map outside the fortress",
-      "poe2db.tw"
+      "Added 40+ Ancient Modifiers that have a chance to appear on any map outside the fortress"
     ],
     "tiers": [],
     "source": "https://poe2db.tw/kr/EndGame"
@@ -1483,28 +313,8 @@
     "type": "고유",
     "slot": "아이템",
     "mods": [
-      "10장 Area /0",
-      "10장 퀘스트 /33",
-      "Text Audio /16",
       "Added 30 new Endgame Map Areas.",
-      "Added 40+ Ancient Modifiers that have a chance to appear on any map outside the fortress",
-      "poe2db.tw"
-    ],
-    "tiers": [],
-    "source": "https://poe2db.tw/kr/EndGame"
-  },
-  {
-    "mod": "poe2db.tw",
-    "name": "Endgame",
-    "type": "고유",
-    "slot": "아이템",
-    "mods": [
-      "10장 Area /0",
-      "10장 퀘스트 /33",
-      "Text Audio /16",
-      "Added 30 new Endgame Map Areas.",
-      "Added 40+ Ancient Modifiers that have a chance to appear on any map outside the fortress",
-      "poe2db.tw"
+      "Added 40+ Ancient Modifiers that have a chance to appear on any map outside the fortress"
     ],
     "tiers": [],
     "source": "https://poe2db.tw/kr/EndGame"
