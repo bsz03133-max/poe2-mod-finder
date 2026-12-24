@@ -22,7 +22,39 @@ HEADERS = {
     "Accept-Language": "ko-KR,ko;q=0.9,en-US;q=0.8",
 }
 
-# 명백한 비옵션/메타/탭 문자열만 최소한으로 제외 (숫자 없는 옵션은 보존)
+# Modifiers 첫 줄 제외 구간(퀄리티~프로스페로의 동전) + 요청한 유물~경로석 구간
+SKIP_MODIFIER_LABELS = {
+    "퀄리티",
+    "액체 감정",
+    "탐험 일지",
+    "타락",
+    "금고",
+    "유물",
+    "경로석",
+    "새겨진 결전",
+    "훼손된 속성",
+    "프로스페로의 동전",
+    "단지 유물",
+    "손잡이 항아리 유물",
+    "화병 유물",
+    "인장 유물",
+    "궤짝 유물",
+    "융단 유물",
+    "향 유물",
+    "서판",
+    "균열 서판",
+    "탐험 서판",
+    "환영 서판",
+    "의식 서판",
+    "방사능 노출 서판",
+    "감독관 서판",
+    "심연 서판",
+    "사원 서판",
+    "경로석(Low)",
+    "경로석(Mid)",
+    "경로석(Top)",
+}
+
 META_EXACT_RE = re.compile(
     r"^(cookie|privacy|terms|copyright|poe2db\.tw|release version|patch notes)$",
     re.I,
@@ -56,6 +88,20 @@ def fetch_soup(url: str):
         return None
 
 
+def collect_modifier_skip_urls(soup: BeautifulSoup, seed: str) -> set[str]:
+    """Modifiers 페이지에서 제외 대상 라벨에 매칭되는 링크 URL 수집"""
+    skip_urls = set()
+    for a in soup.select("a[href]"):
+        label = clean_text(a.get_text(" "))
+        if label in SKIP_MODIFIER_LABELS or label.startswith("경로석"):
+            href = (a.get("href") or "").strip()
+            if not href or href.startswith("#") or href.startswith("javascript:"):
+                continue
+            full = urljoin(seed, href).split("#")[0].split("?")[0]
+            skip_urls.add(full)
+    return skip_urls
+
+
 def collect_urls() -> list[str]:
     urls = []
     seen = set()
@@ -65,12 +111,21 @@ def collect_urls() -> list[str]:
         if not soup:
             continue
 
+        skip_urls = collect_modifier_skip_urls(soup, seed) if "Modifiers" in seed else set()
         count = 0
+
         for a in soup.select("a[href]"):
+            label = clean_text(a.get_text(" "))
+            if "Modifiers" in seed and (label in SKIP_MODIFIER_LABELS or label.startswith("경로석")):
+                continue
+
             href = (a.get("href") or "").strip()
             if not href or href.startswith("#") or href.startswith("javascript:"):
                 continue
             full = urljoin(seed, href).split("#")[0].split("?")[0]
+            if full in skip_urls:
+                continue
+
             parsed = urlparse(full)
             if "poe2db.tw" not in parsed.netloc or not parsed.path.startswith("/kr/"):
                 continue
@@ -89,7 +144,6 @@ def collect_urls() -> list[str]:
 
 
 def extract_card_lines(soup: BeautifulSoup, title: str) -> tuple[str, list[str]]:
-    """카드 상단 부위/분류 문자열과 실제 옵션 줄 목록을 분리 추출"""
     slot = ""
     card_roots = soup.select(".item-box, .unique-mods")
     for card in card_roots:
@@ -130,7 +184,6 @@ def extract_card_lines(soup: BeautifulSoup, title: str) -> tuple[str, list[str]]
 
 
 def detect_explicit_type(title: str, slot: str, url: str) -> str:
-    """본문 스캔 대신 제목/슬롯/URL의 명시적 단서만 사용 (오판 시 빈 문자열)"""
     if "Support_Gems" in url or "보조 젬" in title or "보조 젬" in slot:
         return "보조젬"
     if "Modifiers" in url:
