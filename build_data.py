@@ -2,16 +2,15 @@ import json
 import os
 import re
 import time
+from collections import Counter
 from urllib.parse import urljoin, urlparse
+
 import requests
 from bs4 import BeautifulSoup
 
-SEED_PAGES = [
-    ("https://poe2db.tw/kr/Unique_item", "고유", "아이템"),
-    ("https://poe2db.tw/kr/Body_Armours", "고유", "갑옷"),
-    ("https://poe2db.tw/kr/Jewels", "고유", "주얼"),
-    ("https://poe2db.tw/kr/Modifiers", "모드", "장비"),
-    ("https://poe2db.tw/kr/Support_Gems", "보조젬", "젬"),
+SEED_URLS = [
+    "https://poe2db.tw/kr/Unique_item",
+    "https://poe2db.tw/kr/Body_Armours",
 ]
 
 HEADERS = {
@@ -20,190 +19,154 @@ HEADERS = {
 }
 
 SKIP_SLUGS = {
-    "Unique_item", "Body_Armours", "Jewels", "Modifiers", "Support_Gems",
-    "Items", "Uniques", "Keywords", "Crafting", "Atlas", "Passive_Skill_Tree"
+    "", "Unique_item", "Body_Armours", "Jewels", "Modifiers",
+    "Support_Gems", "Items", "Uniques", "Keywords", "Crafting",
 }
 
-NOISE_PREFIXES = (
-    "요구 사항:", "레벨:", "퀄리티:", "방어도:", "회피:", "에너지 보호막:",
-    "Base Movement Speed", "Stats |", "Family |", "Domains |", "GenerationType",
-    "Craft Tags", "룬벼림:", "바알 오브", "아이템 레벨", "지역", "Weight",
-    "Dropped by", "Acronym", "Icon", "Release Version", "BaseType", "편집", "Wikis"
+NOISE_RE = re.compile(
+    r"(요구 사항|퀄리티:|방어도:|회피:|에너지 보호막:|Base Movement Speed|"
+    r"Stats\s*\||Family\s*\||Domains\s*\||Craft Tags|룬벼림|바알 오브|"
+    r"아이템 레벨|Dropped by|Release Version|BaseType|cookie|privacy)",
+    re.I,
 )
 
+MAX_ITEMS = 30  # 1차 검증용 상한 (Actions 시간/노이즈 통제)
+
+
 def clean(s: str) -> str:
-    return re.sub(r"\s+", " ", (s or "").replace("—", "—")).strip()
+    return re.sub(r"\s+", " ", (s or "").replace("—", "-")).strip()
+
 
 def fetch_soup(url: str):
     try:
-        r = requests.get(url, headers=HEADERS, timeout=20)
-        r.raise_for_status()
-        return BeautifulSoup(r.text, "html.parser")
-    except Exception as e:
-        print(f"[SKIP] {url}: {e}")
+        resp = requests.get(url, headers=HEADERS, timeout=20)
+        resp.raise_for_status()
+        return BeautifulSoup(resp.text, "html.parser")
+    except Exception as exc:
+        print(f"[SKIP] {url}: {exc}")
         return None
 
-def detect_mod_affix_type(text: str, fallback: str = "접두어") -> str:
-    if any(k in text for k in ("접미어", "Suffix", "저항", "속도", "치명타 배율", "생명력 재생")):
-        if "접두어" not in text and "Prefix" not in text:
-            return "접미어" if "접미" in text or "Suffix" in text else fallback
-    if "접두어" in text or "Prefix" in text:
-        return "접두어"
-    return fallback
 
-def extract_tiers_from_tables(soup: BeautifulSoup) -> list[dict]:
-    tiers = []
-    for tr in soup.select("table tr"):
-        cols = [clean(td.get_text(" ")) for td in tr.select("th, td")]
-        if len(cols) < 2:
-            continue
-        joined = " ".join(cols)
-        m_tier = re.search(r"\b(T\d+|P\d+|S\d+|티어\s*\d+)\b", joined, re.I)
-        m_range = re.search(r"[+\-]?\(?\d+(?:\.\d+)?\s*[—–\-~]\s*\d+(?:\.\d+)?\)?\s*%?", joined)
-        if m_tier and m_range:
-            tiers.append({
-                "tier": m_tier.group(1).upper(),
-                "range": m_range.group(0),
-                "detail": " | ".join(cols[:4])
-            })
-    # 중복 티어 제거
-    uniq = []
+def collect_candidate_urls() -> list[str]:
+    urls = []
     seen = set()
-    for t in tiers:
-        k = (t["tier"], t["range"])
-        if k not in seen:
-            seen.add(k)
-            uniq.append(t)
-    return uniq[:12]
-
-def collect_targets() -> list[tuple[str, str, str]]:
-    found = []
-    seen_urls = set()
-    for seed_url, kind, default_slot in SEED_PAGES:
-        soup = fetch_soup(seed_url)
+    for seed in SEED_URLS:
+        soup = fetch_soup(seed)
         if not soup:
             continue
         for a in soup.select("a[href]"):
-            full = urljoin(seed_url, a.get("href", ""))
+            full = urljoin(seed, a.get("href", "")).split("#")[0]
             parsed = urlparse(full)
             if "poe2db.tw" not in parsed.netloc or "/kr/" not in parsed.path:
                 continue
             slug = parsed.path.split("/kr/", 1)[1].strip("/")
-            if not slug or "/" in slug or slug in SKIP_SLUGS:
+            if "/" in slug or slug in SKIP_SLUGS:
                 continue
-            if full not in seen_urls:
-                seen_urls.add(full)
-                found.append((full, kind, default_slot))
+            if full not in seen:
+                seen.add(full)
+                urls.append(full)
+                if len(urls) >= MAX_ITEMS:
+                    return urls
         time.sleep(0.6)
-    return found[:300]
+    return urls
 
-def parse_page(url: str, kind: str, default_slot: str) -> list[dict]:
+
+def detect_slot(title: str, text: str) -> str:
+    for slot in ("갑옷", "투구", "장갑", "장화", "방패", "반지", "목걸이", "허리띠", "주얼"):
+        if slot in title or f"\n{slot}\n" in text:
+            return slot
+    return "아이템"
+
+
+def parse_item_page(url: str) -> list[dict]:
     soup = fetch_soup(url)
     if not soup:
         return []
 
-    title_el = soup.select_one("h1, .page-title, title")
-    raw_title = clean(title_el.get_text(" ") if title_el else "")
+    h1 = soup.select_one("h1")
+    raw_title = clean(h1.get_text(" ") if h1 else "")
     raw_title = re.sub(r"\s*-\s*PoE2DB.*$", "", raw_title)
-    name = raw_title.split(" ")[0] if raw_title else ""
-    if not name or len(name) > 40:
+    if not raw_title or len(raw_title) > 60:
         return []
 
-    slot = default_slot
+    name = raw_title.split(" ")[0]
     page_text = soup.get_text("\n")
-    for s in ("갑옷", "투구", "장갑", "장화", "방패", "반지", "목걸이", "허리띠", "주얼", "지팡이", "활", "검", "도끼", "철퇴", "보조 젬", "젬"):
-        if s in raw_title or f"\n{s}\n" in page_text:
-            slot = "보조 젬" if s == "젬" else s
-            break
-
-    # 보조 젬 페이지 판별
-    is_support = (kind == "보조젬") or ("보조 젬" in raw_title) or ("Support" in url)
+    slot = detect_slot(raw_title, page_text)
 
     mods = []
     seen_mods = set()
-    for el in soup.select(".unique-mods, .item-box, .mods, .explicitMod, li, p, div"):
-        if len(el.find_all(["table", "ul", "ol"])) > 0:
+    for el in soup.select("li, p, div.explicitMod, .item-box li, .unique-mods li"):
+        if el.find(["table", "ul", "ol"]):
             continue
-        txt = clean(el.get_text(" "))
-        if not txt or len(txt) < 4 or len(txt) > 120 or txt == raw_title:
+        line = clean(el.get_text(" "))
+        if not (4 <= len(line) <= 100) or line == raw_title:
             continue
-        if txt.startswith(NOISE_PREFIXES):
+        if NOISE_RE.search(line):
             continue
-        if "호신부" in txt and ("동결 지속시간" in txt or "출혈 지속시간" in txt or "점화 지대" in txt):
-            continue
-        if re.search(r"(슬롯|사용 불가|강화 부여|저항|생명력|마나|치명타|속도|피해|회피|방어도|보호막|획득|부여|보조|증폭|추가)", txt):
-            if txt not in seen_mods:
-                seen_mods.add(txt)
-                mods.append(txt)
-        if len(mods) >= 12:
+        if re.search(r"[+\-]?\(?\d|저항|생명력|마나|치명타|속도|피해|회피|방어도|보호막|호신부|강화", line):
+            if line not in seen_mods:
+                seen_mods.add(line)
+                mods.append(line)
+        if len(mods) >= 10:
             break
 
     if not mods:
         return []
 
-    tiers = extract_tiers_from_tables(soup)
-    rows = []
-
-    if is_support:
-        for m in mods[:6]:
-            rows.append({
-                "mod": m,
-                "name": raw_title,
-                "type": "보조젬",
-                "slot": "보조 젬",
-                "mods": mods[:12],
-                "tiers": []
-            })
-        return rows
-
-    if kind == "모드":
-        # 접두어 / 접미어 구분 및 티어 정보 부착
-        affix_type = detect_mod_affix_type(page_text[:4000], "접두어")
-        for m in mods[:8]:
-            rows.append({
-                "mod": m,
-                "name": f"{affix_type} ({slot})",
-                "type": affix_type,
-                "slot": slot,
-                "mods": [],
-                "tiers": tiers
-            })
-        return rows
-
-    # 고유 아이템: 전체 옵션 배열(mods)을 함께 저장해 호버 시 노출
-    for m in mods[:10]:
-        rows.append({
+    return [
+        {
             "mod": m,
             "name": name,
             "type": "고유",
             "slot": slot,
-            "mods": mods[:12],
-            "tiers": []
-        })
-    return rows
+            "mods": mods,
+            "tiers": [],
+            "source": url,
+        }
+        for m in mods
+    ]
+
+
+def validate_rows(rows: list[dict]) -> tuple[bool, str]:
+    if len(rows) < 10:
+        return False, f"행 수 부족({len(rows)}개)"
+    bad_names = sum(1 for r in rows if not r.get("name") or NOISE_RE.search(r["name"]))
+    if bad_names / len(rows) > 0.2:
+        return False, f"이름 노이즈 비율 과다({bad_names}/{len(rows)})"
+    unique_items = {r["name"] for r in rows}
+    if len(unique_items) < 3:
+        return False, f"고유 아이템 종류 부족({len(unique_items)}종)"
+    return True, f"정상({len(rows)}행, {len(unique_items)}종)"
+
 
 def main():
-    targets = collect_targets()
-    all_rows = []
+    urls = collect_candidate_urls()
+    rows = []
     seen = set()
-    for url, kind, slot in targets:
-        for r in parse_page(url, kind, slot):
-            key = (r["type"], r["name"], r["mod"])
+
+    for url in urls:
+        for item in parse_item_page(url):
+            key = (item["name"], item["mod"])
             if key not in seen:
                 seen.add(key)
-                all_rows.append(r)
+                rows.append(item)
         time.sleep(0.35)
 
-    if len(all_rows) < 10:
-        print(f"[WARN] 수집량 부족({len(all_rows)}개). 기존 data.json 보호.")
+    ok, reason = validate_rows(rows)
+    print(f"[CHECK] {reason}")
+    if not ok:
+        print("[ABORT] 기존 data.json을 보호하기 위해 저장하지 않습니다.")
         if not os.path.exists("data.json"):
             with open("data.json", "w", encoding="utf-8") as f:
                 json.dump([], f, ensure_ascii=False, indent=2)
         return
 
     with open("data.json", "w", encoding="utf-8") as f:
-        json.dump(all_rows, f, ensure_ascii=False, indent=2)
-    print(f"[OK] data.json 갱신 완료: {len(all_rows)}개")
+        json.dump(rows, f, ensure_ascii=False, indent=2)
+
+    slot_counts = Counter(r["slot"] for r in rows)
+    print(f"[OK] data.json 저장 완료: {dict(slot_counts)}")
+
 
 if __name__ == "__main__":
     main()
