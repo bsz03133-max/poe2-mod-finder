@@ -1,2878 +1,344 @@
-[
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "희귀 기본 주얼 에서 무작위 속성 하나를 제거하고 확정적인 제작된 속성 하나를 새로 부여합니다.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "루비 접두어: 방어도 (12 — 18) % 증가",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "사파이어 접두어: 에너지 보호막 최대치 (12 — 18) % 증가",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "에메랄드 접두어: 회피 (12 — 18) % 증가",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "루비 접두어: 화염 피해 (8 — 12) % 증가",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "사파이어 접두어: 냉기 피해 (8 — 12) % 증가",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "에메랄드 접두어: 번개 피해 (8 — 12) % 증가",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "루비 접두어: 일반 물리 피해 (8 — 12) % 증가",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "사파이어 접두어: 카오스 피해 (8 — 12) % 증가",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "에메랄드 접두어: 원소 피해 (8 — 12) % 증가",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "루비 접두어: 공격 피해 (8 — 12) % 증가",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "사파이어 접미어: 시전 속도 (2 — 4) % 증가",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "에메랄드 접미어: 공격 속도 (2 — 4) % 증가",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "루비 접미어: 스킬의 마나 소모의 (4 — 6) %가 생명력 소모로 전환",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "사파이어 접두어: 주문 피해 (8 — 12) % 증가",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "에메랄드 접미어: 재사용 대기시간 회복 속도 (3 — 5) % 증가",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "루비 접미어: 생명력 재생 속도 (6 — 9) % 증가",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "사파이어 접미어: 처치 시 마나의 (1 — 2) % 회복",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "에메랄드 접미어: 처치 시 생명력의 (1 — 2) % 회복",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "루비 접미어: 근접 명중 시 격노 1 획득",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "사파이어 접미어: 스킬 효과 지속시간 (6 — 9) % 증가",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "에메랄드 접두어: 플레이어가 유발하는 상태 이상 의 강도 (8 — 12) % 증가",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "루비 접미어: 치명타 피해 보너스 (12 — 18) % 증가",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "사파이어 접미어: 치명타 피해 보너스 (12 — 18) % 증가",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "에메랄드 접미어: 치명타 피해 보너스 (12 — 18) % 증가",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "루비 접두어: 격노 최대치 +(1 — 2)",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "사파이어 접두어: 효과 범위 (4 — 6) % 증가",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "에메랄드 접미어: 이동 속도 (1 — 2) % 증가",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "루비 접미어: 화염 저항 최대치 +1 %",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "사파이어 접미어: 냉기 저항 최대치 +1 %",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "에메랄드 접미어: 번개 저항 최대치 +1 %",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "다이아몬드 접미어: 카오스 저항 최대치 +1 %",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "희귀 오래된 주얼 에서 무작위 속성 하나를 제거하고 확정적인 제작된 속성 하나를 새로 부여합니다.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "루비 접두어: 반경 내 소형 패시브 스킬이 방어도 (2 — 3) % 증가도 부여",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "사파이어 접두어: 반경 내 소형 패시브 스킬이 에너지 보호막 최대치 (2 — 3) % 증가도 부여",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "에메랄드 접두어: 반경 내 소형 패시브 스킬이 회피 (2 — 3) % 증가도 부여",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "루비 접두어: 반경 내 소형 패시브 스킬이 화염 피해 (1 — 2) % 증가도 부여",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "사파이어 접두어: 반경 내 소형 패시브 스킬이 냉기 피해 (1 — 2) % 증가도 부여",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "에메랄드 접두어: 반경 내 소형 패시브 스킬이 번개 피해 (1 — 2) % 증가도 부여",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "루비 접두어: 반경 내 소형 패시브 스킬이 일반 물리 피해 (1 — 2) % 증가도 부여",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "사파이어 접두어: 반경 내 소형 패시브 스킬이 카오스 피해 (1 — 2) % 증가도 부여",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "에메랄드 접두어: 반경 내 소형 패시브 스킬이 원소 피해 (1 — 2) % 증가도 부여",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "루비 접두어: 반경 내 소형 패시브 스킬이 공격 피해 (1 — 2) % 증가도 부여",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "사파이어 접미어: 반경 내 주요 패시브 스킬이 시전 속도 (1 — 2) % 증가도 부여",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "에메랄드 접미어: 반경 내 주요 패시브 스킬이 공격 속도 (1 — 2) % 증가도 부여",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "루비 접미어: 반경 내 주요 패시브 스킬이 스킬의 마나 소모의 (2 — 3) %가 생명력 소모로 전환 도 부여",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "사파이어 접두어: 반경 내 소형 패시브 스킬이 주문 피해 (1 — 2) % 증가도 부여",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "에메랄드 접미어: 반경 내 주요 패시브 스킬이 재사용 대기시간 회복 속도 (1 — 3) % 증가도 부여",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "루비 접미어: 반경 내 주요 패시브 스킬이 생명력 재생 속도 (3 — 5) % 증가도 부여",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "사파이어 접미어: 반경 내 주요 패시브 스킬이 처치 시 마나의 1 % 회복도 부여",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "에메랄드 접미어: 반경 내 주요 패시브 스킬이 처치 시 생명력의 1 % 회복도 부여",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "루비 접미어: 반경 내 주요 패시브 스킬이 근접 명중 시 격노 1 획득도 부여",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "사파이어 접미어: 반경 내 주요 패시브 스킬이 스킬 효과 지속시간 (3 — 5) % 증가도 부여",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "에메랄드 접두어: 반경 내 주요 패시브 스킬이 플레이어가 유발하는 상태 이상 의 강도 (4 — 6) % 증가도 부여",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "루비 접미어: 반경 내 주요 패시브 스킬이 치명타 피해 보너스 (6 — 9) % 증가도 부여",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "사파이어 접미어: 반경 내 주요 패시브 스킬이 치명타 피해 보너스 (6 — 9) % 증가도 부여",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "에메랄드 접미어: 반경 내 주요 패시브 스킬이 치명타 피해 보너스 (6 — 9) % 증가도 부여",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "루비 접두어: 반경 내 주요 패시브 스킬이 격노 최대치 +1 도 부여",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "사파이어 접두어: 반경 내 주요 패시브 스킬이 효과 범위 (2 — 3) % 증가도 부여",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "에메랄드 접미어: 반경 내 주요 패시브 스킬이 이동 속도 1 % 증가도 부여",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "루비 접두어: 반경 내 냉기 및 번개 피해의 증가 및 감소가 변형되어 화염 피해에 적용",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "사파이어 접두어: 반경 내 화염 및 번개 피해의 증가 및 감소가 변형되어 냉기 피해에 적용",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "에메랄드 접두어: 반경 내 냉기 및 화염 피해의 증가 및 감소가 변형되어 번개 피해에 적용",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "루비 접미어: 에메랄드 및 사파이어가 장착된 동안 명중 시 적 쇠잔 유발",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "사파이어 접미어: 루비 및 에메랄드가 장착된 동안 명중 시 적 원소 노출 유발",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "에메랄드 접미어: 루비 및 사파이어가 장착된 동안 명중 시 적 실명 유발",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "루비 접두어: 접미어 효과 (40 — 60) % 증가",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "루비 접미어: 접두어 효과 (40 — 60) % 증가",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "사파이어 접두어: 접미어 효과 (40 — 60) % 증가",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "사파이어 접미어: 접두어 효과 (40 — 60) % 증가",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "에메랄드 접두어: 접미어 효과 (40 — 60) % 증가",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "에메랄드 접미어: 접두어 효과 (40 — 60) % 증가",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "다이아몬드 접두어: 접미어 효과 (40 — 60) % 증가",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "다이아몬드 접미어: 접두어 효과 (40 — 60) % 증가",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "희귀 기본 주얼 에서 무작위 속성 하나를 제거하고 확정적인 분열된 제작된 속성 하나를 새로 부여합니다.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "루비 접두어: 접미어 속성 부여의 최대 개수 +1 개",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "루비 접미어: 접두어 속성 부여의 최대 개수 +1 개",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "사파이어 접두어: 접미어 속성 부여의 최대 개수 +1 개",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "사파이어 접미어: 접두어 속성 부여의 최대 개수 +1 개",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "에메랄드 접두어: 접미어 속성 부여의 최대 개수 +1 개",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "에메랄드 접미어: 접두어 속성 부여의 최대 개수 +1 개",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "다이아몬드 접두어: 접미어 속성 부여의 최대 개수 +1 개",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "다이아몬드 접미어: 접두어 속성 부여의 최대 개수 +1 개",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "루비 접두어: 반경이 대형으로 업그레이드 반경 내 소형 패시브 스킬 효과 25 % 감소 local jewel effect base radius [300]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "사파이어 접두어: 반경이 대형으로 업그레이드 반경 내 소형 패시브 스킬 효과 25 % 감소 local jewel effect base radius [300]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "에메랄드 접두어: 반경이 대형으로 업그레이드 반경 내 소형 패시브 스킬 효과 25 % 감소 local jewel effect base radius [300]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "다이아몬드 접두어: 반경이 대형으로 업그레이드 반경 내 소형 패시브 스킬 효과 25 % 감소 local jewel effect base radius [300]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "루비 접미어: 반경 내 주요 패시브 스킬이 화염 저항 +(5 — 7) %도 부여",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "사파이어 접미어: 반경 내 주요 패시브 스킬이 냉기 저항 +(5 — 7) %도 부여",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "에메랄드 접미어: 반경 내 주요 패시브 스킬이 번개 저항 +(5 — 7) %도 부여",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "다이아몬드 접미어: 반경 내 주요 패시브 스킬이 카오스 저항 +(4 — 5) %도 부여",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "희귀 오래된 주얼 에서 무작위 속성 하나를 제거하고 확정적인 분열된 제작된 속성 하나를 새로 부여합니다.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "무작위 룬 명문이 있는 룬 유적 인카운터를 시작합니다.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "추가 속성 주입 3 회 가능",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "Source: Delirium",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "The mist also offers a strange crafting material: Liquid Emotions. By combining these emotions, you are able to instill your amulet with a notable from the passive skill tree. This is like gaining an extra passive point for free attached to your gear.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "They are also particularly great because you don't have to traverse the tree to get to them, allowing you to get off class bonuses that would normally be much harder to get.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "Liquid Emotions can also be used to instill your endgame maps, applying “Delirious” to them and adding additional difficulty and rewards, allowing you to further juice your endgame maps.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "Distilled Emotions have been renamed to Liquid Emotions.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "The 3 lowest tiers of Liquid Emotions are now called Diluted Liquid Emotions, while the 3 highest tiers are now called Concentrated Liquid Emotions, to better distinguish between the tiers.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Liquid Emotions",
-    "slot": "",
-    "mod": "Diluted and Concentrated Liquid Emotions have also received new 2D art.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Liquid_Emotions"
-  },
-  {
-    "name": "Expedition Logbook",
-    "slot": "",
-    "mod": "아틀라스에서 해양 환경을 드러냅니다.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Expedition_Logbook"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "Corrupted Acronym",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "monster is corrupted display [1]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "monster items drop corrupted % [5]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "몬스터의 생명력 (30 — 39) % 증폭 지역에서 발견하는 아이템이 (1 — 3) % 확률로 타락 지역에 타락한 바알 몬스터 무리 1 개 추가 등장 map item drop quantity +% [10]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "지역에서 발견하는 아이템이 (1 — 3) % 확률로 타락 지역에 타락한 바알 몬스터 무리 2 개 추가 등장 플레이어의 생명력 및 에너지 보호막 회복 속도 40 % 감폭 map item drop quantity +% [15]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "몬스터가 투사체 2 개 추가 발사 지역에서 발견하는 아이템이 (1 — 3) % 확률로 타락 지역에 타락한 바알 몬스터 무리 1 개 추가 등장 map item drop quantity +% [10]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "몬스터의 효과 범위 70 % 증가 지역에서 발견하는 아이템이 (1 — 3) % 확률로 타락 지역에 타락한 바알 몬스터 무리 1 개 추가 등장 map item drop quantity +% [12]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "몬스터의 치명타 명중 확률 (260 — 300) % 증가 몬스터의 치명타 피해 보너스 +(36 — 40) % 지역에서 발견하는 아이템이 (1 — 3) % 확률로 타락 지역에 타락한 바알 몬스터 무리 2 개 추가 등장 map item drop quantity +% [18]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "몬스터의 물리 피해 감소 + 30 % 지역에서 발견하는 아이템이 (1 — 3) % 확률로 타락 지역에 타락한 바알 몬스터 무리 1 개 추가 등장 map item drop quantity +% [10]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "몬스터 피해 (20 — 24) % 증가 지역에서 발견하는 아이템이 (1 — 3) % 확률로 타락 지역에 타락한 바알 몬스터 무리 1 개 추가 등장 map item drop quantity +% [15]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "몬스터가 물리 피해의 (70 — 89) %를 추가 화염 피해로 줌 지역에서 발견하는 아이템이 (1 — 3) % 확률로 타락 지역에 타락한 바알 몬스터 무리 1 개 추가 등장 map item drop quantity +% [12]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "몬스터가 물리 피해의 (70 — 89) %를 추가 냉기 피해로 줌 지역에서 발견하는 아이템이 (1 — 3) % 확률로 타락 지역에 타락한 바알 몬스터 무리 1 개 추가 등장 map item drop quantity +% [12]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "몬스터가 물리 피해의 (70 — 89) %를 추가 번개 피해로 줌 지역에서 발견하는 아이템이 (1 — 3) % 확률로 타락 지역에 타락한 바알 몬스터 무리 1 개 추가 등장 map item drop quantity +% [12]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "몬스터의 이동 속도 (20 — 25) % 증가 몬스터의 공격 속도 (25 — 35) % 증가 몬스터의 시전 속도 (25 — 35) % 증가 지역에서 발견하는 아이템이 (1 — 3) % 확률로 타락 지역에 타락한 바알 몬스터 무리 2 개 추가 등장 map item drop quantity +% [15]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "고유 보스가 주는 피해 30 % 증가 고유 보스의 공격 및 시전 속도 20 % 증가 지역에서 발견하는 아이템이 (1 — 3) % 확률로 타락 지역에 타락한 바알 몬스터 무리 1 개 추가 등장 map item drop quantity +% [12]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "몬스터의 공격 명중 시 중독 지역에서 발견하는 아이템이 (1 — 3) % 확률로 타락 지역에 타락한 바알 몬스터 무리 1 개 추가 등장 map item drop quantity +% [10]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "몬스터 기절 면역 지역에서 발견하는 아이템이 (1 — 3) % 확률로 타락 지역에 타락한 바알 몬스터 무리 1 개 추가 등장 map item drop quantity +% [10]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "몬스터가 사술 방지 보유 지역에서 발견하는 아이템이 (1 — 3) % 확률로 타락 지역에 타락한 바알 몬스터 무리 1 개 추가 등장 map item drop quantity +% [10]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "지역에 다수의 토템 존재 지역에서 발견하는 아이템이 (1 — 3) % 확률로 타락 지역에 타락한 바알 몬스터 무리 1 개 추가 등장 map item drop quantity +% [10]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "플레이어 저항 최대치 (-12 — -8) % 지역에서 발견하는 아이템이 (1 — 3) % 확률로 타락 지역에 타락한 바알 몬스터 무리 2 개 추가 등장 map item drop quantity +% [18]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "지역에서 발견하는 아이템이 (1 — 3) % 확률로 타락 지역에 타락한 바알 몬스터 무리 1 개 추가 등장 몬스터의 카오스 저항 + 20 % 몬스터의 원소 저항 + 30 % map item drop quantity +% [12]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "지역에 고유 보스 2마리 등장 지역에서 발견하는 아이템이 (1 — 3) % 확률로 타락 지역에 타락한 바알 몬스터 무리 1 개 추가 등장 map item drop quantity +% [15]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "플레이어가 노출 유발 불가 지역에서 발견하는 아이템이 (1 — 3) % 확률로 타락 지역에 타락한 바알 몬스터 무리 1 개 추가 등장 map item drop quantity +% [10]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "지역에서 발견하는 아이템이 (1 — 3) % 확률로 타락 지역에 타락한 바알 몬스터 무리 1 개 추가 등장 마법 몬스터 (20 — 30) % 증폭 map item drop quantity +% [10] map magic pack mod rules [1]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "지역에서 발견하는 아이템이 (1 — 3) % 확률로 타락 지역에 타락한 바알 몬스터 무리 1 개 추가 등장 희귀 몬스터 (20 — 30) % 증가 map item drop quantity +% [10] map rare monsters have nemesis mod [1]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "지역에서 발견하는 아이템이 (1 — 3) % 확률로 타락 지역에 타락한 바알 몬스터 무리 2 개 추가 등장 모든 몬스터의 적중 피해가 항상 점화 유발 map item drop quantity +% [15]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "플레이어가 원소 약화 저주 에 걸림 지역에서 발견하는 아이템이 (1 — 3) % 확률로 타락 지역에 타락한 바알 몬스터 무리 1 개 추가 등장 map item drop quantity +% [15]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "플레이어가 취약성 저주 에 걸림 지역에서 발견하는 아이템이 (1 — 3) % 확률로 타락 지역에 타락한 바알 몬스터 무리 1 개 추가 등장 map item drop quantity +% [15]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "플레이어가 쇠약화 저주 에 걸림 지역에서 발견하는 아이템이 (1 — 3) % 확률로 타락 지역에 타락한 바알 몬스터 무리 1 개 추가 등장 map item drop quantity +% [15]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "플레이어가 시간의 사슬 저주 에 걸림 지역에서 발견하는 아이템이 (1 — 3) % 확률로 타락 지역에 타락한 바알 몬스터 무리 1 개 추가 등장 map item drop quantity +% [15]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "지역에서 발견하는 아이템이 (25 — 40) % 확률로 타락 지역에 타락한 바알 몬스터 무리 1 개 추가 등장 map item drop quantity +% [10]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "지역에서 발견하는 아이템이 (1 — 3) % 확률로 타락 지역에 타락한 바알 몬스터 무리 (4 — 7) 개 추가 등장 map item drop quantity +% [10]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "지역에 훼손된 지대 존재 지역에서 발견하는 아이템이 (1 — 3) % 확률로 타락 지역에 타락한 바알 몬스터 무리 1 개 추가 등장 map ground effect patches per 100 tiles [24] map ground effect radius [16] map item drop quantity +% [15]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "지역에서 발견하는 아이템이 (1 — 3) % 확률로 타락 지역에 타락한 바알 몬스터 무리 1 개 추가 등장 바알 그릇에 희생 조각 (1 — 3) 개 추가 map item drop quantity +% [10]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "지역에서 발견하는 아이템이 (1 — 3) % 확률로 타락 지역에 타락한 바알 몬스터 무리 1 개 추가 등장 바알 그릇에 경험치를 동반한 바알 젬 1 개 추가 map item drop quantity +% [10]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "지역에서 발견하는 아이템이 (1 — 3) % 확률로 타락 지역에 타락한 바알 몬스터 무리 1 개 추가 등장 바알 그릇에 고정 속성 2개가 부여된 타락한 고유 아이템 1 개 추가 map item drop quantity +% [10]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "지역에서 발견하는 아이템이 (1 — 3) % 확률로 타락 지역에 타락한 바알 몬스터 무리 1 개 추가 등장 바알 그릇에 타락한 고유 아이템 (1 — 3) 개 추가 map item drop quantity +% [10]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "지역에서 발견하는 아이템이 (1 — 3) % 확률로 타락 지역에 타락한 바알 몬스터 무리 1 개 추가 등장 바알 그릇에 화석 (1 — 3) 개 추가 map item drop quantity +% [10]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "지역에서 발견하는 아이템이 (1 — 3) % 확률로 타락 지역에 타락한 바알 몬스터 무리 1 개 추가 등장 바알 그릇에 타락한 아이템을 제공하는 점술 카드 (1 — 3) 개 추가 map item drop quantity +% [10]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "지역에서 발견하는 아이템이 (1 — 3) % 확률로 타락 지역에 타락한 바알 몬스터 무리 1 개 추가 등장 바알 그릇에 기습 속성 1개가 부여된 희귀 아이템 (1 — 3) 개 추가 map item drop quantity +% [10]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "지역에서 발견하는 아이템이 (1 — 3) % 확률로 타락 지역에 타락한 바알 몬스터 무리 1 개 추가 등장 바알 그릇에 바알 오브 (1 — 3) 개 추가 map item drop quantity +% [10]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "강탈에서 떨어지는 아이템이 2 % 확률로 타락",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "강탈에서 떨어지는 아이템이 3 % 확률로 타락",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "강탈에서 떨어지는 아이템이 4 % 확률로 타락",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "dropped items are corrupted [1]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "인챈트가 부여된 타락한 고유 아이템 1 개 추가 등장",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "예측할 수 없는 속성 범위가 부여된 타락한 고유 아이템 1 개 추가 등장",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "추가 홈이 부여된 타락한 고유 아이템 1 개 추가 등장",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "chest drops corrupted uniques with quality outside normal range caster [1]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "타락한 젬이 획득하는 경험치 10 % 증가",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "타락한 아이템 5개 장착 : 바알 스킬 사용 시 10 초 동안 영혼 포식자 획득",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "아이템을 예측 불가능하게 변경하고 타락 시킵니다.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "타락한 장비 또는 주얼 아이템을 예측 불가능하게 변경하거나 파괴합니다.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "타락한 스킬 젬을 예측 불가능하게 변경하거나 파괴합니다.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "서판 을 예측 불가능하게 변경하고 타락 시킵니다.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "타락한 바알 고유 아이템의 속성을 최대 2개까지 교체합니다. 다른 고유 아이템은 아이템 종류가 같은 타락한 고유 아이템으로 교체합니다.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "희귀 무기 또는 화살통의 타락한 인챈트 하나를 업그레이드하고 무작위 속성 하나를 제거합니다.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "희귀 방어구의 타락한 인챈트 하나를 업그레이드하고 무작위 속성 하나를 제거합니다.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "희귀 목걸이, 반지 또는 허리띠의 타락한 인챈트 하나를 업그레이드하고 무작위 속성 하나를 제거합니다.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "희귀 주얼의 타락한 인챈트 하나를 업그레이드하고 무작위 속성 하나를 제거합니다.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "방어구 의 퀄리티 를 향상시킵니다. 최대 퀄리티를 최대 10% 초과하고 일정 확률로 아이템이 타락 합니다.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "무도 무기 의 퀄리티 를 향상시킵니다. 최대 퀄리티를 최대 10% 초과하고 일정 확률로 아이템이 타락 합니다.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "마법봉, 지팡이 또는 셉터의 퀄리티 를 향상시킵니다. 최대 퀄리티를 최대 10% 초과하고 일정 확률로 아이템이 타락 합니다.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "반지 또는 목걸이의 퀄리티 를 향상시킵니다. 최대 퀄리티를 최대 10% 초과하고 일정 확률로 아이템이 타락 합니다.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "타락한 희귀 장신구 아이템에 처치 한계치를 추가합니다. 한계치에 도달하면 무작위 속성 1개를 착취 하고 다른 속성들의 수치를 향상시킵니다.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "이 아이템이 소지품에서 활성화되어 있을 때 합금, 완벽한 또는 타락한 에센스가 접미어 속성만 제거합니다.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "이 아이템이 소지품에서 활성화되어 있을 때 합금, 완벽한 또는 타락한 에센스가 접두어 속성만 제거합니다.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "이 아이템이 소지품에서 활성화되어 있을 때 훼손 을 시도하면 아이템의 모든 속성을 교체하여 최대 6개의 드러나지 않은 속성을 가진 아이템을 만들고 아이템을 타락 시킵니다.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "타락한 상태에서 개조 가능",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "생명력 최대치 +(50 — 150)",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "마나 최대치 +(50 — 150)",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "화염 저항 (-30 — 30) %",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "냉기 저항 (-30 — 30) %",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "번개 저항 (-30 — 30) %",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "카오스 저항 0",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "타락한 마법 주얼 을 장착한 주얼 슬롯 패시브 스킬의 효과 (13 — 127) % 증가",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "최대 생명력 (10 — 20) % 증가",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "모든 타락한 주문 스킬 젬 레벨 +(3 — 5)",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "시전 속도 (10 — 20) % 증가",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "지능 +(20 — 30)",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "생명력을 소모하는 주문이 피해의 (80 — 120) %를 추가 물리 피해로 획득",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "이 아이템에는 영혼 핵 만 장착 가능",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "능력치 요구사항 없음",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "방어도 , 회피 , 에너지 보호막 (80 — 120) % 증가",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "모든 원소 저항 +(10 — 20) %",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "타락한 젬 스킬의 마나 소모의 50 %가 생명력 소모로 전환",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "This item gains bonuses from Socketed Soul Cores as though it was also a [Random socketable equipment type]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "Has 6 Augment Sockets (Hidden)",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "받는 피해의 100 %를 생명력 대신 마나로 소모",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "에너지 보호막 보유 불가",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "에너지 보호막 최대치의 100%를 신성 최대치로 전환",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "신성 최대치 (0 — 100) % 증가",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "장착 한 타락 아이템 하나당 신성 최대치 50 % 감소",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "스킬이 마나 또는 생명력 대신 신성 소모",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "Corrupted is a special modifier and item tag. Items and craftable objects with the Corrupted tag cannot be altered further through regular crafting methods, and cannot be reversed. The process of making something corrupted is referred to as corruption.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "Using a Vaal Orb on items, strongboxes, or other eligible objects will cause them to become corrupted and may also result in one of several unpredictable outcomes, dependent on base type or item class and item level.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "In Jiquani's Sanctum in Act 3, there's a Corruption Altar (\"Paquate's Mechanism\") that gives you a one-time use of corrupting an item.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "Corrupted strongboxes may contain corrupted items.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "Item rewards offered in the Trial of Chaos are typically corrupted.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "Corruption enchantments or Vaal enchantments are special enchantment modifiers from a pool dependent on the item's item class and item level. They are displayed in red, visually distinct from other enchantments. They do not replace existing enchantments. Similarly, adding enchantments such as by soc",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "When an item is corrupted, or drops corrupted, one of the following outcomes will apply at random. The specific effect within each outcome may use a weight system dependent on item level and item class/base type.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "No change.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "Reroll up to half of the item's explicit modifiers.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "Adds a special Vaal enchantment to the item, highlighted in red.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "Adds an item socket to martial weapons and armour, ignoring socket limits.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "Applies a modifier magnitude multiplier of 0.78x to 1.22x.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "Adds a item socket to martial weapons and armour, ignoring socket limits.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "No effect (other than adding the corrupted property).",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "Add or subtract one level. Max level gems can exceed their normal maximum this way.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "Add or remove a socket.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "Add or subtract ?% quality.[confirmation needed] Corrupted gems can still be leveled using Uncut Gems of a higher base level.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "?",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "Note: this is the only way to obtain a Waystone (Tier 16) , by corrupting a Waystone (Tier 15) .",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Corrupted",
-    "slot": "",
-    "mod": "It is currently unknown if certain unique items can be obtained as a result of corrupting certain item types.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Corrupted"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "희귀 기본 주얼 에서 무작위 속성 하나를 제거하고 확정적인 제작된 속성 하나를 새로 부여합니다.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "루비 접미어: 스킬의 마나 소모의 (4 — 6) %가 생명력 소모로 전환",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "사파이어 접두어: 주문 피해 (8 — 12) % 증가",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "에메랄드 접미어: 재사용 대기시간 회복 속도 (3 — 5) % 증가",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "이 아이템이 소지품에서 활성화되어 있을 때 카오스 오브를 사용하면 경로석 의 모든 속성이 아이템 희귀도를 부여하지 않는 속성으로 바뀝니다.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "이 아이템이 소지품에서 활성화되어 있을 때 카오스 오브를 사용하면 경로석 의 모든 속성이 무리 규모를 부여하지 않는 속성으로 바뀝니다.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "이 아이템이 소지품에서 활성화되어 있을 때 카오스 오브를 사용하면 경로석 의 모든 속성이 몬스터 희귀도를 부여하지 않는 속성으로 바뀝니다.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "이 아이템이 소지품에서 활성화되어 있을 때 카오스 오브를 사용하면 경로석 의 모든 속성이 몬스터 효율을 부여하지 않는 속성으로 바뀝니다.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "희귀 경로석 을 훼손 합니다.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "희귀 몬스터가 속성 부여 1 개 추가 보유 지역에서 발견하는 경로석 10 % 증가 희귀 몬스터 25 % 증가",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터가 피해의 (5 — 9) %를 추가 화염 피해로 줌 몬스터의 효율 16 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터가 피해의 (5 — 9) %를 추가 냉기 피해로 줌 이 지역에서 발견하는 아이템의 희귀도 14 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터가 피해의 (5 — 9) %를 추가 번개 피해로 줌 무리 규모 8 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터 피해 (5 — 9) % 증가 마법 및 희귀 몬스터 25 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 25 % 증폭 지역에서 발견하는 경로석 20 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터의 치명타 명중 확률 (80 — 120) % 증가 몬스터의 치명타 피해 보너스 +(11 — 15) % 무리 규모 9 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터의 생명력 (10 — 14) % 증폭 마법 및 희귀 몬스터 23 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 23 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터의 원소 저항 + (20 — 24) % 이 지역에서 발견하는 아이템의 희귀도 14 % 증폭 지역에서 발견하는 경로석 10 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터가 장갑을 두른 몬스터 마법 및 희귀 몬스터 18 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 18 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터가 회피하는 몬스터 무리 규모 6 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터가 최대 생명력의 (12 — 25) %를 추가 에너지 보호막 최대치로 획득 이 지역에서 발견하는 아이템의 희귀도 13 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터가 명중 시 (13 — 19) %의 확률로 중독 유발 무리 규모 7 % 증폭 지역에서 발견하는 경로석 10 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터가 명중 시 (5 — 10) %의 확률로 출혈 유발 몬스터의 효율 13 % 증폭 지역에서 발견하는 경로석 10 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터의 상태 이상 한계치 (30 — 39) % 증가 몬스터의 기절 한계치 (30 — 39) % 증가 몬스터의 효율 13 % 증폭 지역에서 발견하는 경로석 10 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터가 준 물리 피해 의 (15 — 20) %와 동일한 방어구 파괴 마법 및 희귀 몬스터 19 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 19 % 증폭 지역에서 발견하는 경로석 10 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터의 정확도 (10 — 20) % 증가 무리 규모 7 % 증폭 지역에서 발견하는 경로석 10 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터가 피해의 (5 — 9) %를 추가 카오스 피해로 줌 이 지역에서 발견하는 아이템의 희귀도 15 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터의 기절 축적 (50 — 60) % 증가 몬스터의 효율 13 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터의 원소 상태 이상 적용 (60 — 79) % 증가 이 지역에서 발견하는 아이템의 희귀도 11 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터가 투사체 2 개 추가 발사 무리 규모 9 % 증폭 지역에서 발견하는 경로석 25 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터의 효과 범위 50 % 증가 지역에서 발견하는 경로석 20 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "지역이 쇠약화 저주 에 걸림 몬스터의 효율 16 % 증폭 지역에서 발견하는 경로석 20 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "지역이 시간의 사슬 저주 에 걸림 무리 규모 8 % 증폭 지역에서 발견하는 경로석 20 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "지역이 원소 약화 저주 에 걸림 이 지역에서 발견하는 아이템의 희귀도 13 % 증폭 지역에서 발견하는 경로석 20 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "지역에 점화 지대 존재 몬스터의 효율 15 % 증폭 지역에서 발견하는 경로석 15 % 증폭 ground fire art variation [1033] map ground effect patches per 100 tiles [4] map ground effect radius [20]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "지역에 얼음 지대 존재 이 지역에서 발견하는 아이템의 희귀도 12 % 증폭 지역에서 발견하는 경로석 15 % 증폭 ground ice art variation [1014] map ground effect patches per 100 tiles [3] map ground effect radius [26]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "지역에 감전 지대 존재 무리 규모 7 % 증폭 지역에서 발견하는 경로석 15 % 증폭 ground lightning art variation [1011] map ground effect patches per 100 tiles [5] map ground effect radius [17]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터 피해가 (6 — 8) %의 원소 저항 관통 이 지역에서 발견하는 아이템의 희귀도 16 % 증폭 지역에서 발견하는 경로석 20 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "플레이어 저항 최대치 (-4 — -3) % 무리 규모 10 % 증폭 지역에서 발견하는 경로석 25 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "플레이어의 플라스크 충전량 (24 — 20) % 감소 무리 규모 7 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "플레이어의 생명력 및 에너지 보호막 회복 속도 (29 — 20) % 감폭 이 지역에서 발견하는 아이템의 희귀도 15 % 증폭 지역에서 발견하는 경로석 20 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "플레이어의 재사용 대기시간 회복 속도 (20 — 15) % 감폭 이 지역에서 발견하는 아이템의 희귀도 12 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터가 치명타 명중 으로 받는 추가 피해 (15 — 19) % 감소 마법 및 희귀 몬스터 18 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 18 % 증폭 지역에서 발견하는 경로석 10 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터에게 적용되는 저주 효과 (30 — 20) % 감폭 이 지역에서 발견하는 아이템의 희귀도 10 % 증폭 지역에서 발견하는 경로석 10 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터가 피해의 (10 — 14) %를 추가 화염 피해로 줌 몬스터의 효율 16 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터가 피해의 (10 — 14) %를 추가 냉기 피해로 줌 이 지역에서 발견하는 아이템의 희귀도 14 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터가 피해의 (10 — 14) %를 추가 번개 피해로 줌 무리 규모 8 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터 피해 (10 — 14) % 증가 마법 및 희귀 몬스터 25 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 25 % 증폭 지역에서 발견하는 경로석 20 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터의 치명타 명중 확률 (140 — 180) % 증가 몬스터의 치명타 피해 보너스 +(16 — 20) % 무리 규모 9 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터의 생명력 (15 — 19) % 증폭 마법 및 희귀 몬스터 23 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 23 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터의 원소 저항 + (25 — 29) % 이 지역에서 발견하는 아이템의 희귀도 14 % 증폭 지역에서 발견하는 경로석 10 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터가 명중 시 (20 — 26) %의 확률로 중독 유발 무리 규모 7 % 증폭 지역에서 발견하는 경로석 10 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터가 명중 시 (10 — 15) %의 확률로 출혈 유발 몬스터의 효율 13 % 증폭 지역에서 발견하는 경로석 10 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터의 상태 이상 한계치 (50 — 59) % 증가 몬스터의 기절 한계치 (40 — 49) % 증가 몬스터의 효율 13 % 증폭 지역에서 발견하는 경로석 10 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터가 준 물리 피해 의 (20 — 25) %와 동일한 방어구 파괴 마법 및 희귀 몬스터 19 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 19 % 증폭 지역에서 발견하는 경로석 10 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터의 정확도 (20 — 30) % 증가 무리 규모 7 % 증폭 지역에서 발견하는 경로석 10 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터가 피해의 (10 — 14) %를 추가 카오스 피해로 줌 이 지역에서 발견하는 아이템의 희귀도 15 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터의 기절 축적 (70 — 80) % 증가 몬스터의 효율 13 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터의 원소 상태 이상 적용 (80 — 99) % 증가 이 지역에서 발견하는 아이템의 희귀도 11 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "지역에 점화 지대 존재 몬스터의 효율 15 % 증폭 지역에서 발견하는 경로석 15 % 증폭 ground fire art variation [1033] map ground effect patches per 100 tiles [5] map ground effect radius [20]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "지역에 얼음 지대 존재 이 지역에서 발견하는 아이템의 희귀도 12 % 증폭 지역에서 발견하는 경로석 15 % 증폭 ground ice art variation [1014] map ground effect patches per 100 tiles [4] map ground effect radius [26]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "지역에 감전 지대 존재 무리 규모 7 % 증폭 지역에서 발견하는 경로석 15 % 증폭 ground lightning art variation [1011] map ground effect patches per 100 tiles [6] map ground effect radius [17]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터 피해가 (9 — 11) %의 원소 저항 관통 이 지역에서 발견하는 아이템의 희귀도 16 % 증폭 지역에서 발견하는 경로석 20 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "플레이어 저항 최대치 (-6 — -4) % 무리 규모 10 % 증폭 지역에서 발견하는 경로석 25 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "플레이어의 플라스크 충전량 (29 — 25) % 감소 무리 규모 7 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "플레이어의 생명력 및 에너지 보호막 회복 속도 (35 — 30) % 감폭 이 지역에서 발견하는 아이템의 희귀도 15 % 증폭 지역에서 발견하는 경로석 20 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "플레이어의 재사용 대기시간 회복 속도 (25 — 20) % 감폭 이 지역에서 발견하는 아이템의 희귀도 12 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터가 치명타 명중 으로 받는 추가 피해 (20 — 25) % 감소 마법 및 희귀 몬스터 18 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 18 % 증폭 지역에서 발견하는 경로석 10 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터에게 적용되는 저주 효과 (40 — 30) % 감폭 이 지역에서 발견하는 아이템의 희귀도 10 % 증폭 지역에서 발견하는 경로석 10 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터가 피해의 (15 — 19) %를 추가 화염 피해로 줌 몬스터의 효율 16 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터가 피해의 (15 — 19) %를 추가 냉기 피해로 줌 이 지역에서 발견하는 아이템의 희귀도 14 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터가 피해의 (15 — 19) %를 추가 번개 피해로 줌 무리 규모 8 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터 피해 (15 — 19) % 증가 마법 및 희귀 몬스터 25 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 25 % 증폭 지역에서 발견하는 경로석 20 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터의 공격 , 시전 및 이동 속도 (10 — 15) % 증가 무리 규모 9 % 증폭 지역에서 발견하는 경로석 25 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터의 치명타 명중 확률 (200 — 240) % 증가 몬스터의 치명타 피해 보너스 +(21 — 25) % 무리 규모 9 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터의 생명력 (20 — 25) % 증폭 마법 및 희귀 몬스터 23 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 23 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터의 원소 저항 + (30 — 34) % 이 지역에서 발견하는 아이템의 희귀도 14 % 증폭 지역에서 발견하는 경로석 10 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터가 명중 시 (27 — 33) %의 확률로 중독 유발 무리 규모 7 % 증폭 지역에서 발견하는 경로석 10 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터가 명중 시 (15 — 20) %의 확률로 출혈 유발 몬스터의 효율 13 % 증폭 지역에서 발견하는 경로석 10 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터의 상태 이상 한계치 (70 — 79) % 증가 몬스터의 기절 한계치 (60 — 69) % 증가 몬스터의 효율 13 % 증폭 지역에서 발견하는 경로석 10 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터가 준 물리 피해 의 (25 — 30) %와 동일한 방어구 파괴 마법 및 희귀 몬스터 19 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 19 % 증폭 지역에서 발견하는 경로석 10 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터의 정확도 (30 — 40) % 증가 무리 규모 7 % 증폭 지역에서 발견하는 경로석 10 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터가 피해의 (15 — 19) %를 추가 카오스 피해로 줌 이 지역에서 발견하는 아이템의 희귀도 15 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터의 기절 축적 (90 — 100) % 증가 몬스터의 효율 13 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터의 원소 상태 이상 적용 (100 — 119) % 증가 이 지역에서 발견하는 아이템의 희귀도 11 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터가 투사체 3 개 추가 발사 무리 규모 9 % 증폭 지역에서 발견하는 경로석 25 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "지역에 점화 지대 존재 몬스터의 효율 15 % 증폭 지역에서 발견하는 경로석 15 % 증폭 ground fire art variation [1033] map ground effect patches per 100 tiles [6] map ground effect radius [20]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "지역에 얼음 지대 존재 이 지역에서 발견하는 아이템의 희귀도 12 % 증폭 지역에서 발견하는 경로석 15 % 증폭 ground ice art variation [1014] map ground effect patches per 100 tiles [5] map ground effect radius [26]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "지역에 감전 지대 존재 무리 규모 7 % 증폭 지역에서 발견하는 경로석 15 % 증폭 ground lightning art variation [1011] map ground effect patches per 100 tiles [7] map ground effect radius [17]",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터 피해가 (12 — 14) %의 원소 저항 관통 이 지역에서 발견하는 아이템의 희귀도 16 % 증폭 지역에서 발견하는 경로석 20 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "플레이어 저항 최대치 (-8 — -6) % 무리 규모 10 % 증폭 지역에서 발견하는 경로석 25 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "플레이어의 플라스크 충전량 (35 — 30) % 감소 무리 규모 7 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "플레이어의 생명력 및 에너지 보호막 회복 속도 (40 — 36) % 감폭 이 지역에서 발견하는 아이템의 희귀도 15 % 증폭 지역에서 발견하는 경로석 20 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "플레이어의 재사용 대기시간 회복 속도 (30 — 25) % 감폭 이 지역에서 발견하는 아이템의 희귀도 12 % 증폭 지역에서 발견하는 경로석 15 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터가 치명타 명중 으로 받는 추가 피해 (26 — 30) % 감소 마법 및 희귀 몬스터 18 % 증폭 희귀 몬스터가 몬스터 속성 을 보유할 확률 18 % 증폭 지역에서 발견하는 경로석 10 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "몬스터에게 적용되는 저주 효과 (50 — 40) % 감폭 이 지역에서 발견하는 아이템의 희귀도 10 % 증폭 지역에서 발견하는 경로석 10 % 증폭",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "지도에서 발견하는 경로석 수량 (30 — 40) % 증가",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "지도 보스 가 떨어뜨리는 경로석 의 수량 (18 — 30) % 증가",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "It's infinite and expands in all directions. Now, we're not going to spoil the plot too much here, but corruption from The Beast has blighted the land, and your objective is to help fight it.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "In the center of the Atlas you will find the The Ziggurat Refuge , a temple in which the Vaal research the fundamentals of space and time. Here we can open portals to nearby locations and begin cleansing corruption and finding resources.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "In order to power the portal device, we will need waystones. Each waystone has a tier which will determine the level of the monsters that you will face.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "To go to an area, simply click one that is adjacent to an area you've already completed, insert the waystone and click traverse. Portals will open, allowing you and your party to travel to the area you have selected.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "All the areas in endgame feel distinct from locations in the campaign, and we've dialed the randomization up to 11.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "The monster packs you will face in each map are totally random and the combination of them can lead to some very interesting combat situations.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "There are over 400 monster types in Early Access, and they have a lot of varied and interesting abilities. Depending on which combination you face, you might find some serious challenges.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "In order to cleanse the corruption from an area, you will need to defeat all the powerful, rare, and unique enemies in it.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "Once you've done that, the area will be marked as completed and you'll be able to travel past it to progress deeper into the world.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "Explore the wild Ezomyte Forests to find mysterious rune-carved stones. Activating the stones will summon a dangerous boss. Once you have defeated it, summon another.. And another.. And another.. And another! You have ten total waves of boss fights which get incrementally more difficult.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "Enter a crystalline cavern to find a powerful map Boss, surrounded by Rare monsters imprisoned in essence crystals. By freeing and defeating the Rare Monsters, the essence they held will be upgraded to a Greater essence and be added to the imprisoned Map Boss.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "How brave are you? How many essences will you add to the boss? Overdo it and you might lose everything, underdo it and you might regret it! It's your choice.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "Located in a surreal waterscape, this area contains fractured mirror-like objects. In the Fractured Lake all the Rare monsters are mirrored so you're always fighting two of the same Rare at the same time.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Waystone",
-    "slot": "",
-    "mod": "If you manage to overcome that challenge and make it to the end of the Map you'll be presented with a broken Mirror that contains either an Amulet or a Ring that can be crafted to have additional prefixes, or suffixes, at the cost of the other.",
-    "type": "",
-    "tags": [],
-    "source": "https://poe2db.tw/kr/Waystones"
-  },
-  {
-    "name": "Desecrated Modifiers",
-    "slot": "",
-    "mod": "훼손된 속성 강도 (60 — 80) % 증가",
-    "type": "모드",
-    "tags": [
-      "모드"
-    ],
-    "source": "https://poe2db.tw/kr/Desecrated_Modifiers"
-  },
-  {
-    "name": "Desecrated Modifiers",
-    "slot": "",
-    "mod": "[Custom Desecrated prefix]",
-    "type": "모드",
-    "tags": [
-      "모드"
-    ],
-    "source": "https://poe2db.tw/kr/Desecrated_Modifiers"
-  },
-  {
-    "name": "Desecrated Modifiers",
-    "slot": "",
-    "mod": "[Lich's Desecrated prefix]",
-    "type": "모드",
-    "tags": [
-      "모드"
-    ],
-    "source": "https://poe2db.tw/kr/Desecrated_Modifiers"
-  },
-  {
-    "name": "Desecrated Modifiers",
-    "slot": "",
-    "mod": "[Lich's Desecrated suffix]",
-    "type": "모드",
-    "tags": [
-      "모드"
-    ],
-    "source": "https://poe2db.tw/kr/Desecrated_Modifiers"
-  },
-  {
-    "name": "Desecrated Modifiers",
-    "slot": "",
-    "mod": "이 아이템이 소지품에서 활성화되어 있는 동안 다음에 드러내는 훼손된 속성들의 선택지를 한 번 무작위 변경할 수 있습니다.",
-    "type": "모드",
-    "tags": [
-      "모드"
-    ],
-    "source": "https://poe2db.tw/kr/Desecrated_Modifiers"
-  },
-  {
-    "name": "Desecrated Modifiers",
-    "slot": "",
-    "mod": "이 아이템이 소지품에서 활성화되어 있을 때 무기 또는 장신구에 훼손 을 시도하면 무작위 울라만 속성을 확정적으로 얻을 수 있습니다.",
-    "type": "모드",
-    "tags": [
-      "모드"
-    ],
-    "source": "https://poe2db.tw/kr/Desecrated_Modifiers"
-  },
-  {
-    "name": "Desecrated Modifiers",
-    "slot": "",
-    "mod": "이 아이템이 소지품에서 활성화되어 있을 때 무기 또는 장신구에 훼손 을 시도하면 무작위 아마나무 속성을 확정적으로 얻을 수 있습니다.",
-    "type": "모드",
-    "tags": [
-      "모드"
-    ],
-    "source": "https://poe2db.tw/kr/Desecrated_Modifiers"
-  },
-  {
-    "name": "Desecrated Modifiers",
-    "slot": "",
-    "mod": "이 아이템이 소지품에서 활성화되어 있을 때 무기 또는 장신구에 훼손 을 시도하면 무작위 쿠르갈 속성을 확정적으로 얻을 수 있습니다.",
-    "type": "모드",
-    "tags": [
-      "모드"
-    ],
-    "source": "https://poe2db.tw/kr/Desecrated_Modifiers"
-  },
-  {
-    "name": "Desecrated Modifiers",
-    "slot": "",
-    "mod": "이 아이템이 소지품에서 활성화되어 있을 때 훼손 을 시도하면 아이템의 모든 속성을 교체하여 최대 6개의 드러나지 않은 속성을 가진 아이템을 만들고 아이템을 타락 시킵니다.",
-    "type": "모드",
-    "tags": [
-      "모드"
-    ],
-    "source": "https://poe2db.tw/kr/Desecrated_Modifiers"
-  },
-  {
-    "name": "Desecrated Modifiers",
-    "slot": "",
-    "mod": "이 아이템이 소지품에서 활성화되어 있을 때 소멸의 오브를 사용하면 훼손된 속성만 제거됩니다.",
-    "type": "모드",
-    "tags": [
-      "모드"
-    ],
-    "source": "https://poe2db.tw/kr/Desecrated_Modifiers"
-  },
-  {
-    "name": "Desecrated Modifiers",
-    "slot": "",
-    "mod": "이 아이템이 소지품에서 활성화되어 있을 때 훼손 을 시도하면 접두어 속성만 추가됩니다.",
-    "type": "모드",
-    "tags": [
-      "모드"
-    ],
-    "source": "https://poe2db.tw/kr/Desecrated_Modifiers"
-  },
-  {
-    "name": "Desecrated Modifiers",
-    "slot": "",
-    "mod": "이 아이템이 소지품에서 활성화되어 있을 때 훼손 을 시도하면 접미어 속성만 추가됩니다.",
-    "type": "모드",
-    "tags": [
-      "모드"
-    ],
-    "source": "https://poe2db.tw/kr/Desecrated_Modifiers"
-  },
-  {
-    "name": "Desecrated Modifiers",
-    "slot": "",
-    "mod": "희귀 무기 또는 화살통 을 훼손 합니다.",
-    "type": "모드",
-    "tags": [
-      "모드"
-    ],
-    "source": "https://poe2db.tw/kr/Desecrated_Modifiers"
-  },
-  {
-    "name": "Desecrated Modifiers",
-    "slot": "",
-    "mod": "희귀 방어구 를 훼손 합니다.",
-    "type": "모드",
-    "tags": [
-      "모드"
-    ],
-    "source": "https://poe2db.tw/kr/Desecrated_Modifiers"
-  },
-  {
-    "name": "Desecrated Modifiers",
-    "slot": "",
-    "mod": "희귀 목걸이, 반지 또는 허리띠를 훼손 합니다.",
-    "type": "모드",
-    "tags": [
-      "모드"
-    ],
-    "source": "https://poe2db.tw/kr/Desecrated_Modifiers"
-  },
-  {
-    "name": "Desecrated Modifiers",
-    "slot": "",
-    "mod": "희귀 주얼 을 훼손 합니다.",
-    "type": "모드",
-    "tags": [
-      "모드"
-    ],
-    "source": "https://poe2db.tw/kr/Desecrated_Modifiers"
-  },
-  {
-    "name": "Desecrated Modifiers",
-    "slot": "",
-    "mod": "희귀 경로석 을 훼손 합니다.",
-    "type": "모드",
-    "tags": [
-      "모드"
-    ],
-    "source": "https://poe2db.tw/kr/Desecrated_Modifiers"
-  },
-  {
-    "name": "Desecrated Modifiers",
-    "slot": "",
-    "mod": "희귀 목걸이, 반지 또는 허리띠를 훼손 합니다. 일정 확률로 별세계의 속성이 붙습니다.",
-    "type": "모드",
-    "tags": [
-      "모드"
-    ],
-    "source": "https://poe2db.tw/kr/Desecrated_Modifiers"
-  },
-  {
-    "name": "Desecrated Modifiers",
-    "slot": "",
-    "mod": "훼손된 속성 1개 추가",
-    "type": "모드",
-    "tags": [
-      "모드"
-    ],
-    "source": "https://poe2db.tw/kr/Desecrated_Modifiers"
-  },
-  {
-    "name": "Desecrated Modifiers",
-    "slot": "",
-    "mod": "10 % 확률로 훼손된 속성 2개 추가",
-    "type": "모드",
-    "tags": [
-      "모드"
-    ],
-    "source": "https://poe2db.tw/kr/Desecrated_Modifiers"
-  },
-  {
-    "name": "Desecrated Modifiers",
-    "slot": "",
-    "mod": "최대 홈 개수 보장",
-    "type": "모드",
-    "tags": [
-      "모드"
-    ],
-    "source": "https://poe2db.tw/kr/Desecrated_Modifiers"
-  },
-  {
-    "name": "Desecrated Modifiers",
-    "slot": "",
-    "mod": "지도 내 심연 에서 훼손된 화폐가 등장할 확률 (20 — 30) % 증가",
-    "type": "모드",
-    "tags": [
-      "모드"
-    ],
-    "source": "https://poe2db.tw/kr/Desecrated_Modifiers"
-  },
-  {
-    "name": "Desecrated Modifiers",
-    "slot": "",
-    "mod": "Reveal desecrated modifiers may include base modifiers. Unless you use Omen to guarantee named modifiers.",
-    "type": "모드",
-    "tags": [
-      "모드"
-    ],
-    "source": "https://poe2db.tw/kr/Desecrated_Modifiers"
-  },
-  {
-    "name": "Desecrated Modifiers",
-    "slot": "",
-    "mod": "Body Armour, Gloves, Boots and Helmet do not have Prefix desecrated modifiers.",
-    "type": "모드",
-    "tags": [
-      "모드"
-    ],
-    "source": "https://poe2db.tw/kr/Desecrated_Modifiers"
-  },
-  {
-    "name": "Desecrated Modifiers",
-    "slot": "",
-    "mod": "Sceptres do not have exclusive desecrated modifiers.",
-    "type": "모드",
-    "tags": [
-      "모드"
-    ],
-    "source": "https://poe2db.tw/kr/Desecrated_Modifiers"
-  },
-  {
-    "name": "Desecrated Modifiers",
-    "slot": "",
-    "mod": "Jewel exclusive modifiers only roll on regular jewels, not Time-Lost jewels.",
-    "type": "모드",
-    "tags": [
-      "모드"
-    ],
-    "source": "https://poe2db.tw/kr/Desecrated_Modifiers"
-  }
+import json
+import os
+import re
+import time
+from collections import Counter
+from urllib.parse import urljoin, urlparse
+
+import requests
+from bs4 import BeautifulSoup
+
+SEED_URLS = [
+    "https://poe2db.tw/kr/Unique_item",
+    "https://poe2db.tw/kr/Modifiers",
+    "https://poe2db.tw/kr/Support_Gems",
 ]
+
+HEADERS = {
+    "User-Agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+        "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+    ),
+    "Accept-Language": "ko-KR,ko;q=0.9,en-US;q=0.8",
+}
+
+# 1) 확인된 한글 라벨 (행 감지 및 보조 필터용)
+SKIP_MODIFIER_LABELS = {
+    "퀄리티",
+    "액체 감정",
+    "탐험 일지",
+    "타락",
+    "금고",
+    "유물",
+    "경로석",
+    "새겨진 결전",
+    "훼손된 속성",
+    "프로스페로의 동전",
+    "단지 유물",
+    "손잡이 항아리 유물",
+    "화병 유물",
+    "인장 유물",
+    "궤짝 유물",
+    "융단 유물",
+    "향 유물",
+    "서판",
+    "균열 서판",
+    "탐험 서판",
+    "환영 서판",
+    "의식 서판",
+    "방사능 노출 서판",
+    "감독관 서판",
+    "심연 서판",
+    "사원 서판",
+    "경로석(Low)",
+    "경로석(Mid)",
+    "경로석(Top)",
+}
+
+# 2) 확인된 영문 슬러그 (소문자 비교)
+SKIP_SLUGS_KNOWN = {
+    "quality",
+    "liquid_emotions",
+    "expedition_logbook",
+    "corrupted",
+    "strongbox",
+    "strongboxes",
+    "relics",
+    "waystones",
+    "tablets",
+}
+
+# 행 단위로 통째로 스킵할 시그니처 (첫 줄 및 유물/서판/경로석 행)
+SKIP_ROW_KEYWORDS = (
+    ("퀄리티", "프로스페로의 동전"),
+    ("단지 유물", "향 유물"),
+    ("균열 서판", "사원 서판"),
+    ("경로석(Low)", "경로석(Top)"),
+)
+
+META_EXACT_RE = re.compile(
+    r"^(cookie|privacy|terms|copyright|poe2db\.tw|release version|patch notes)$",
+    re.I,
+)
+TAB_COUNT_RE = re.compile(r"^.{1,50}\s*/\s*\d+$")
+NON_MOD_NARRATIVE_RE = re.compile(
+    r"(사용 횟수\s*\d+\s*회\s*남음|지도 보스들이|발견하는 아이템이\s*\d+\s*%\s*의\s*확률로|Summary\s*/\d+)",
+    re.I,
+)
+
+# 수집 상한 유지
+MAX_URLS_PER_SEED = 25
+MAX_TOTAL_ROWS = 1500
+MAX_MOD_LEN = 300
+
+
+def clean_text(s: str) -> str:
+    return re.sub(r"\s+", " ", (s or "")).strip()
+
+
+def extract_slug(url: str) -> str:
+    parsed = urlparse(url)
+    if not parsed.path.startswith("/kr/"):
+        return ""
+    return parsed.path[4:].strip("/")
+
+
+def fetch_soup(url: str):
+    try:
+        resp = requests.get(url, headers=HEADERS, timeout=20)
+        resp.raise_for_status()
+        soup = BeautifulSoup(resp.text, "html.parser")
+        for tag in soup(["script", "style", "noscript", "header", "footer", "nav"]):
+            tag.decompose()
+        return soup
+    except Exception as exc:
+        print(f"[SKIP] {url}: {exc}")
+        return None
+
+
+def is_skip_target(label: str, slug: str, dynamic_skip_slugs: set[str]) -> bool:
+    slug_low = slug.lower()
+    if slug_low in SKIP_SLUGS_KNOWN or slug_low in dynamic_skip_slugs:
+        return True
+    if label in SKIP_MODIFIER_LABELS or label.startswith("경로석"):
+        return True
+    return False
+
+
+def collect_modifier_skip_slugs(soup: BeautifulSoup, seed: str) -> set[str]:
+    """
+    Modifiers 상단 네비게이션에서 제외할 행(첫 줄, 유물, 서판, 경로석)을
+    DOM 텍스트 시그니처로 찾아 내부 <a href> 슬러그를 동적으로 수집합니다.
+    """
+    skip_slugs = set()
+
+    for block in soup.select("div, p, li, tr"):
+        txt = clean_text(block.get_text(" "))
+        if not txt or len(txt) > 350:
+            continue
+
+        matched_row = any(all(k in txt for k in pair) for pair in SKIP_ROW_KEYWORDS)
+        if matched_row:
+            for a in block.select("a[href]"):
+                href = (a.get("href") or "").strip()
+                if not href or href.startswith("#") or href.startswith("javascript:"):
+                    continue
+                full = urljoin(seed, href).split("#")[0].split("?")[0]
+                slug = extract_slug(full)
+                if slug and "/" not in slug:
+                    skip_slugs.add(slug.lower())
+
+    # 개별 라벨 매칭되는 링크의 슬러그도 추가 확보
+    for a in soup.select("a[href]"):
+        label = clean_text(a.get_text(" "))
+        if label in SKIP_MODIFIER_LABELS or label.startswith("경로석"):
+            href = (a.get("href") or "").strip()
+            if not href or href.startswith("#") or href.startswith("javascript:"):
+                continue
+            full = urljoin(seed, href).split("#")[0].split("?")[0]
+            slug = extract_slug(full)
+            if slug and "/" not in slug:
+                skip_slugs.add(slug.lower())
+
+    return skip_slugs
+
+
+def collect_urls() -> tuple[list[str], set[str]]:
+    urls = []
+    seen = set()
+    dynamic_skip_slugs = set()
+
+    # 1차: Modifiers 페이지에서 제외 슬러그 먼저 확보
+    modifiers_soup = fetch_soup("https://poe2db.tw/kr/Modifiers")
+    if modifiers_soup:
+        dynamic_skip_slugs = collect_modifier_skip_slugs(
+            modifiers_soup, "https://poe2db.tw/kr/Modifiers"
+        )
+        print(f"[SKIP_SLUGS] 동적 수집 {len(dynamic_skip_slugs)}개: {sorted(dynamic_skip_slugs)}")
+
+    # 2차: 모든 시드에서 URL 수집
+    for seed in SEED_URLS:
+        soup = modifiers_soup if "Modifiers" in seed and modifiers_soup else fetch_soup(seed)
+        if not soup:
+            continue
+
+        count = 0
+        for a in soup.select("a[href]"):
+            href = (a.get("href") or "").strip()
+            if not href or href.startswith("#") or href.startswith("javascript:"):
+                continue
+            full = urljoin(seed, href).split("#")[0].split("?")[0]
+            parsed = urlparse(full)
+            if "poe2db.tw" not in parsed.netloc or not parsed.path.startswith("/kr/"):
+                continue
+
+            slug = extract_slug(full)
+            if not slug or "/" in slug:
+                continue
+
+            label = clean_text(a.get_text(" "))
+            if is_skip_target(label, slug, dynamic_skip_slugs):
+                continue
+
+            if full not in seen:
+                seen.add(full)
+                urls.append(full)
+                count += 1
+                if count >= MAX_URLS_PER_SEED:
+                    break
+        time.sleep(0.5)
+
+    return urls, dynamic_skip_slugs
+
+
+def extract_card_lines(soup: BeautifulSoup, title: str) -> tuple[str, list[str]]:
+    slot = ""
+    card_roots = soup.select(".item-box, .unique-mods")
+    for card in card_roots:
+        for el in card.select(".item-class, .type, .base-type, .badge, span, div"):
+            txt = clean_text(el.get_text(" "))
+            if not txt or txt == title or len(txt) > 30:
+                continue
+            if "/" in txt or ":" in txt:
+                continue
+            if not el.find(["ul", "ol", "table", "p"]):
+                slot = txt
+                break
+        if slot:
+            break
+
+    lines = []
+    seen = set()
+    roots = card_roots or soup.select("main, article, #content, .content") or [soup]
+
+    for root in roots:
+        for el in root.select(".explicitMod, li, p"):
+            if el.find(["ul", "ol", "table"]):
+                continue
+            if el.find_parent(["ul", "ol"]) is None and el.name in ("h1", "h2", "h3", "h4"):
+                continue
+            line = clean_text(el.get_text(" "))
+            if not line or line == title or line == slot:
+                continue
+            if TAB_COUNT_RE.match(line) or META_EXACT_RE.match(line) or NON_MOD_NARRATIVE_RE.search(line):
+                continue
+            if len(line) > MAX_MOD_LEN:
+                line = line[:MAX_MOD_LEN]
+            if line not in seen:
+                seen.add(line)
+                lines.append(line)
+
+    return slot, lines
+
+
+def detect_explicit_type(title: str, slot: str, url: str) -> str:
+    if "Support_Gems" in url or "보조 젬" in title or "보조 젬" in slot:
+        return "보조젬"
+    if "Modifiers" in url:
+        return "모드"
+    if "고유" in title:
+        return "고유"
+    return ""
+
+
+def parse_page(url: str, dynamic_skip_slugs: set[str], skip_stats: Counter) -> list[dict]:
+    # 안전망: 파싱 직전에도 슬러그 재확인
+    slug = extract_slug(url)
+    if is_skip_target("", slug, dynamic_skip_slugs):
+        skip_stats["slug_filtered"] += 1
+        return []
+
+    soup = fetch_soup(url)
+    if not soup:
+        skip_stats["fetch_fail"] += 1
+        return []
+
+    h1 = soup.select_one("h1")
+    title = clean_text(h1.get_text(" ") if h1 else "")
+    if not title or META_EXACT_RE.match(title):
+        skip_stats["no_title"] += 1
+        return []
+
+    slot, lines = extract_card_lines(soup, title)
+    if not lines:
+        skip_stats["no_lines"] += 1
+        return []
+
+    row_type = detect_explicit_type(title, slot, url)
+    tags = [t for t in (row_type, slot) if t]
+
+    return [
+        {
+            "name": title,
+            "slot": slot,
+            "mod": line,
+            "type": row_type,
+            "tags": list(dict.fromkeys(tags)),
+            "source": url,
+        }
+        for line in lines
+    ]
+
+
+def main():
+    urls, dynamic_skip_slugs = collect_urls()
+    print(f"[URLS] {len(urls)}개 (상한 유지: seed={MAX_URLS_PER_SEED}, rows={MAX_TOTAL_ROWS})")
+
+    rows = []
+    seen = set()
+    skip_stats = Counter()
+
+    for url in urls:
+        for item in parse_page(url, dynamic_skip_slugs, skip_stats):
+            key = (item["source"], item["mod"])
+            if key in seen:
+                skip_stats["duplicate"] += 1
+                continue
+            seen.add(key)
+            rows.append(item)
+            if len(rows) >= MAX_TOTAL_ROWS:
+                break
+        if len(rows) >= MAX_TOTAL_ROWS:
+            break
+        time.sleep(0.35)
+
+    print(f"[SKIP_AUDIT] {dict(skip_stats)}")
+    for r in rows[:30]:
+        print(f"{r['name']} - {r['slot']} - {r['mod']}")
+
+    if not rows:
+        print("[ABORT] 저장할 데이터가 없습니다.")
+        if not os.path.exists("data.json"):
+            with open("data.json", "w", encoding="utf-8") as f:
+                json.dump([], f, ensure_ascii=False, indent=2)
+        return
+
+    with open("data.json", "w", encoding="utf-8") as f:
+        json.dump(rows, f, ensure_ascii=False, indent=2)
+
+    size_mb = os.path.getsize("data.json") / (1024 * 1024)
+    print(f"[OK] data.json 저장 완료: {len(rows)}행 ({size_mb:.2f}MB)")
+
+
+if __name__ == "__main__":
+    main()
