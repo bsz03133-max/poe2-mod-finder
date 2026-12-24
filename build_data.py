@@ -14,14 +14,43 @@ SEED_URLS = [
 ]
 
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+    "User-Agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+        "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+    ),
     "Accept-Language": "ko-KR,ko;q=0.9,en-US;q=0.8",
 }
 
 SKIP_SLUGS = {
-    "", "Unique_item", "Body_Armours", "Jewels", "Modifiers",
-    "Support_Gems", "Items", "Uniques", "Keywords", "Crafting",
+    "",
+    "Unique_item",
+    "Body_Armours",
+    "Jewels",
+    "Modifiers",
+    "Support_Gems",
+    "Items",
+    "Uniques",
+    "Keywords",
+    "Crafting",
+    "Gem",
+    "Gems",
+    "Spirit_Gems",
+    "Lineage_Supports",
+    "Desecrated_Modifiers",
+    "Liquid_Emotions",
+    "Quest",
+    "Ascendancy_class",
+    "Ascendancy",
+    "Atlas",
+    "Passive_Skill_Tree",
 }
+
+HUB_NOISE_RE = re.compile(
+    r"(Summary\s*/\d+|/\d+$|^poe2db\.tw$|알 수 없음\s+(Support|Active)|"
+    r"Characters start with|Skill gems have their own|Jeweller's Orb\s*:|"
+    r"Uncut Skill Gem|Gemcutting\s*/|GemTags\s*/|Ref\s*/)",
+    re.I,
+)
 
 NOISE_RE = re.compile(
     r"(요구 사항|퀄리티:|방어도:|회피:|에너지 보호막:|Base Movement Speed|"
@@ -30,7 +59,7 @@ NOISE_RE = re.compile(
     re.I,
 )
 
-MAX_ITEMS = 30  # 1차 검증용 상한 (Actions 시간/노이즈 통제)
+MAX_ITEMS = 30
 
 
 def clean(s: str) -> str:
@@ -60,7 +89,7 @@ def collect_candidate_urls() -> list[str]:
             if "poe2db.tw" not in parsed.netloc or "/kr/" not in parsed.path:
                 continue
             slug = parsed.path.split("/kr/", 1)[1].strip("/")
-            if "/" in slug or slug in SKIP_SLUGS:
+            if "/" in slug or slug in SKIP_SLUGS or HUB_NOISE_RE.search(slug):
                 continue
             if full not in seen:
                 seen.add(full)
@@ -86,7 +115,7 @@ def parse_item_page(url: str) -> list[dict]:
     h1 = soup.select_one("h1")
     raw_title = clean(h1.get_text(" ") if h1 else "")
     raw_title = re.sub(r"\s*-\s*PoE2DB.*$", "", raw_title)
-    if not raw_title or len(raw_title) > 60:
+    if not raw_title or len(raw_title) > 60 or HUB_NOISE_RE.search(raw_title):
         return []
 
     name = raw_title.split(" ")[0]
@@ -101,7 +130,7 @@ def parse_item_page(url: str) -> list[dict]:
         line = clean(el.get_text(" "))
         if not (4 <= len(line) <= 100) or line == raw_title:
             continue
-        if NOISE_RE.search(line):
+        if NOISE_RE.search(line) or HUB_NOISE_RE.search(line):
             continue
         if re.search(r"[+\-]?\(?\d|저항|생명력|마나|치명타|속도|피해|회피|방어도|보호막|호신부|강화", line):
             if line not in seen_mods:
@@ -130,7 +159,10 @@ def parse_item_page(url: str) -> list[dict]:
 def validate_rows(rows: list[dict]) -> tuple[bool, str]:
     if len(rows) < 10:
         return False, f"행 수 부족({len(rows)}개)"
-    bad_names = sum(1 for r in rows if not r.get("name") or NOISE_RE.search(r["name"]))
+    bad_names = sum(
+        1 for r in rows
+        if not r.get("name") or NOISE_RE.search(r["name"]) or HUB_NOISE_RE.search(r["name"])
+    )
     if bad_names / len(rows) > 0.2:
         return False, f"이름 노이즈 비율 과다({bad_names}/{len(rows)})"
     unique_items = {r["name"] for r in rows}
