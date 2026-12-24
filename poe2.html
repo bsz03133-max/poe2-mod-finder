@@ -1,791 +1,561 @@
 <!DOCTYPE html>
-<html lang="ko" class="dark">
+<html lang="ko">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PoE2 옵션 & 아이템 역인덱스 검색기</title>
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <!-- Inter & Noto Sans KR Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['"Inter"', '"Noto Sans KR"', 'sans-serif'],
-          },
-          colors: {
-            poe: {
-              bg: '#0c0b0a',
-              surface: '#161412',
-              card: '#1d1a17',
-              border: '#332c24',
-              gold: '#c8a35a',
-              goldLight: '#e3c785',
-              unique: '#af6025',
-              prefix: '#5b8fd9',
-              suffix: '#6ab88a',
-              muted: '#9a8f80',
-            }
-          }
-        }
-      }
-    };
-  </script>
+  <title>PoE2 옵션 및 아이템 역인덱스 검색기</title>
   <style>
-    /* 커스텀 스크롤바 및 슬라이더 스타일 */
+    :root {
+      --bg: #0f1115;
+      --panel: #171a21;
+      --panel-2: #1e232d;
+      --border: #2e3545;
+      --text: #e6e9ef;
+      --muted: #9aa3b2;
+      --gold: #d4af37;
+      --gold-soft: rgba(212, 175, 55, 0.14);
+      --accent: #5b8def;
+      --ok: #38b778;
+    }
+    * { box-sizing: border-box; }
     body {
-      background-color: #0c0b0a;
-      background-image: radial-gradient(circle at 50% 0%, rgba(200, 163, 90, 0.08) 0%, transparent 55%);
-      color: #e6dfd5;
+      margin: 0;
+      font-family: "Pretendard", "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at top, #1b202b 0%, var(--bg) 55%);
+      color: var(--text);
+      min-height: 100vh;
     }
-    input[type="range"]::-webkit-slider-thumb {
-      -webkit-appearance: none;
+    .wrap {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 28px 18px 64px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 12px;
+      margin-bottom: 20px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    h1 {
+      margin: 0;
+      font-size: 24px;
+      letter-spacing: -0.02em;
+      color: #f6e7b2;
+    }
+    .sub {
+      margin: 6px 0 0;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    button, .btn-label {
       appearance: none;
-      width: 16px;
-      height: 16px;
-      border-radius: 9999px;
-      background: #c8a35a;
+      border: 1px solid var(--border);
+      background: var(--panel-2);
+      color: var(--text);
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-size: 13px;
       cursor: pointer;
-      border: 2px solid #0c0b0a;
+      transition: border-color 0.15s, background 0.15s;
     }
-    input[type="range"]::-moz-range-thumb {
-      width: 16px;
-      height: 16px;
-      border-radius: 9999px;
-      background: #c8a35a;
+    button:hover, .btn-label:hover {
+      border-color: var(--gold);
+      background: #252b38;
+    }
+    .status-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 14px;
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+    .status-pill {
+      color: var(--gold);
+      font-weight: 600;
+    }
+    .search-panel {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 18px;
+    }
+    .search-row {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    input[type="search"] {
+      flex: 1;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 12px 14px;
+      border-radius: 9px;
+      font-size: 15px;
+      outline: none;
+    }
+    input[type="search"]:focus {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 3px var(--gold-soft);
+    }
+    .filters {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+      align-items: center;
+    }
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    select {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 8px 10px;
+      border-radius: 8px;
+      font-size: 13px;
+    }
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 12px;
+    }
+    .chip {
+      font-size: 12px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      color: var(--muted);
       cursor: pointer;
-      border: 2px solid #0c0b0a;
+    }
+    .chip:hover {
+      color: var(--text);
+      border-color: var(--gold);
+    }
+    .results {
+      display: grid;
+      gap: 12px;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+    }
+    .card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+    .mod-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: #fff;
+      margin: 0;
+    }
+    .mod-norm {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 3px;
+    }
+    .score {
+      background: var(--gold-soft);
+      color: #f6e7b2;
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .items {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+    .item-tag {
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 5px 9px;
+      font-size: 12px;
+      color: var(--text);
+    }
+    .item-tag .type {
+      color: var(--gold);
+      margin-right: 4px;
+      font-weight: 600;
+    }
+    .item-tag .slot {
+      color: var(--muted);
+      margin-left: 4px;
+    }
+    .empty {
+      text-align: center;
+      padding: 40px 16px;
+      color: var(--muted);
+      background: var(--panel);
+      border: 1px dashed var(--border);
+      border-radius: 12px;
     }
     .drop-active {
-      border-color: #e3c785 !important;
-      background-color: rgba(200, 163, 90, 0.12) !important;
+      border-color: var(--ok) !important;
+      box-shadow: 0 0 0 3px rgba(56, 183, 120, 0.2);
     }
   </style>
 </head>
-<body class="min-h-screen antialiased flex flex-col">
-
-  <!-- 상단 헤더 -->
-  <header class="border-b border-poe-border bg-poe-surface/90 backdrop-blur sticky top-0 z-30">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-4 flex flex-col md:flex-row md:items-center md:justify-between gap-3">
-      <div class="flex items-center gap-3">
-        <!-- 인라인 SVG 아이콘 -->
-        <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-poe-gold/30 to-poe-unique/30 border border-poe-gold/40 flex items-center justify-center shrink-0">
-          <svg class="w-6 h-6 text-poe-goldLight" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15z" />
-            <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 7v7M7 10.5h7" />
-          </svg>
-        </div>
-        <div>
-          <h1 class="text-lg sm:text-xl font-bold tracking-tight text-poe-goldLight">
-            PoE2 옵션 &amp; 아이템 역인덱스 검색기
-          </h1>
-          <p class="text-xs text-poe-muted">
-            키워드/줄임말 기반 유사 옵션 매칭 및 출처(고유 아이템 · 접두 · 접미) 탐색
-          </p>
-        </div>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>PoE2 옵션 · 아이템 역인덱스 검색기</h1>
+        <p class="sub">원하는 옵션이나 줄임말을 검색하면 유사 옵션과 해당 옵션이 등장하는 아이템을 묶어 보여줍니다.</p>
       </div>
-
-      <!-- 데이터 관리 버튼 영역 -->
-      <div class="flex flex-wrap items-center gap-2">
-        <span id="dbStatusBadge" class="text-xs px-2.5 py-1.5 rounded-md bg-poe-card border border-poe-border text-poe-muted">
-          내장 샘플 DB 로드됨
-        </span>
-        <button id="openImportModalBtn" type="button"
-          class="text-xs sm:text-sm font-medium px-3.5 py-2 rounded-lg bg-poe-card hover:bg-[#28231e] border border-poe-gold/40 text-poe-goldLight transition flex items-center gap-1.5 cursor-pointer">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M12 4v12m0 0l-4-4m4 4l4-4" />
-          </svg>
-          내 데이터(JSON) 불러오기
-        </button>
-        <button id="exportJsonBtn" type="button"
-          class="text-xs sm:text-sm font-medium px-3.5 py-2 rounded-lg bg-poe-card hover:bg-[#28231e] border border-poe-border text-[#e6dfd5] transition flex items-center gap-1.5 cursor-pointer">
-          <svg class="w-4 h-4 text-poe-muted" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M12 16V4m0 0L8 8m4-4l4 4" />
-          </svg>
-          샘플 JSON 내보내기
-        </button>
+      <div class="toolbar">
+        <label class="btn-label" for="jsonInput">JSON 불러오기</label>
+        <input id="jsonInput" type="file" accept=".json,application/json" hidden />
+        <button id="exportBtn" type="button">샘플 JSON 내보내기</button>
+        <button id="reloadBtn" type="button">data.json 다시 읽기</button>
       </div>
+    </header>
+
+    <div class="status-bar" id="statusBar">
+      <div>데이터 소스: <span class="status-pill" id="sourceLabel">불러오는 중...</span></div>
+      <div id="countLabel">레코드 0개</div>
     </div>
-  </header>
 
-  <!-- 메인 콘텐츠 -->
-  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-6 space-y-6">
-
-    <!-- 검색 및 추천 키워드 영역 -->
-    <section class="bg-poe-surface border border-poe-border rounded-2xl p-4 sm:p-6 shadow-xl">
-      <div class="relative">
-        <label for="searchInput" class="sr-only">옵션 키워드 검색</label>
-        <div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
-          <svg class="w-5 h-5 text-poe-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15z" />
-          </svg>
-        </div>
-        <input
-          id="searchInput"
-          type="text"
-          autocomplete="off"
-          placeholder="찾고 싶은 옵션이나 줄임말 입력 (예: 이속, 공속, 시속, 치확, 치배, 모저, 피통, 원소 저항, 스킬 레벨...)"
-          class="w-full pl-12 pr-20 py-3.5 sm:py-4 rounded-xl bg-poe-bg border border-poe-border focus:border-poe-gold focus:ring-2 focus:ring-poe-gold/25 outline-none text-sm sm:text-base text-[#f5efe6] placeholder:text-poe-muted/70 transition"
-        />
-        <button id="clearSearchBtn" type="button"
-          class="hidden absolute inset-y-0 right-3 my-auto h-8 px-2.5 rounded-lg text-xs font-medium text-poe-muted hover:text-poe-goldLight hover:bg-poe-card transition cursor-pointer">
-          지우기
-        </button>
+    <section class="search-panel" id="dropZone">
+      <div class="search-row">
+        <input id="queryInput" type="search" placeholder="예: 원소 저항, 이속, 치확, 최대 생명력, 이동 속도..." autocomplete="off" />
       </div>
-
-      <!-- 빠른 추천 키워드 칩 -->
-      <div class="mt-4 flex flex-wrap items-center gap-2">
-        <span class="text-xs font-medium text-poe-muted mr-1">추천 검색어:</span>
-        <div id="quickChips" class="flex flex-wrap gap-2"></div>
-      </div>
-
-      <!-- 필터 바 -->
-      <div class="mt-5 pt-5 border-t border-poe-border/80 grid grid-cols-1 md:grid-cols-12 gap-4 items-end">
-        <!-- 출처 구분 -->
-        <div class="md:col-span-4">
-          <label class="block text-xs font-medium text-poe-muted mb-2">출처 구분</label>
-          <div id="sourceFilterGroup" class="grid grid-cols-4 gap-1.5 bg-poe-bg p-1 rounded-xl border border-poe-border">
-            <button type="button" data-source="전체" class="source-btn active text-xs font-medium py-2 rounded-lg transition cursor-pointer">전체</button>
-            <button type="button" data-source="고유 아이템" class="source-btn text-xs font-medium py-2 rounded-lg transition cursor-pointer">고유</button>
-            <button type="button" data-source="접두어" class="source-btn text-xs font-medium py-2 rounded-lg transition cursor-pointer">접두어</button>
-            <button type="button" data-source="접미어" class="source-btn text-xs font-medium py-2 rounded-lg transition cursor-pointer">접미어</button>
-          </div>
-        </div>
-
-        <!-- 장비 부위 -->
-        <div class="md:col-span-4">
-          <label for="slotFilter" class="block text-xs font-medium text-poe-muted mb-2">장비 부위</label>
-          <select id="slotFilter"
-            class="w-full py-2.5 px-3 rounded-xl bg-poe-bg border border-poe-border focus:border-poe-gold outline-none text-sm text-[#e6dfd5] cursor-pointer">
-            <option value="전체">전체 부위</option>
-            <option value="무기">무기</option>
-            <option value="투구">투구</option>
-            <option value="갑옷">갑옷</option>
-            <option value="장갑">장갑</option>
-            <option value="장화">장화</option>
-            <option value="반지">반지</option>
-            <option value="목걸이">목걸이</option>
-            <option value="허리띠">허리띠</option>
+      <div class="filters">
+        <div class="field">
+          <label for="typeFilter">출처 구분</label>
+          <select id="typeFilter">
+            <option value="ALL">전체</option>
+            <option value="Unique">고유 아이템 (Unique)</option>
+            <option value="Prefix">접두어 (Prefix)</option>
+            <option value="Suffix">접미어 (Suffix)</option>
           </select>
         </div>
-
-        <!-- 최소 유사도 슬라이더 -->
-        <div class="md:col-span-4">
-          <div class="flex items-center justify-between mb-2">
-            <label for="minScoreSlider" class="text-xs font-medium text-poe-muted">최소 유사도</label>
-            <span id="minScoreValue" class="text-xs font-semibold text-poe-goldLight bg-poe-card px-2 py-0.5 rounded border border-poe-border">40%</span>
-          </div>
-          <input id="minScoreSlider" type="range" min="10" max="95" step="5" value="40"
-            class="w-full h-2 bg-poe-bg rounded-lg appearance-none cursor-pointer border border-poe-border" />
+        <div class="field">
+          <label for="slotFilter">장비 부위</label>
+          <select id="slotFilter">
+            <option value="ALL">전체 부위</option>
+          </select>
         </div>
+        <div class="field">
+          <label for="scoreFilter">최소 유사도: <span id="scoreValue">45</span>%</label>
+          <input id="scoreFilter" type="range" min="0" max="95" step="5" value="45" />
+        </div>
+      </div>
+      <div class="chips" id="quickChips">
+        <span class="chip" data-q="원소 저항">원소 저항</span>
+        <span class="chip" data-q="이속">이속</span>
+        <span class="chip" data-q="치확">치확</span>
+        <span class="chip" data-q="공속">공속</span>
+        <span class="chip" data-q="피통">피통</span>
+        <span class="chip" data-q="모저">모저</span>
       </div>
     </section>
 
-    <!-- 결과 요약 바 -->
-    <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 px-1">
-      <div class="text-sm text-poe-muted">
-        검색 결과: <span id="resultCount" class="font-bold text-poe-goldLight">0</span>개 옵션 그룹
-        <span id="expandedSynonymHint" class="hidden sm:inline-block ml-2 text-xs text-poe-gold/90"></span>
-      </div>
-      <div class="flex items-center gap-3 text-xs text-poe-muted">
-        <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-poe-unique"></span>고유 아이템</span>
-        <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-poe-prefix"></span>접두어</span>
-        <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-poe-suffix"></span>접미어</span>
-      </div>
-    </div>
-
-    <!-- 결과 카드 리스트 -->
-    <section id="resultsContainer" class="grid grid-cols-1 lg:grid-cols-2 gap-4"></section>
-
-    <!-- 결과 없음 상태 -->
-    <div id="emptyState" class="hidden bg-poe-surface border border-dashed border-poe-border rounded-2xl p-12 text-center">
-      <svg class="w-12 h-12 mx-auto text-poe-muted/50 mb-3" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
-        <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15z" />
-      </svg>
-      <p class="text-base font-medium text-[#e6dfd5]">조건에 맞는 옵션을 찾지 못했습니다.</p>
-      <p class="text-sm text-poe-muted mt-1">검색어를 짧게 입력하거나 최소 유사도 슬라이더를 낮춰보세요.</p>
-    </div>
-  </main>
-
-  <!-- JSON 업로드 모달 -->
-  <div id="importModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/75 backdrop-blur-sm">
-    <div class="bg-poe-surface border border-poe-border rounded-2xl max-w-lg w-full p-6 shadow-2xl">
-      <div class="flex items-center justify-between mb-4">
-        <h2 class="text-lg font-bold text-poe-goldLight">내 데이터(JSON) 불러오기</h2>
-        <button id="closeImportModalBtn" type="button" class="text-poe-muted hover:text-white p-1 rounded-lg cursor-pointer">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
-          </svg>
-        </button>
-      </div>
-
-      <p class="text-xs text-poe-muted leading-relaxed mb-4">
-        <code class="text-poe-goldLight">poe2db.tw/kr</code> 크롤링 결과 JSON 파일을 드래그 앤 드롭하거나 선택하세요. 업로드 즉시 현재 검색 DB가 교체됩니다.
-      </p>
-
-      <!-- 드래그 앤 드롭 영역 -->
-      <div id="dropZone"
-        class="border-2 border-dashed border-poe-border rounded-xl p-8 text-center transition cursor-pointer hover:border-poe-gold/60 bg-poe-bg">
-        <input id="jsonFileInput" type="file" accept=".json,application/json" class="hidden" />
-        <svg class="w-10 h-10 mx-auto text-poe-gold mb-2" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M12 16V4m0 0l-4 4m4-4l4 4M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2" />
-        </svg>
-        <p class="text-sm font-medium text-[#e6dfd5]">JSON 파일을 여기에 끌어다 놓기</p>
-        <p class="text-xs text-poe-muted mt-1">또는 클릭하여 파일 선택</p>
-      </div>
-
-      <!-- JSON 스키마 예시 -->
-      <div class="mt-4 bg-poe-bg border border-poe-border rounded-lg p-3">
-        <p class="text-[11px] font-semibold text-poe-gold mb-1">지원 JSON 배열 형식 예시:</p>
-        <pre class="text-[11px] text-poe-muted overflow-x-auto"><code>[
-  {
-    "modKo": "이동 속도 #% 증가",
-    "modEn": "#% increased Movement Speed",
-    "tags": ["유틸", "속도"],
-    "itemName": "방랑욕 (Wanderlust)",
-    "slot": "장화",
-    "sourceType": "고유 아이템",
-    "range": "20%"
-  }
-]</code></pre>
-      </div>
-
-      <div class="mt-5 flex items-center justify-between">
-        <button id="resetSampleDbBtn" type="button"
-          class="text-xs font-medium text-poe-muted hover:text-poe-goldLight underline cursor-pointer">
-          기본 샘플 DB로 복원
-        </button>
-        <button id="cancelImportBtn" type="button"
-          class="px-4 py-2 rounded-lg text-sm font-medium bg-poe-card hover:bg-[#28231e] border border-poe-border text-[#e6dfd5] cursor-pointer">
-          닫기
-        </button>
-      </div>
-    </div>
+    <main class="results" id="results"></main>
   </div>
 
-  <!-- 토스트 알림 (alert() 대신 사용) -->
-  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden px-4 py-3 rounded-xl bg-poe-card border border-poe-gold/50 text-sm text-[#f5efe6] shadow-2xl transition"></div>
-
-  <!-- 푸터 -->
-  <footer class="border-t border-poe-border/60 py-4 text-center text-xs text-poe-muted">
-    로컬 전용 역인덱스 검색기 · 모든 데이터와 유사도 계산은 브라우저 내에서만 처리됩니다.
-  </footer>
-
   <script>
-    // =========================================================
-    // 1. 동의어 사전 (PoE2 커뮤니티 줄임말 -> 표준 키워드)
-    // =========================================================
-    const SYNONYM_MAP = {
+    const SAMPLE_RECORDS = [
+      { mod: "+35% to Fire Resistance", name: "잿불 인장", type: "Unique", slot: "Ring" },
+      { mod: "+30% to all Elemental Resistances", name: "사계절 목걸이", type: "Unique", slot: "Amulet" },
+      { mod: "25% increased Movement Speed", name: "바람걸음 장화", type: "Unique", slot: "Boots" },
+      { mod: "+35% to Critical Strike Chance", name: "정밀의 손아귀", type: "Unique", slot: "Gloves" },
+      { mod: "15% increased Attack Speed", name: "광전사 장갑", type: "Prefix", slot: "Gloves" },
+      { mod: "+85 to maximum Life", name: "거인의 갑옷", type: "Unique", slot: "Body Armour" }
+    ];
+
+    const SYNONYMS = {
       "이속": "이동 속도",
       "공속": "공격 속도",
       "시속": "시전 속도",
       "치확": "치명타 확률",
-      "치배": "치명타 피해 배율",
-      "치피": "치명타 피해 배율",
+      "치배": "치명타 배율",
       "모저": "모든 원소 저항",
-      "올저": "모든 원소 저항",
-      "원저": "원소 저항",
-      "화저": "화염 저항",
-      "냉저": "냉기 저항",
-      "번저": "번개 저항",
-      "카오스저": "카오스 저항",
-      "카저": "카오스 저항",
       "피통": "최대 생명력",
-      "생명": "생명력",
-      "마통": "최대 마나",
-      "에쉴": "에너지 보호막",
-      "방어": "방어도",
-      "회피": "회피",
-      "물피": "물리 피해",
-      "원피": "원소 피해",
-      "주피": "주문 피해",
-      "스킬렙": "스킬 레벨",
-      "젬렙": "스킬 레벨",
-      "발사체": "투사체",
-      "드랍률": "아이템 희귀도",
-      "매찬": "아이템 희귀도",
-      "기절": "기절 한계치",
-      "정신": "정신력"
+      "라저": "번개 저항",
+      "파저": "화염 저항",
+      "콜저": "냉기 저항"
     };
 
-    const QUICK_KEYWORDS = [
-      "이속", "원소 저항", "치명타", "최대 생명력",
-      "공격 속도", "마나", "방어도/회피", "스킬 레벨", "정신력", "아이템 희귀도"
-    ];
+    let records = [];
+    let currentSource = "SAMPLE";
 
-    // =========================================================
-    // 2. 내장 샘플 데이터베이스 (PoE2 스타일 38개 레코드)
-    // =========================================================
-    const DEFAULT_SAMPLE_DATA = [
-      // 이동 속도
-      { modKo: "이동 속도 #% 증가", modEn: "#% increased Movement Speed", tags: ["유틸", "속도"], itemName: "방랑욕 (Wanderlust)", slot: "장화", sourceType: "고유 아이템", range: "20%" },
-      { modKo: "이동 속도 #% 증가", modEn: "#% increased Movement Speed", tags: ["유틸", "속도"], itemName: "일곱 리그 걸음 (Seven-League Step)", slot: "장화", sourceType: "고유 아이템", range: "30~40%" },
-      { modKo: "이동 속도 #% 증가", modEn: "#% increased Movement Speed", tags: ["유틸", "속도"], itemName: "치타의 / 가젤의 (희귀 장화)", slot: "장화", sourceType: "접두어", range: "10~35% (T1~T6)" },
-      { modKo: "이동 속도 #% 증가", modEn: "#% increased Movement Speed", tags: ["유틸", "속도"], itemName: "잿빛의 숲 (Ashrend)", slot: "갑옷", sourceType: "고유 아이템", range: "10%" },
+    const els = {
+      queryInput: document.getElementById("queryInput"),
+      typeFilter: document.getElementById("typeFilter"),
+      slotFilter: document.getElementById("slotFilter"),
+      scoreFilter: document.getElementById("scoreFilter"),
+      scoreValue: document.getElementById("scoreValue"),
+      results: document.getElementById("results"),
+      sourceLabel: document.getElementById("sourceLabel"),
+      countLabel: document.getElementById("countLabel"),
+      jsonInput: document.getElementById("jsonInput"),
+      exportBtn: document.getElementById("exportBtn"),
+      reloadBtn: document.getElementById("reloadBtn"),
+      dropZone: document.getElementById("dropZone"),
+      quickChips: document.getElementById("quickChips")
+    };
 
-      // 최대 생명력
-      { modKo: "최대 생명력 +#", modEn: "+# to Maximum Life", tags: ["생명력", "방어"], itemName: "금테 (Goldrim) 외 생명력 접두", slot: "투구", sourceType: "접두어", range: "+15~120 (T1~T8)" },
-      { modKo: "최대 생명력 +#", modEn: "+# to Maximum Life", tags: ["생명력", "방어"], itemName: "태고의 결속 / 건강한 (희귀 갑옷)", slot: "갑옷", sourceType: "접두어", range: "+40~160 (T1~T8)" },
-      { modKo: "최대 생명력 +#", modEn: "+# to Maximum Life", tags: ["생명력", "방어"], itemName: "붉은 영혼 (Kaom's Heart)", slot: "갑옷", sourceType: "고유 아이템", range: "+1000" },
-      { modKo: "최대 생명력 +#", modEn: "+# to Maximum Life", tags: ["생명력", "방어"], itemName: "힘의 결속 (희귀 허리띠)", slot: "허리띠", sourceType: "접두어", range: "+20~110 (T1~T7)" },
-      { modKo: "최대 생명력 +#", modEn: "+# to Maximum Life", tags: ["생명력", "방어"], itemName: "생명력의 반지 (희귀 반지)", slot: "반지", sourceType: "접두어", range: "+15~85 (T1~T7)" },
-      { modKo: "최대 생명력 #% 증가", modEn: "#% increased Maximum Life", tags: ["생명력", "방어"], itemName: "생명의 맹세 (Belly of the Beast)", slot: "갑옷", sourceType: "고유 아이템", range: "15~25%" },
-
-      // 원소 저항 & 모든 원소 저항
-      { modKo: "모든 원소 저항 +#%", modEn: "+#% to all Elemental Resistances", tags: ["저항", "방어"], itemName: "금테 (Goldrim)", slot: "투구", sourceType: "고유 아이템", range: "+25~35%" },
-      { modKo: "모든 원소 저항 +#%", modEn: "+#% to all Elemental Resistances", tags: ["저항", "방어"], itemName: "아스트라멘티스 / 프리즘 목걸이", slot: "목걸이", sourceType: "접미어", range: "+8~16% (T1~T3)" },
-      { modKo: "모든 원소 저항 +#%", modEn: "+#% to all Elemental Resistances", tags: ["저항", "방어"], itemName: "무지개의 (희귀 반지)", slot: "반지", sourceType: "접미어", range: "+8~16% (T1~T3)" },
-      { modKo: "화염 저항 +#%", modEn: "+#% to Fire Resistance", tags: ["저항", "화염", "방어"], itemName: "마그마의 (희귀 갑옷/장갑/장화)", slot: "갑옷", sourceType: "접미어", range: "+12~45% (T1~T7)" },
-      { modKo: "냉기 저항 +#%", modEn: "+#% to Cold Resistance", tags: ["저항", "냉기", "방어"], itemName: "빙하의 (희귀 반지/장화)", slot: "장화", sourceType: "접미어", range: "+12~45% (T1~T7)" },
-      { modKo: "번개 저항 +#%", modEn: "+#% to Lightning Resistance", tags: ["저항", "번개", "방어"], itemName: "폭풍의 (희귀 허리띠/투구)", slot: "허리띠", sourceType: "접미어", range: "+12~45% (T1~T7)" },
-      { modKo: "카오스 저항 +#%", modEn: "+#% to Chaos Resistance", tags: ["저항", "카오스", "방어"], itemName: "부패의 / 암흑의 (희귀 장신구)", slot: "반지", sourceType: "접미어", range: "+8~31% (T1~T5)" },
-
-      // 치명타 관련
-      { modKo: "치명타 확률 #% 증가", modEn: "#% increased Critical Hit Chance", tags: ["공격", "치명타"], itemName: "암살자의 (희귀 무기)", slot: "무기", sourceType: "접미어", range: "15~38% (T1~T5)" },
-      { modKo: "치명타 확률 #% 증가", modEn: "#% increased Critical Hit Chance", tags: ["공격", "치명타"], itemName: "말리가로의 기교 (Maligaro's Virtuosity)", slot: "장갑", sourceType: "고유 아이템", range: "40~50%" },
-      { modKo: "치명타 피해 배율 +#%", modEn: "+#% to Critical Damage Bonus", tags: ["공격", "치명타"], itemName: "파괴의 (희귀 목걸이)", slot: "목걸이", sourceType: "접미어", range: "+18~42% (T1~T4)" },
-      { modKo: "치명타 피해 배율 +#%", modEn: "+#% to Critical Damage Bonus", tags: ["공격", "치명타"], itemName: "날카로운 (희귀 무기)", slot: "무기", sourceType: "접미어", range: "+15~38% (T1~T5)" },
-      { modKo: "주문 치명타 확률 #% 증가", modEn: "#% increased Critical Hit Chance for Spells", tags: ["주문", "치명타"], itemName: "비전의 시선 (희귀 투구)", slot: "투구", sourceType: "접미어", range: "20~55% (T1~T4)" },
-
-      // 공격 속도 / 시전 속도
-      { modKo: "공격 속도 #% 증가", modEn: "#% increased Attack Speed", tags: ["공격", "속도"], itemName: "숙련된 (희귀 장갑)", slot: "장갑", sourceType: "접미어", range: "5~16% (T1~T4)" },
-      { modKo: "공격 속도 #% 증가", modEn: "#% increased Attack Speed", tags: ["공격", "속도"], itemName: "축하의 (희귀 무기)", slot: "무기", sourceType: "접미어", range: "8~27% (T1~T6)" },
-      { modKo: "공격 속도 #% 증가", modEn: "#% increased Attack Speed", tags: ["공격", "속도"], itemName: "폭풍의 손길 (희귀 반지)", slot: "반지", sourceType: "접미어", range: "5~12% (T1~T3)" },
-      { modKo: "시전 속도 #% 증가", modEn: "#% increased Cast Speed", tags: ["주문", "속도"], itemName: "신속한 시전의 (희귀 무기)", slot: "무기", sourceType: "접미어", range: "8~32% (T1~T6)" },
-      { modKo: "시전 속도 #% 증가", modEn: "#% increased Cast Speed", tags: ["주문", "속도"], itemName: "시간의 굴레 (희귀 반지)", slot: "반지", sourceType: "접미어", range: "6~16% (T1~T4)" },
-
-      // 마나 & 정신력
-      { modKo: "최대 마나 +#", modEn: "+# to Maximum Mana", tags: ["마나", "유틸"], itemName: "현자의 (희귀 반지/목걸이)", slot: "목걸이", sourceType: "접두어", range: "+20~95 (T1~T6)" },
-      { modKo: "최대 마나 +#", modEn: "+# to Maximum Mana", tags: ["마나", "유틸"], itemName: "서리 숨결 (희귀 투구)", slot: "투구", sourceType: "접두어", range: "+25~110 (T1~T6)" },
-      { modKo: "정신력 +#", modEn: "+# to Spirit", tags: ["정신력", "유틸"], itemName: "통솔자의 (희귀 갑옷)", slot: "갑옷", sourceType: "접두어", range: "+30~60 (T1~T3)" },
-      { modKo: "정신력 +#", modEn: "+# to Spirit", tags: ["정신력", "유틸"], itemName: "영혼의 인장 (희귀 목걸이)", slot: "목걸이", sourceType: "접두어", range: "+25~50 (T1~T3)" },
-
-      // 방어도 / 회피 / 에너지 보호막
-      { modKo: "방어도 #% 증가", modEn: "#% increased Armour", tags: ["방어", "방어도"], itemName: "불굴의 (희귀 갑옷)", slot: "갑옷", sourceType: "접두어", range: "25~110% (T1~T6)" },
-      { modKo: "회피 +#", modEn: "+# to Evasion Rating", tags: ["방어", "회피"], itemName: "유령의 (희귀 장갑/장화)", slot: "장갑", sourceType: "접두어", range: "+30~160 (T1~T6)" },
-      { modKo: "에너지 보호막 최대치 +#", modEn: "+# to Maximum Energy Shield", tags: ["방어", "보호막"], itemName: "빛나는 (희귀 투구/갑옷)", slot: "투구", sourceType: "접두어", range: "+15~95 (T1~T6)" },
-
-      // 스킬 레벨
-      { modKo: "모든 주문 스킬 레벨 +#", modEn: "+# to Level of all Spell Skills", tags: ["스킬", "주문"], itemName: "대마법사의 (희귀 무기)", slot: "무기", sourceType: "접두어", range: "+1~5 (T1~T3)" },
-      { modKo: "모든 투사체 스킬 레벨 +#", modEn: "+# to Level of all Projectile Skills", tags: ["스킬", "투사체"], itemName: "명사수의 (희귀 목걸이)", slot: "목걸이", sourceType: "접두어", range: "+1~3 (T1~T3)" },
-      { modKo: "모든 근접 스킬 레벨 +#", modEn: "+# to Level of all Melee Skills", tags: ["스킬", "근접"], itemName: "전쟁군주의 (희귀 장갑)", slot: "장갑", sourceType: "접미어", range: "+1~2 (T1~T2)" },
-
-      // 아이템 희귀도
-      { modKo: "발견하는 아이템 희귀도 #% 증가", modEn: "#% increased Rarity of Items found", tags: ["유틸", "희귀도"], itemName: "탐욕의 인장 (Ventor's Gamble)", slot: "반지", sourceType: "고유 아이템", range: "15~40%" },
-      { modKo: "발견하는 아이템 희귀도 #% 증가", modEn: "#% increased Rarity of Items found", tags: ["유틸", "희귀도"], itemName: "황금의 (희귀 투구/장화)", slot: "투구", sourceType: "접미어", range: "10~32% (T1~T5)" }
-    ];
-
-    // =========================================================
-    // 3. 상태 관리
-    // =========================================================
-    let database = [...DEFAULT_SAMPLE_DATA];
-    let currentSourceFilter = "전체";
-    let currentSlotFilter = "전체";
-    let currentMinScore = 40;
-
-    // DOM 참조
-    const searchInput = document.getElementById("searchInput");
-    const clearSearchBtn = document.getElementById("clearSearchBtn");
-    const quickChipsContainer = document.getElementById("quickChips");
-    const sourceButtons = document.querySelectorAll(".source-btn");
-    const slotFilter = document.getElementById("slotFilter");
-    const minScoreSlider = document.getElementById("minScoreSlider");
-    const minScoreValue = document.getElementById("minScoreValue");
-    const resultsContainer = document.getElementById("resultsContainer");
-    const resultCount = document.getElementById("resultCount");
-    const expandedSynonymHint = document.getElementById("expandedSynonymHint");
-    const emptyState = document.getElementById("emptyState");
-    const dbStatusBadge = document.getElementById("dbStatusBadge");
-
-    // 모달 관련 DOM
-    const importModal = document.getElementById("importModal");
-    const openImportModalBtn = document.getElementById("openImportModalBtn");
-    const closeImportModalBtn = document.getElementById("closeImportModalBtn");
-    const cancelImportBtn = document.getElementById("cancelImportBtn");
-    const dropZone = document.getElementById("dropZone");
-    const jsonFileInput = document.getElementById("jsonFileInput");
-    const exportJsonBtn = document.getElementById("exportJsonBtn");
-    const resetSampleDbBtn = document.getElementById("resetSampleDbBtn");
-    const toast = document.getElementById("toast");
-
-    // =========================================================
-    // 4. 정규화 / 동의어 확장 / 유사도 계산 엔진
-    // =========================================================
-    function normalizeText(text) {
-      if (!text) return "";
-      let s = text.toLowerCase().trim();
-      // 숫자 및 부호/퍼센트를 #으로 정규화
-      s = s.replace(/[+-]?\d+(?:\.\d+)?%?/g, "#");
-      // 특수문자 제거 및 공백 정리
-      s = s.replace(/[^\p{L}\p{N}#\s]/gu, " ");
-      s = s.replace(/\s+/g, " ").trim();
-      return s;
+    function expandSynonyms(text) {
+      let out = text.toLowerCase().trim();
+      for (const [k, v] of Object.entries(SYNONYMS)) {
+        if (out.includes(k)) out = out.replaceAll(k, v);
+      }
+      return out;
     }
 
-    function expandSynonyms(rawQuery) {
-      let expanded = rawQuery.trim();
-      const matchedPairs = [];
-
-      // 슬래시로 묶인 검색어 지원 (예: 방어도/회피)
-      expanded = expanded.replace(/\//g, " ");
-
-      for (const [abbr, standard] of Object.entries(SYNONYM_MAP)) {
-        if (expanded.includes(abbr)) {
-          expanded = expanded.replaceAll(abbr, standard);
-          matchedPairs.push(`${abbr} → ${standard}`);
-        }
-      }
-      return { expanded, matchedPairs };
+    function normalizeMod(text) {
+      const expanded = expandSynonyms(text);
+      return expanded
+        .replace(/[+-]?\d+(?:\.\d+)?%?/g, "#")
+        .replace(/[^\p{L}\p{N}#\s]/gu, " ")
+        .replace(/\s+/g, " ")
+        .trim();
     }
 
-    // 편집 거리 (Levenshtein Distance) 기반 유사도 (0 ~ 1)
-    function levenshteinSimilarity(a, b) {
-      if (!a || !b) return 0;
-      if (a === b) return 1;
-      const m = a.length;
-      const n = b.length;
-      const dp = Array.from({ length: m + 1 }, () => new Array(n + 1).fill(0));
-      for (let i = 0; i <= m; i++) dp[i][0] = i;
-      for (let j = 0; j <= n; j++) dp[0][j] = j;
-      for (let i = 1; i <= m; i++) {
-        for (let j = 1; j <= n; j++) {
-          const cost = a[i - 1] === b[j - 1] ? 0 : 1;
-          dp[i][j] = Math.min(
-            dp[i - 1][j] + 1,
-            dp[i][j - 1] + 1,
-            dp[i - 1][j - 1] + cost
-          );
-        }
-      }
-      return 1 - dp[m][n] / Math.max(m, n);
+    function tokenSimilarity(a, b) {
+      const ta = new Set(a.split(" ").filter(Boolean));
+      const tb = new Set(b.split(" ").filter(Boolean));
+      if (!ta.size || !tb.size) return 0;
+      let inter = 0;
+      for (const t of ta) if (tb.has(t)) inter++;
+      return (inter * 2) / (ta.size + tb.size);
     }
 
-    // 토큰 겹침 + 부분 문자열 + 편집 거리 혼합 점수 (0 ~ 100)
-    function computeSimilarityScore(queryRaw, queryExpanded, targetKo, targetEn, tags = []) {
-      const qNorm = normalizeText(queryExpanded);
-      const qRawNorm = normalizeText(queryRaw);
-      if (!qNorm) return 100; // 검색어가 비어있으면 전체 표시
+    function computeScore(query, modRaw) {
+      const qExpanded = expandSynonyms(query);
+      const qNorm = normalizeMod(query);
+      const mLower = modRaw.toLowerCase();
+      const mNorm = normalizeMod(modRaw);
 
-      const tKoNorm = normalizeText(targetKo);
-      const tEnNorm = normalizeText(targetEn);
-      const tagText = normalizeText((tags || []).join(" "));
-      const combined = `${tKoNorm} ${tEnNorm} ${tagText}`.trim();
+      if (!query.trim()) return 100;
 
-      // 1) 완전 포함 점수
-      if (tKoNorm.includes(qNorm) || tEnNorm.includes(qNorm) || tKoNorm.includes(qRawNorm)) {
-        return Math.min(100, 92 + Math.round((qNorm.length / Math.max(tKoNorm.length, 1)) * 8));
-      }
+      let score = 0;
+      if (mLower.includes(query.toLowerCase().trim())) score = Math.max(score, 92);
+      if (mLower.includes(qExpanded)) score = Math.max(score, 90);
+      if (qNorm && mNorm.includes(qNorm)) score = Math.max(score, 86);
 
-      // 2) 토큰 단위 매칭 점수
+      const jaccard = tokenSimilarity(qNorm, mNorm) * 100;
+      score = Math.max(score, jaccard);
+
       const qTokens = qNorm.split(" ").filter(Boolean);
-      const tTokens = combined.split(" ").filter(Boolean);
-      if (qTokens.length === 0) return 0;
-
-      let tokenHitSum = 0;
-      for (const qt of qTokens) {
-        if (tTokens.some(tt => tt.includes(qt) || qt.includes(tt))) {
-          tokenHitSum += 1;
-        } else {
-          // 부분 오타 보정
-          let bestTokenSim = 0;
-          for (const tt of tTokens) {
-            bestTokenSim = Math.max(bestTokenSim, levenshteinSimilarity(qt, tt));
-          }
-          if (bestTokenSim >= 0.65) {
-            tokenHitSum += bestTokenSim * 0.85;
-          }
-        }
+      if (qTokens.length) {
+        const hits = qTokens.filter((t) => mNorm.includes(t)).length;
+        score = Math.max(score, (hits / qTokens.length) * 82);
       }
-      const tokenScore = (tokenHitSum / qTokens.length) * 90;
-
-      // 3) 전체 문자열 편집 유사도
-      const fullKoSim = levenshteinSimilarity(qNorm, tKoNorm) * 100;
-      const fullEnSim = tEnNorm ? levenshteinSimilarity(qNorm, tEnNorm) * 100 : 0;
-
-      return Math.round(Math.max(tokenScore, fullKoSim, fullEnSim));
+      return Math.min(100, Math.round(score * 10) / 10);
     }
 
-    // =========================================================
-    // 5. 렌더링 로직
-    // =========================================================
-    function showToast(message, isError = false) {
-      toast.textContent = message;
-      toast.className = `fixed bottom-5 right-5 z-50 px-4 py-3 rounded-xl border text-sm shadow-2xl transition ${
-        isError
-          ? "bg-[#2a1515] border-red-500/50 text-red-200"
-          : "bg-poe-card border-poe-gold/50 text-[#f5efe6]"
-      }`;
-      clearTimeout(window._toastTimer);
-      window._toastTimer = setTimeout(() => {
-        toast.classList.add("hidden");
-      }, 3000);
+    function populateSlotFilter() {
+      const prev = els.slotFilter.value;
+      const slots = [...new Set(records.map((r) => r.slot).filter(Boolean))].sort();
+      els.slotFilter.innerHTML =
+        '<option value="ALL">전체 부위</option>' +
+        slots.map((s) => `<option value="${escapeHtml(s)}">${escapeHtml(s)}</option>`).join("");
+      if (slots.includes(prev)) els.slotFilter.value = prev;
     }
 
-    function getSourceBadgeClass(sourceType) {
-      if (sourceType === "고유 아이템") {
-        return "bg-poe-unique/20 text-[#e89a5c] border-poe-unique/50";
-      }
-      if (sourceType === "접두어") {
-        return "bg-poe-prefix/20 text-[#8ab4f0] border-poe-prefix/50";
-      }
-      return "bg-poe-suffix/20 text-[#8ed4ab] border-poe-suffix/50";
+    function updateStatus() {
+      const labelMap = {
+        DATA_JSON: "저장소 data.json (자동 로드)",
+        LOCAL_JSON: "로컬 JSON 파일",
+        SAMPLE: "내장 샘플 (data.json 없음/비어있음)"
+      };
+      els.sourceLabel.textContent = labelMap[currentSource] || currentSource;
+      els.countLabel.textContent = `레코드 ${records.length.toLocaleString()}개`;
     }
 
-    function getScoreBadgeClass(score) {
-      if (score >= 85) return "bg-emerald-500/20 text-emerald-300 border-emerald-500/40";
-      if (score >= 65) return "bg-poe-gold/20 text-poe-goldLight border-poe-gold/40";
-      return "bg-stone-700/40 text-stone-300 border-stone-600";
+    function escapeHtml(str) {
+      return String(str ?? "")
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;")
+        .replaceAll('"', "&quot;");
     }
 
-    function renderQuickChips() {
-      quickChipsContainer.innerHTML = QUICK_KEYWORDS.map(kw => `
-        <button type="button" data-kw="${kw}"
-          class="chip-btn text-xs px-3 py-1.5 rounded-full bg-poe-card hover:bg-poe-gold/20 border border-poe-border hover:border-poe-gold/60 text-[#e6dfd5] hover:text-poe-goldLight transition cursor-pointer">
-          ${kw}
-        </button>
-      `).join("");
+    function render() {
+      const query = els.queryInput.value;
+      const typeVal = els.typeFilter.value;
+      const slotVal = els.slotFilter.value;
+      const minScore = Number(els.scoreFilter.value);
+      els.scoreValue.textContent = String(minScore);
 
-      document.querySelectorAll(".chip-btn").forEach(btn => {
-        btn.addEventListener("click", () => {
-          searchInput.value = btn.dataset.kw;
-          updateUI();
-        });
+      const filtered = records.filter((r) => {
+        if (typeVal !== "ALL" && r.type !== typeVal) return false;
+        if (slotVal !== "ALL" && r.slot !== slotVal) return false;
+        return true;
       });
-    }
 
-    function updateSourceButtonStyles() {
-      sourceButtons.forEach(btn => {
-        if (btn.dataset.source === currentSourceFilter) {
-          btn.className = "source-btn active text-xs font-semibold py-2 rounded-lg transition cursor-pointer bg-poe-gold/25 text-poe-goldLight border border-poe-gold/50";
-        } else {
-          btn.className = "source-btn text-xs font-medium py-2 rounded-lg transition cursor-pointer text-poe-muted hover:text-[#e6dfd5] border border-transparent";
+      const grouped = new Map();
+      for (const r of filtered) {
+        const score = computeScore(query, r.mod || "");
+        if (query.trim() && score < minScore) continue;
+        const norm = normalizeMod(r.mod || "");
+        const key = norm || r.mod;
+        if (!grouped.has(key)) {
+          grouped.set(key, { mod: r.mod, norm: key, score, sources: new Map() });
         }
-      });
-    }
-
-    function updateUI() {
-      const rawQuery = searchInput.value.trim();
-      clearSearchBtn.classList.toggle("hidden", rawQuery.length === 0);
-
-      const { expanded, matchedPairs } = expandSynonyms(rawQuery);
-      if (matchedPairs.length > 0) {
-        expandedSynonymHint.textContent = `동의어 자동 확장: ${matchedPairs.join(", ")}`;
-      } else {
-        expandedSynonymHint.textContent = "";
+        const entry = grouped.get(key);
+        if (score > entry.score) entry.score = score;
+        const srcKey = `${r.type || ""}|${r.name || ""}|${r.slot || ""}`;
+        entry.sources.set(srcKey, r);
       }
 
-      // 필터링 + 그룹화(역인덱스: 정규화된 옵션명 기준)
-      const groupMap = new Map();
+      const ranked = [...grouped.values()]
+        .sort((a, b) => b.score - a.score || b.sources.size - a.sources.size)
+        .slice(0, 80);
 
-      for (const row of database) {
-        if (currentSourceFilter !== "전체" && row.sourceType !== currentSourceFilter) continue;
-        if (currentSlotFilter !== "전체" && row.slot !== currentSlotFilter) continue;
-
-        const score = rawQuery
-          ? computeSimilarityScore(rawQuery, expanded, row.modKo, row.modEn, row.tags)
-          : 100;
-
-        if (rawQuery && score < currentMinScore) continue;
-
-        const groupKey = normalizeText(row.modKo) || normalizeText(row.modEn);
-        if (!groupMap.has(groupKey)) {
-          groupMap.set(groupKey, {
-            modKo: row.modKo,
-            modEn: row.modEn || "",
-            score,
-            tags: new Set(row.tags || []),
-            items: []
-          });
-        }
-        const grp = groupMap.get(groupKey);
-        grp.score = Math.max(grp.score, score);
-        (row.tags || []).forEach(t => grp.tags.add(t));
-        grp.items.push({
-          itemName: row.itemName,
-          slot: row.slot,
-          sourceType: row.sourceType,
-          range: row.range || "-"
-        });
-      }
-
-      // 유사도 내림차순 정렬
-      const sortedGroups = Array.from(groupMap.values()).sort((a, b) => b.score - a.score);
-      resultCount.textContent = sortedGroups.length;
-
-      if (sortedGroups.length === 0) {
-        resultsContainer.innerHTML = "";
-        emptyState.classList.remove("hidden");
+      if (!ranked.length) {
+        els.results.innerHTML = '<div class="empty">조건에 맞는 옵션이 없습니다. 검색어나 최소 유사도를 낮춰보세요.</div>';
         return;
       }
 
-      emptyState.classList.add("hidden");
-      resultsContainer.innerHTML = sortedGroups.map(grp => {
-        const tagHtml = Array.from(grp.tags).map(tag =>
-          `<span class="text-[11px] px-2 py-0.5 rounded bg-poe-bg border border-poe-border text-poe-muted">#${tag}</span>`
-        ).join("");
-
-        const itemsHtml = grp.items.map(it => `
-          <li class="flex flex-wrap items-center justify-between gap-2 px-3 py-2 rounded-lg bg-poe-bg/80 border border-poe-border/70 hover:border-poe-gold/40 transition">
-            <div class="min-w-0">
-              <span class="text-sm font-medium text-[#f2ece1]">${it.itemName}</span>
-              <div class="flex items-center gap-1.5 mt-0.5">
-                <span class="text-[11px] px-1.5 py-0.2 rounded border ${getSourceBadgeClass(it.sourceType)}">${it.sourceType}</span>
-                <span class="text-[11px] text-poe-muted">${it.slot}</span>
+      els.results.innerHTML = ranked
+        .map((g) => {
+          const tags = [...g.sources.values()]
+            .map(
+              (s) =>
+                `<span class="item-tag"><span class="type">[${escapeHtml(s.type || "-")}]</span>${escapeHtml(s.name || "-")}<span class="slot">(${escapeHtml(s.slot || "-")})</span></span>`
+            )
+            .join("");
+          return `
+            <article class="card">
+              <div class="card-head">
+                <div>
+                  <h2 class="mod-title">${escapeHtml(g.mod)}</h2>
+                  <div class="mod-norm">정규화 키: ${escapeHtml(g.norm)} · 아이템 ${g.sources.size}개</div>
+                </div>
+                <span class="score">${g.score.toFixed(0)}%</span>
               </div>
-            </div>
-            <span class="text-xs font-mono font-semibold text-poe-goldLight bg-poe-card px-2 py-1 rounded border border-poe-border shrink-0">
-              ${it.range}
-            </span>
-          </li>
-        `).join("");
-
-        return `
-          <article class="bg-poe-surface border border-poe-border rounded-2xl p-5 flex flex-col gap-3 shadow-lg hover:border-poe-gold/35 transition">
-            <div class="flex items-start justify-between gap-3">
-              <div>
-                <h3 class="text-base font-bold text-[#f7f2ea] leading-snug">${grp.modKo}</h3>
-                ${grp.modEn ? `<p class="text-xs text-poe-muted mt-0.5">${grp.modEn}</p>` : ""}
-              </div>
-              <span class="text-xs font-bold px-2.5 py-1 rounded-full border shrink-0 ${getScoreBadgeClass(grp.score)}">
-                유사도 ${grp.score}%
-              </span>
-            </div>
-
-            ${tagHtml ? `<div class="flex flex-wrap gap-1.5">${tagHtml}</div>` : ""}
-
-            <div class="pt-2 border-t border-poe-border/70">
-              <p class="text-xs font-medium text-poe-muted mb-2">
-                보유 아이템 / 부위 (${grp.items.length}건)
-              </p>
-              <ul class="space-y-1.5">
-                ${itemsHtml}
-              </ul>
-            </div>
-          </article>
-        `;
-      }).join("");
+              <div class="items">${tags}</div>
+            </article>
+          `;
+        })
+        .join("");
     }
 
-    // =========================================================
-    // 6. JSON 파일 불러오기 / 내보내기
-    // =========================================================
-    function handleJsonFile(file) {
-      if (!file) return;
-      const reader = new FileReader();
-      reader.onload = (e) => {
+    async function loadDataset(forceSample = false) {
+      if (!forceSample) {
         try {
-          const parsed = JSON.parse(e.target.result);
-          if (!Array.isArray(parsed) || parsed.length === 0) {
-            throw new Error("유효한 JSON 배열이 아닙니다.");
+          const res = await fetch("./data.json", { cache: "no-store" });
+          if (res.ok) {
+            const data = await res.json();
+            if (Array.isArray(data) && data.length > 0) {
+              records = data;
+              currentSource = "DATA_JSON";
+              populateSlotFilter();
+              updateStatus();
+              render();
+              return;
+            }
           }
-          database = parsed.map(item => ({
-            modKo: item.modKo || item.mod || "이름 없는 옵션",
-            modEn: item.modEn || "",
-            tags: Array.isArray(item.tags) ? item.tags : [],
-            itemName: item.itemName || item.name || "미상 아이템",
-            slot: item.slot || "기타",
-            sourceType: item.sourceType || item.type || "고유 아이템",
-            range: item.range || "-"
-          }));
-          dbStatusBadge.textContent = `사용자 DB (${database.length}건)`;
-          dbStatusBadge.className = "text-xs px-2.5 py-1.5 rounded-md bg-poe-gold/20 border border-poe-gold/50 text-poe-goldLight";
-          importModal.classList.add("hidden");
-          updateUI();
-          showToast(`총 ${database.length}개의 옵션 레코드를 불러왔습니다.`);
-        } catch (err) {
-          showToast("JSON 파싱 실패: 형식을 확인해 주세요.", true);
-        }
-      };
-      reader.readAsText(file, "utf-8");
+        } catch (_) {}
+      }
+      records = SAMPLE_RECORDS;
+      currentSource = "SAMPLE";
+      populateSlotFilter();
+      updateStatus();
+      render();
     }
 
-    function exportSampleJson() {
-      const blob = new Blob([JSON.stringify(database, null, 2)], { type: "application/json;charset=utf-8" });
+    function applyUploadedJsonText(text) {
+      const parsed = JSON.parse(text);
+      if (!Array.isArray(parsed)) throw new Error("JSON 배열 형식이 아닙니다.");
+      records = parsed;
+      currentSource = "LOCAL_JSON";
+      populateSlotFilter();
+      updateStatus();
+      render();
+    }
+
+    els.queryInput.addEventListener("input", render);
+    els.typeFilter.addEventListener("change", render);
+    els.slotFilter.addEventListener("change", render);
+    els.scoreFilter.addEventListener("input", render);
+    els.reloadBtn.addEventListener("click", () => loadDataset(false));
+
+    els.exportBtn.addEventListener("click", () => {
+      const blob = new Blob([JSON.stringify(SAMPLE_RECORDS, null, 2)], { type: "application/json" });
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
       a.href = url;
-      a.download = "poe2_mod_sample.json";
-      document.body.appendChild(a);
+      a.download = "data.sample.json";
       a.click();
-      document.body.removeChild(a);
       URL.revokeObjectURL(url);
-      showToast("샘플 JSON 파일(poe2_mod_sample.json)을 내보냈습니다.");
-    }
-
-    // =========================================================
-    // 7. 이벤트 바인딩
-    // =========================================================
-    searchInput.addEventListener("input", updateUI);
-    clearSearchBtn.addEventListener("click", () => {
-      searchInput.value = "";
-      searchInput.focus();
-      updateUI();
     });
 
-    sourceButtons.forEach(btn => {
-      btn.addEventListener("click", () => {
-        currentSourceFilter = btn.dataset.source;
-        updateSourceButtonStyles();
-        updateUI();
-      });
+    els.jsonInput.addEventListener("change", async (e) => {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      try {
+        applyUploadedJsonText(await file.text());
+      } catch (err) {
+        alert("JSON 불러오기 실패: " + err.message);
+      }
     });
 
-    slotFilter.addEventListener("change", () => {
-      currentSlotFilter = slotFilter.value;
-      updateUI();
+    ["dragenter", "dragover"].forEach((ev) =>
+      els.dropZone.addEventListener(ev, (e) => {
+        e.preventDefault();
+        els.dropZone.classList.add("drop-active");
+      })
+    );
+    ["dragleave", "drop"].forEach((ev) =>
+      els.dropZone.addEventListener(ev, (e) => {
+        e.preventDefault();
+        els.dropZone.classList.remove("drop-active");
+      })
+    );
+    els.dropZone.addEventListener("drop", async (e) => {
+      const file = e.dataTransfer?.files?.[0];
+      if (!file) return;
+      try {
+        applyUploadedJsonText(await file.text());
+      } catch (err) {
+        alert("JSON 불러오기 실패: " + err.message);
+      }
     });
 
-    minScoreSlider.addEventListener("input", () => {
-      currentMinScore = Number(minScoreSlider.value);
-      minScoreValue.textContent = `${currentMinScore}%`;
-      updateUI();
+    els.quickChips.addEventListener("click", (e) => {
+      const chip = e.target.closest(".chip");
+      if (!chip) return;
+      els.queryInput.value = chip.dataset.q || "";
+      render();
     });
 
-    // 모달 열기/닫기
-    openImportModalBtn.addEventListener("click", () => importModal.classList.remove("hidden"));
-    closeImportModalBtn.addEventListener("click", () => importModal.classList.add("hidden"));
-    cancelImportBtn.addEventListener("click", () => importModal.classList.add("hidden"));
-    importModal.addEventListener("click", (e) => {
-      if (e.target === importModal) importModal.classList.add("hidden");
-    });
-
-    // 드래그 앤 드롭 업로드
-    dropZone.addEventListener("click", () => jsonFileInput.click());
-    jsonFileInput.addEventListener("change", (e) => {
-      handleJsonFile(e.target.files[0]);
-      jsonFileInput.value = "";
-    });
-    dropZone.addEventListener("dragover", (e) => {
-      e.preventDefault();
-      dropZone.classList.add("drop-active");
-    });
-    dropZone.addEventListener("dragleave", () => dropZone.classList.remove("drop-active"));
-    dropZone.addEventListener("drop", (e) => {
-      e.preventDefault();
-      dropZone.classList.remove("drop-active");
-      handleJsonFile(e.dataTransfer.files[0]);
-    });
-
-    exportJsonBtn.addEventListener("click", exportSampleJson);
-
-    resetSampleDbBtn.addEventListener("click", () => {
-      database = [...DEFAULT_SAMPLE_DATA];
-      dbStatusBadge.textContent = "내장 샘플 DB 로드됨";
-      dbStatusBadge.className = "text-xs px-2.5 py-1.5 rounded-md bg-poe-card border border-poe-border text-poe-muted";
-      importModal.classList.add("hidden");
-      updateUI();
-      showToast("기본 샘플 DB로 복원되었습니다.");
-    });
-
-    // 초기 실행
-    renderQuickChips();
-    updateSourceButtonStyles();
-    updateUI();
+    loadDataset(false);
   </script>
 </body>
 </html>
