@@ -1,73 +1,72 @@
 import json
+import os
 import re
 import time
-from urllib.parse import urljoin
 import requests
 from bs4 import BeautifulSoup
 
 TARGETS = [
-    ("https://poe2db.tw/kr/Unique_item", "Unique", "Weapon"),
-    ("https://poe2db.tw/kr/Body_Armours", "Unique", "Body Armour"),
-    ("https://poe2db.tw/kr/Jewels", "Unique", "Jewel"),
+    ("https://poe2db.tw/kr/Unique_item", "고유", "무기"),
+    ("https://poe2db.tw/kr/Body_Armours", "고유", "갑옷"),
+    ("https://poe2db.tw/kr/Jewels", "고유", "주얼"),
 ]
 
-HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; PoE2ModFinder/1.0)"}
+HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+    "Accept-Language": "ko-KR,ko;q=0.9,en-US;q=0.8",
+}
 
-def clean_text(s: str) -> str:
+def clean(s: str) -> str:
     return re.sub(r"\s+", " ", s or "").strip()
 
-def is_mod_line(line: str) -> bool:
-    if len(line) < 3 or len(line) > 160:
+def looks_like_mod(line: str) -> bool:
+    if len(line) < 3 or len(line) > 120:
         return False
-    if line.startswith(("요구 사항:", "스킬 부여:", "퀄리티:", "Unique ")):
+    if any(skip in line for skip in ("요구 사항", "Cookie", "Privacy", "GitHub", "poe2db")):
         return False
-    return bool(re.search(r"[+\-]?\d|증가|감소|추가|저항|생명력|마나|치명타|속도|획득|부여", line))
+    return bool(re.search(r"[+\-]?\d|저항|생명력|마나|치명타|속도|피해|회피|방어도|에너지 보호막|이동", line))
 
-def scrape_category(url: str, item_type: str, slot: str) -> list[dict]:
-    records = []
+def scrape_one(url: str, item_type: str, slot: str) -> list[dict]:
+    rows = []
     try:
-        res = requests.get(url, headers=HEADERS, timeout=20)
-        res.raise_for_status()
+        r = requests.get(url, headers=HEADERS, timeout=20)
+        r.raise_for_status()
     except Exception as e:
-        print(f"[WARN] {url} 실패: {e}")
-        return records
+        print(f"[SKIP] {url}: {e}")
+        return rows
 
-    soup = BeautifulSoup(res.text, "html.parser")
-    # 카드/리스트 형태의 고유 아이템 블록 파싱
-    for card in soup.select("div.card, li, tr"):
-        text = clean_text(card.get_text(" | "))
-        if not text:
-            continue
-        lines = [clean_text(x) for x in card.get_text("\n").splitlines() if clean_text(x)]
+    soup = BeautifulSoup(r.text, "html.parser")
+    for el in soup.select("tr, .card, .itemBox, li"):
+        lines = [clean(x) for x in el.get_text("\n").splitlines() if clean(x)]
         if len(lines) < 2:
             continue
-        name = lines[0][:80]
-        mods = [ln for ln in lines[1:] if is_mod_line(ln)]
-        for mod in mods[:25]:
-            records.append({
-                "mod": mod,
-                "name": name,
-                "type": item_type,
-                "slot": slot,
-                "source_url": url,
-            })
-    return records
+        name = lines[0][:60]
+        for mod in lines[1:20]:
+            if looks_like_mod(mod):
+                rows.append({"mod": mod, "name": name, "type": item_type, "slot": slot})
+    return rows
 
 def main():
-    all_rows = []
+    collected = []
     seen = set()
     for url, item_type, slot in TARGETS:
-        rows = scrape_category(url, item_type, slot)
-        for r in rows:
-            key = (r["mod"], r["name"], r["slot"])
+        for row in scrape_one(url, item_type, slot):
+            key = (row["mod"], row["name"], row["slot"])
             if key not in seen:
                 seen.add(key)
-                all_rows.append(r)
-        time.sleep(1.2)
+                collected.append(row)
+        time.sleep(1.0)
+
+    if len(collected) < 10:
+        print(f"[WARN] 수집량 부족({len(collected)}개). 기존 data.json을 보호합니다.")
+        if not os.path.exists("data.json"):
+            with open("data.json", "w", encoding="utf-8") as f:
+                json.dump([], f, ensure_ascii=False, indent=2)
+        return
 
     with open("data.json", "w", encoding="utf-8") as f:
-        json.dump(all_rows, f, ensure_ascii=False, indent=2)
-    print(f"저장 완료: {len(all_rows)}개 항목 -> data.json")
+        json.dump(collected, f, ensure_ascii=False, indent=2)
+    print(f"[OK] data.json 갱신 완료: {len(collected)}개")
 
 if __name__ == "__main__":
     main()
