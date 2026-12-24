@@ -22,11 +22,16 @@ HEADERS = {
     "Accept-Language": "ko-KR,ko;q=0.9,en-US;q=0.8",
 }
 
-RAW_META_RE = re.compile(
+# 명백한 비옵션/메타/탭 문자열만 최소한으로 제외 (숫자 없는 옵션은 보존)
+META_EXACT_RE = re.compile(
     r"^(cookie|privacy|terms|copyright|poe2db\.tw|release version|patch notes)$",
     re.I,
 )
-TAB_COUNT_RE = re.compile(r"^.{1,40}\s*/\s*\d+$")
+TAB_COUNT_RE = re.compile(r"^.{1,50}\s*/\s*\d+$")
+NON_MOD_NARRATIVE_RE = re.compile(
+    r"(사용 횟수\s*\d+\s*회\s*남음|지도 보스들이|발견하는 아이템이\s*\d+\s*%\s*의\s*확률로|Summary\s*/\d+)",
+    re.I,
+)
 
 # 마지막에 직접 해제할 수집 상한 유지
 MAX_URLS_PER_SEED = 25
@@ -56,10 +61,6 @@ def collect_urls() -> list[str]:
     seen = set()
 
     for seed in SEED_URLS:
-        if seed not in seen:
-            seen.add(seed)
-            urls.append(seed)
-
         soup = fetch_soup(seed)
         if not soup:
             continue
@@ -87,50 +88,56 @@ def collect_urls() -> list[str]:
     return urls
 
 
-def extract_card_lines(soup: BeautifulSoup, title: str) -> list[str]:
+def extract_card_lines(soup: BeautifulSoup, title: str) -> tuple[str, list[str]]:
+    """카드 상단 부위/분류 문자열과 실제 옵션 줄 목록을 분리 추출"""
+    slot = ""
+    card_roots = soup.select(".item-box, .unique-mods")
+    for card in card_roots:
+        for el in card.select(".item-class, .type, .base-type, .badge, span, div"):
+            txt = clean_text(el.get_text(" "))
+            if not txt or txt == title or len(txt) > 30:
+                continue
+            if "/" in txt or ":" in txt:
+                continue
+            if not el.find(["ul", "ol", "table", "p"]):
+                slot = txt
+                break
+        if slot:
+            break
+
     lines = []
     seen = set()
+    roots = card_roots or soup.select("main, article, #content, .content") or [soup]
 
-    roots = soup.select(".item-box, .unique-mods, main, article, #content, .content") or [soup]
     for root in roots:
-        for el in root.select("li, p, tr, .explicitMod"):
+        for el in root.select(".explicitMod, li, p"):
             if el.find(["ul", "ol", "table"]):
                 continue
             if el.find_parent(["ul", "ol"]) is None and el.name in ("h1", "h2", "h3", "h4"):
                 continue
-            if el.name == "tr":
-                cells = [c for c in (clean_text(td.get_text(" ")) for td in el.select("th, td")) if c]
-                line = " | ".join(cells)
-            else:
-                line = clean_text(el.get_text(" "))
-
-            if not line or line == title or TAB_COUNT_RE.match(line) or RAW_META_RE.match(line):
+            line = clean_text(el.get_text(" "))
+            if not line or line == title or line == slot:
+                continue
+            if TAB_COUNT_RE.match(line) or META_EXACT_RE.match(line) or NON_MOD_NARRATIVE_RE.search(line):
                 continue
             if len(line) > MAX_MOD_LEN:
                 line = line[:MAX_MOD_LEN]
             if line not in seen:
                 seen.add(line)
                 lines.append(line)
-    return lines
+
+    return slot, lines
 
 
-def detect_type_slot_tags(title: str, lines: list[str], url: str) -> tuple[str, str, list[str]]:
-    head = " ".join([title] + lines[:3])
-    row_type = ""
-    for candidate in ("고유", "접두어", "접미어", "보조젬", "보조 젬"):
-        if candidate in head or candidate.replace(" ", "") in url:
-            row_type = "보조젬" if "보조" in candidate else candidate
-            break
-
-    slot = ""
-    for line in lines[:8]:
-        m = re.search(r"(?:슬롯|분류|유형|부위)\s*[:：]\s*([^\s|]+)", line)
-        if m:
-            slot = m.group(1).strip()
-            break
-
-    tags = [t for t in (row_type, slot) if t]
-    return row_type, slot, list(dict.fromkeys(tags))
+def detect_explicit_type(title: str, slot: str, url: str) -> str:
+    """본문 스캔 대신 제목/슬롯/URL의 명시적 단서만 사용 (오판 시 빈 문자열)"""
+    if "Support_Gems" in url or "보조 젬" in title or "보조 젬" in slot:
+        return "보조젬"
+    if "Modifiers" in url:
+        return "모드"
+    if "고유" in title:
+        return "고유"
+    return ""
 
 
 def parse_page(url: str, skip_stats: Counter) -> list[dict]:
@@ -141,23 +148,25 @@ def parse_page(url: str, skip_stats: Counter) -> list[dict]:
 
     h1 = soup.select_one("h1")
     title = clean_text(h1.get_text(" ") if h1 else "")
-    if not title or RAW_META_RE.match(title):
+    if not title or META_EXACT_RE.match(title):
         skip_stats["no_title"] += 1
         return []
 
-    lines = extract_card_lines(soup, title)
+    slot, lines = extract_card_lines(soup, title)
     if not lines:
         skip_stats["no_lines"] += 1
         return []
 
-    row_type, slot, tags = detect_type_slot_tags(title, lines, url)
+    row_type = detect_explicit_type(title, slot, url)
+    tags = [t for t in (row_type, slot) if t]
+
     return [
         {
             "name": title,
             "slot": slot,
             "mod": line,
             "type": row_type,
-            "tags": tags,
+            "tags": list(dict.fromkeys(tags)),
             "source": url,
         }
         for line in lines
