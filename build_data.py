@@ -22,7 +22,7 @@ HEADERS = {
     "Accept-Language": "ko-KR,ko;q=0.9,en-US;q=0.8",
 }
 
-# Modifiers 첫 줄 제외 구간(퀄리티~프로스페로의 동전) + 요청한 유물~경로석 구간
+# 1) 확인된 한글 라벨 (행 감지 및 보조 필터용)
 SKIP_MODIFIER_LABELS = {
     "퀄리티",
     "액체 감정",
@@ -55,6 +55,27 @@ SKIP_MODIFIER_LABELS = {
     "경로석(Top)",
 }
 
+# 2) 확인된 영문 슬러그 (소문자 비교)
+SKIP_SLUGS_KNOWN = {
+    "quality",
+    "liquid_emotions",
+    "expedition_logbook",
+    "corrupted",
+    "strongbox",
+    "strongboxes",
+    "relics",
+    "waystones",
+    "tablets",
+}
+
+# 행 단위로 통째로 스킵할 시그니처 (첫 줄 및 유물/서판/경로석 행)
+SKIP_ROW_KEYWORDS = (
+    ("퀄리티", "프로스페로의 동전"),
+    ("단지 유물", "향 유물"),
+    ("균열 서판", "사원 서판"),
+    ("경로석(Low)", "경로석(Top)"),
+)
+
 META_EXACT_RE = re.compile(
     r"^(cookie|privacy|terms|copyright|poe2db\.tw|release version|patch notes)$",
     re.I,
@@ -65,7 +86,7 @@ NON_MOD_NARRATIVE_RE = re.compile(
     re.I,
 )
 
-# 마지막에 직접 해제할 수집 상한 유지
+# 수집 상한 유지
 MAX_URLS_PER_SEED = 25
 MAX_TOTAL_ROWS = 1500
 MAX_MOD_LEN = 300
@@ -73,6 +94,13 @@ MAX_MOD_LEN = 300
 
 def clean_text(s: str) -> str:
     return re.sub(r"\s+", " ", (s or "")).strip()
+
+
+def extract_slug(url: str) -> str:
+    parsed = urlparse(url)
+    if not parsed.path.startswith("/kr/"):
+        return ""
+    return parsed.path[4:].strip("/")
 
 
 def fetch_soup(url: str):
@@ -88,9 +116,39 @@ def fetch_soup(url: str):
         return None
 
 
-def collect_modifier_skip_urls(soup: BeautifulSoup, seed: str) -> set[str]:
-    """Modifiers 페이지에서 제외 대상 라벨에 매칭되는 링크 URL 수집"""
-    skip_urls = set()
+def is_skip_target(label: str, slug: str, dynamic_skip_slugs: set[str]) -> bool:
+    slug_low = slug.lower()
+    if slug_low in SKIP_SLUGS_KNOWN or slug_low in dynamic_skip_slugs:
+        return True
+    if label in SKIP_MODIFIER_LABELS or label.startswith("경로석"):
+        return True
+    return False
+
+
+def collect_modifier_skip_slugs(soup: BeautifulSoup, seed: str) -> set[str]:
+    """
+    Modifiers 상단 네비게이션에서 제외할 행(첫 줄, 유물, 서판, 경로석)을
+    DOM 텍스트 시그니처로 찾아 내부 <a href> 슬러그를 동적으로 수집합니다.
+    """
+    skip_slugs = set()
+
+    for block in soup.select("div, p, li, tr"):
+        txt = clean_text(block.get_text(" "))
+        if not txt or len(txt) > 350:
+            continue
+
+        matched_row = any(all(k in txt for k in pair) for pair in SKIP_ROW_KEYWORDS)
+        if matched_row:
+            for a in block.select("a[href]"):
+                href = (a.get("href") or "").strip()
+                if not href or href.startswith("#") or href.startswith("javascript:"):
+                    continue
+                full = urljoin(seed, href).split("#")[0].split("?")[0]
+                slug = extract_slug(full)
+                if slug and "/" not in slug:
+                    skip_slugs.add(slug.lower())
+
+    # 개별 라벨 매칭되는 링크의 슬러그도 추가 확보
     for a in soup.select("a[href]"):
         label = clean_text(a.get_text(" "))
         if label in SKIP_MODIFIER_LABELS or label.startswith("경로석"):
@@ -98,40 +156,50 @@ def collect_modifier_skip_urls(soup: BeautifulSoup, seed: str) -> set[str]:
             if not href or href.startswith("#") or href.startswith("javascript:"):
                 continue
             full = urljoin(seed, href).split("#")[0].split("?")[0]
-            skip_urls.add(full)
-    return skip_urls
+            slug = extract_slug(full)
+            if slug and "/" not in slug:
+                skip_slugs.add(slug.lower())
+
+    return skip_slugs
 
 
-def collect_urls() -> list[str]:
+def collect_urls() -> tuple[list[str], set[str]]:
     urls = []
     seen = set()
+    dynamic_skip_slugs = set()
 
+    # 1차: Modifiers 페이지에서 제외 슬러그 먼저 확보
+    modifiers_soup = fetch_soup("https://poe2db.tw/kr/Modifiers")
+    if modifiers_soup:
+        dynamic_skip_slugs = collect_modifier_skip_slugs(
+            modifiers_soup, "https://poe2db.tw/kr/Modifiers"
+        )
+        print(f"[SKIP_SLUGS] 동적 수집 {len(dynamic_skip_slugs)}개: {sorted(dynamic_skip_slugs)}")
+
+    # 2차: 모든 시드에서 URL 수집
     for seed in SEED_URLS:
-        soup = fetch_soup(seed)
+        soup = modifiers_soup if "Modifiers" in seed and modifiers_soup else fetch_soup(seed)
         if not soup:
             continue
 
-        skip_urls = collect_modifier_skip_urls(soup, seed) if "Modifiers" in seed else set()
         count = 0
-
         for a in soup.select("a[href]"):
-            label = clean_text(a.get_text(" "))
-            if "Modifiers" in seed and (label in SKIP_MODIFIER_LABELS or label.startswith("경로석")):
-                continue
-
             href = (a.get("href") or "").strip()
             if not href or href.startswith("#") or href.startswith("javascript:"):
                 continue
             full = urljoin(seed, href).split("#")[0].split("?")[0]
-            if full in skip_urls:
-                continue
-
             parsed = urlparse(full)
             if "poe2db.tw" not in parsed.netloc or not parsed.path.startswith("/kr/"):
                 continue
-            slug = parsed.path[4:].strip("/")
+
+            slug = extract_slug(full)
             if not slug or "/" in slug:
                 continue
+
+            label = clean_text(a.get_text(" "))
+            if is_skip_target(label, slug, dynamic_skip_slugs):
+                continue
+
             if full not in seen:
                 seen.add(full)
                 urls.append(full)
@@ -140,7 +208,7 @@ def collect_urls() -> list[str]:
                     break
         time.sleep(0.5)
 
-    return urls
+    return urls, dynamic_skip_slugs
 
 
 def extract_card_lines(soup: BeautifulSoup, title: str) -> tuple[str, list[str]]:
@@ -193,7 +261,13 @@ def detect_explicit_type(title: str, slot: str, url: str) -> str:
     return ""
 
 
-def parse_page(url: str, skip_stats: Counter) -> list[dict]:
+def parse_page(url: str, dynamic_skip_slugs: set[str], skip_stats: Counter) -> list[dict]:
+    # 안전망: 파싱 직전에도 슬러그 재확인
+    slug = extract_slug(url)
+    if is_skip_target("", slug, dynamic_skip_slugs):
+        skip_stats["slug_filtered"] += 1
+        return []
+
     soup = fetch_soup(url)
     if not soup:
         skip_stats["fetch_fail"] += 1
@@ -227,7 +301,7 @@ def parse_page(url: str, skip_stats: Counter) -> list[dict]:
 
 
 def main():
-    urls = collect_urls()
+    urls, dynamic_skip_slugs = collect_urls()
     print(f"[URLS] {len(urls)}개 (상한 유지: seed={MAX_URLS_PER_SEED}, rows={MAX_TOTAL_ROWS})")
 
     rows = []
@@ -235,7 +309,7 @@ def main():
     skip_stats = Counter()
 
     for url in urls:
-        for item in parse_page(url, skip_stats):
+        for item in parse_page(url, dynamic_skip_slugs, skip_stats):
             key = (item["source"], item["mod"])
             if key in seen:
                 skip_stats["duplicate"] += 1
