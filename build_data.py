@@ -210,4 +210,178 @@ def collect_urls() -> tuple[list[str], set[str]]:
 
 def extract_title(soup: BeautifulSoup, title_tag: str, url: str) -> str:
     for sel in ("h1", "h2", ".page-title", ".item-name"):
-        el = soup
+        el = soup.select_one(sel)
+        txt = clean_text(el.get_text(" ") if el else "")
+        if txt and not META_EXACT_RE.match(txt) and len(txt) <= 120:
+            return txt
+
+    if title_tag:
+        cleaned = clean_text(TITLE_SUFFIX_RE.sub("", title_tag))
+        if cleaned and not META_EXACT_RE.match(cleaned):
+            return cleaned
+
+    return extract_slug(url).replace("_", " ")
+
+
+def extract_card_lines(soup: BeautifulSoup, title: str, url: str) -> tuple[str, list[str]]:
+    slot = ""
+    card_roots = soup.select(".item-box, .unique-mods, .item-info, .card")
+    for card in card_roots:
+        for el in card.select(".item-class, .type, .base-type, .badge, span, div"):
+            txt = clean_text(el.get_text(" "))
+            if not txt or txt == title or len(txt) > 30:
+                continue
+            if "/" in txt or ":" in txt:
+                continue
+            if not el.find(["ul", "ol", "table", "p"]):
+                slot = txt
+                break
+        if slot:
+            break
+
+    if not slot:
+        slug = extract_slug(url)
+        if slug:
+            slot = slug.split("_")[0]
+
+    lines = []
+    seen = set()
+    roots = card_roots or soup.select("main, article, #content, .content") or [soup]
+
+    for root in roots:
+        for el in root.select(".explicitMod, .implicitMod, tr, li, p"):
+            if el.find(["ul", "ol", "table"]):
+                continue
+            if el.find_parent(["ul", "ol"]) is None and el.name in ("h1", "h2", "h3", "h4"):
+                continue
+
+            if el.name == "tr":
+                cells = [clean_text(c.get_text(" ")) for c in el.select("th, td")]
+                cells = [c for c in cells if c]
+                if len(cells) < 2:
+                    continue
+                line = " : ".join(cells[:4])
+            else:
+                line = clean_text(el.get_text(" "))
+
+            if not line or line == title or line == slot:
+                continue
+            if TAB_COUNT_RE.match(line) or META_EXACT_RE.match(line) or NON_MOD_NARRATIVE_RE.search(line):
+                continue
+            if len(line) > MAX_MOD_LEN:
+                line = line[:MAX_MOD_LEN]
+            if line not in seen:
+                seen.add(line)
+                lines.append(line)
+
+    return slot, lines
+
+
+def detect_explicit_type(title: str, slot: str, url: str) -> str:
+    if "Support_Gems" in url or "보조 젬" in title or "보조 젬" in slot:
+        return "보조젬"
+    if "Modifiers" in url:
+        return "모드"
+    if "고유" in title:
+        return "고유"
+    return ""
+
+
+def parse_page(
+    url: str,
+    dynamic_skip_slugs: set[str],
+    skip_stats: Counter,
+    diag_counts: Counter,
+) -> list[dict]:
+    slug = extract_slug(url)
+    if is_skip_target("", slug, dynamic_skip_slugs):
+        skip_stats["slug_filtered"] += 1
+        return []
+
+    soup, status, html_len, title_tag = fetch_soup(url)
+    if not soup:
+        skip_stats["fetch_fail"] += 1
+        return []
+
+    title = extract_title(soup, title_tag, url)
+    if not title or META_EXACT_RE.match(title):
+        skip_stats["no_title"] += 1
+        if diag_counts["no_title"] < MAX_DIAG_LOGS:
+            diag_counts["no_title"] += 1
+            print(
+                f"[DIAG no_title] status={status} len={html_len} <title>={title_tag!r} url={url}",
+                flush=True,
+            )
+        return []
+
+    slot, lines = extract_card_lines(soup, title, url)
+    if not lines:
+        skip_stats["no_lines"] += 1
+        if diag_counts["no_lines"] < MAX_DIAG_LOGS:
+            diag_counts["no_lines"] += 1
+            print(
+                f"[DIAG no_lines] h1={title!r} slot={slot!r} len={html_len} url={url}",
+                flush=True,
+            )
+        return []
+
+    row_type = detect_explicit_type(title, slot, url)
+    tags = [t for t in (row_type, slot) if t]
+
+    return [
+        {
+            "name": title,
+            "slot": slot,
+            "mod": line,
+            "type": row_type,
+            "tags": list(dict.fromkeys(tags)),
+            "source": url,
+        }
+        for line in lines
+    ]
+
+
+def main():
+    print("[START] build_data.py", flush=True)
+    urls, dynamic_skip_slugs = collect_urls()
+    print(
+        f"[URLS] {len(urls)}개 (상한 유지: seed={MAX_URLS_PER_SEED}, rows={MAX_TOTAL_ROWS})",
+        flush=True,
+    )
+
+    rows = []
+    seen = set()
+    skip_stats = Counter()
+    diag_counts = Counter()
+
+    for url in urls:
+        for item in parse_page(url, dynamic_skip_slugs, skip_stats, diag_counts):
+            key = (item["source"], item["mod"])
+            if key in seen:
+                skip_stats["duplicate"] += 1
+                continue
+            seen.add(key)
+            rows.append(item)
+            if len(rows) >= MAX_TOTAL_ROWS:
+                break
+        if len(rows) >= MAX_TOTAL_ROWS:
+            break
+        time.sleep(0.35)
+
+    print(f"[SKIP_AUDIT] {dict(skip_stats)}", flush=True)
+    for r in rows[:30]:
+        print(f"{r['name']} - {r['slot']} - {r['mod']}", flush=True)
+
+    if not rows:
+        print("[ABORT] 저장할 데이터가 없습니다. 기존 data.json을 유지합니다.", flush=True)
+        sys.exit(1)
+
+    with open("data.json", "w", encoding="utf-8") as f:
+        json.dump(rows, f, ensure_ascii=False, indent=2)
+
+    size_mb = os.path.getsize("data.json") / (1024 * 1024)
+    print(f"[OK] data.json 저장 완료: {len(rows)}행 ({size_mb:.2f}MB)", flush=True)
+
+
+if __name__ == "__main__":
+    main()
